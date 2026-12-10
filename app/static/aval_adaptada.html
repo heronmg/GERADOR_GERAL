@@ -3,223 +3,387 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Avaliação Adaptada (1 Folha) — BNCC</title>
+<title>Gerador de Atividades Adaptadas e Inclusivas — BNCC (6º ao 9º Ano)</title>
 <style>
   :root {
-    --primary: #1e3a8a;
-    --primary-light: #eff6ff;
-    --accent: #0f766e;
-    --bg: #f1f5f9;
+    --bg: #f4f7fb;
     --card: #ffffff;
-    --border: #cbd5e1;
-    --text: #0f172a;
+    --ink: #0f172a;
     --muted: #475569;
+    --border: #dbe3ef;
+    --primary: #1d4ed8;
+    --primary-soft: #eff6ff;
+    --teal: #0f766e;
+    --teal-soft: #f0fdfa;
+    --amber: #b45309;
+    --amber-soft: #fffbeb;
+    --purple: #6d28d9;
+    --danger: #b91c1c;
+    --radius: 14px;
   }
   * { box-sizing: border-box; }
   body {
     margin: 0;
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
     background: var(--bg);
-    color: var(--text);
-    line-height: 1.45;
+    color: var(--ink);
+    line-height: 1.5;
   }
-  header.sub-hero {
-    background: linear-gradient(135deg, #1e3a8a, #0f766e);
+  header {
+    background: linear-gradient(135deg, #1e3a8a 0%, #0f766e 100%);
     color: #fff;
-    padding: 18px 20px;
+    padding: 24px 20px;
+    box-shadow: 0 4px 18px rgba(15, 23, 42, 0.14);
   }
-  header.sub-hero h1 { margin: 0 0 4px; font-size: 1.35rem; }
-  header.sub-hero p { margin: 0; font-size: 0.9rem; opacity: 0.92; }
-  main { max-width: 1120px; margin: 18px auto 48px; padding: 0 14px; }
+  .header-inner {
+    max-width: 1120px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+  }
+  header h1 { margin: 0; font-size: 1.55rem; letter-spacing: -0.01em; }
+  header p { margin: 4px 0 0; opacity: 0.92; font-size: 0.95rem; }
+  .badge-pill {
+    background: rgba(255,255,255,0.18);
+    border: 1px solid rgba(255,255,255,0.3);
+    padding: 6px 14px;
+    border-radius: 999px;
+    font-size: 0.84rem;
+    font-weight: 600;
+  }
+  main {
+    max-width: 1120px;
+    margin: 22px auto 60px;
+    padding: 0 16px;
+    display: grid;
+    gap: 18px;
+  }
   .card {
     background: var(--card);
     border: 1px solid var(--border);
-    border-radius: 12px;
-    padding: 18px;
-    margin-bottom: 16px;
-    box-shadow: 0 2px 6px rgba(15, 23, 42, 0.04);
+    border-radius: var(--radius);
+    padding: 20px 22px;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
   }
   .card h2 {
-    margin: 0 0 12px;
-    font-size: 1.08rem;
-    color: var(--primary);
+    margin: 0 0 14px;
+    font-size: 1.12rem;
+    color: #1e3a8a;
     display: flex;
     align-items: center;
     gap: 8px;
   }
   .step-num {
-    background: var(--primary);
-    color: #fff;
-    width: 24px;
-    height: 24px;
-    border-radius: 50%;
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    font-size: 0.82rem;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: var(--primary);
+    color: #fff;
+    font-size: 0.85rem;
     font-weight: 700;
+    flex-shrink: 0;
   }
-  .grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
-  .grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
-  .grid-4 { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
-  @media (max-width: 780px) {
-    .grid-2, .grid-3, .grid-4 { grid-template-columns: 1fr; }
+  .profile-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    gap: 10px;
   }
-  label { display: block; font-size: 0.83rem; font-weight: 600; color: var(--muted); margin-bottom: 4px; }
+  .profile-card {
+    border: 2px solid var(--border);
+    border-radius: 12px;
+    padding: 12px 14px;
+    cursor: pointer;
+    transition: all 0.16s ease;
+    background: #fff;
+  }
+  .profile-card:hover { border-color: #93c5fd; transform: translateY(-1px); }
+  .profile-card.active {
+    border-color: var(--primary);
+    background: var(--primary-soft);
+    box-shadow: 0 0 0 3px rgba(29, 78, 216, 0.12);
+  }
+  .profile-card .p-title { font-weight: 700; font-size: 0.96rem; margin-bottom: 4px; }
+  .profile-card .p-desc { font-size: 0.8rem; color: var(--muted); line-height: 1.35; }
+  .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; }
+  .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; }
+  .grid-4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(165px, 1fr)); gap: 10px; }
+  label {
+    display: block;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #334155;
+    margin-bottom: 5px;
+  }
   input[type="text"], input[type="password"], input[type="number"], select, textarea {
     width: 100%;
-    padding: 9px 10px;
-    border: 1px solid var(--border);
-    border-radius: 8px;
+    padding: 9px 11px;
+    border: 1px solid #cbd5e1;
+    border-radius: 9px;
     font-size: 0.93rem;
+    font-family: inherit;
     background: #fff;
-    color: var(--text);
   }
-  textarea { resize: vertical; min-height: 68px; }
-  .perfil-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(195px, 1fr)); gap: 10px; }
-  .perfil-card {
-    border: 2px solid var(--border);
+  textarea { resize: vertical; min-height: 70px; }
+  input:focus, select:focus, textarea:focus {
+    outline: none;
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(29, 78, 216, 0.14);
+  }
+  .preview-box {
+    margin-top: 14px;
+    padding: 14px 16px;
     border-radius: 10px;
-    padding: 11px;
-    cursor: pointer;
-    background: #fff;
-    transition: all 0.15s;
-  }
-  .perfil-card:hover { border-color: var(--primary); }
-  .perfil-card.active { border-color: var(--primary); background: var(--primary-light); }
-  .perfil-card .p-title { font-weight: 700; font-size: 0.92rem; margin-bottom: 4px; }
-  .perfil-card .p-desc { font-size: 0.78rem; color: var(--muted); }
-  .chips-box {
-    max-height: 220px;
-    overflow-y: auto;
-    border: 1px solid var(--border);
-    border-radius: 8px;
-    padding: 8px 10px;
+    border: 1.5px dashed #93c5fd;
     background: #f8fafc;
+  }
+  .preview-label {
+    font-size: 0.76rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--primary);
+    font-weight: 700;
+    margin-bottom: 6px;
+  }
+  .checks-row {
     display: flex;
     flex-wrap: wrap;
-    gap: 6px;
-    align-items: flex-start;
+    gap: 16px;
+    margin-top: 12px;
+  }
+  .check-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    font-size: 0.88rem;
+    font-weight: 500;
+    cursor: pointer;
+  }
+  .check-item input { width: 17px; height: 17px; cursor: pointer; }
+  .bncc-box {
+    max-height: 210px;
+    overflow-y: auto;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 10px;
+    background: #f8fafc;
+    margin-top: 8px;
   }
   .bncc-theme {
-    width: 100%;
-    font-size: 0.78rem;
+    font-size: 0.8rem;
     font-weight: 700;
-    color: var(--primary);
-    margin-top: 6px;
-    padding-bottom: 2px;
-    border-bottom: 1px solid #e2e8f0;
+    color: var(--teal);
+    margin: 8px 0 4px;
+    text-transform: uppercase;
   }
-  .chip {
+  .bncc-chip {
+    display: inline-block;
+    margin: 3px 4px 3px 0;
+    padding: 5px 9px;
+    border-radius: 8px;
     border: 1px solid #cbd5e1;
     background: #fff;
-    border-radius: 999px;
-    padding: 5px 10px;
-    font-size: 0.78rem;
+    font-size: 0.8rem;
     cursor: pointer;
-    transition: all 0.12s;
+    transition: 0.12s;
   }
-  .chip.selected { background: var(--primary); color: #fff; border-color: var(--primary); }
-  .btn {
-    border: none;
-    border-radius: 9px;
-    padding: 11px 18px;
-    font-size: 0.95rem;
-    font-weight: 700;
-    cursor: pointer;
-    display: inline-flex;
+  .bncc-chip:hover { border-color: var(--primary); background: var(--primary-soft); }
+  .bncc-chip.selected {
+    background: var(--primary);
+    color: #fff;
+    border-color: var(--primary);
+  }
+  .format-card {
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 11px 12px;
+    background: #fafcff;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 8px;
+  }
+  .format-card .f-name { font-weight: 700; font-size: 0.9rem; color: #1e293b; }
+  .format-card .f-hint { font-size: 0.77rem; color: var(--muted); }
+  .stepper {
+    display: flex;
     align-items: center;
     gap: 8px;
   }
+  .stepper button {
+    width: 30px;
+    height: 30px;
+    border-radius: 8px;
+    border: 1px solid #cbd5e1;
+    background: #fff;
+    font-size: 1.05rem;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .stepper button:hover { background: var(--primary-soft); border-color: var(--primary); }
+  .stepper input {
+    width: 56px;
+    text-align: center;
+    font-weight: 700;
+    padding: 5px;
+  }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 11px 20px;
+    border-radius: 10px;
+    border: none;
+    font-size: 0.96rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.15s;
+  }
   .btn-primary { background: var(--primary); color: #fff; }
   .btn-primary:hover { background: #1e40af; }
-  .btn-accent { background: var(--accent); color: #fff; }
-  .btn-accent:hover { background: #115e59; }
-  .btn-outline { background: #fff; color: var(--primary); border: 1.5px solid var(--primary); }
-  .btn:disabled { opacity: 0.55; cursor: not-allowed; }
-  .status-bar {
-    margin-top: 10px;
-    padding: 10px 12px;
-    border-radius: 8px;
-    font-size: 0.88rem;
+  .btn-teal { background: var(--teal); color: #fff; }
+  .btn-teal:hover { background: #115e59; }
+  .btn-outline { background: #fff; color: var(--ink); border: 1px solid #cbd5e1; }
+  .btn-outline:hover { background: #f1f5f9; }
+  .btn:disabled { opacity: 0.6; cursor: not-allowed; }
+  .actions-bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+    margin-top: 14px;
+  }
+  .status-msg {
+    font-size: 0.9rem;
+    font-weight: 600;
+    padding: 10px 14px;
+    border-radius: 10px;
     display: none;
   }
-  .status-bar.info { display: block; background: #eff6ff; color: #1e3a8a; border: 1px solid #bfdbfe; }
-  .status-bar.ok { display: block; background: #ecfdf5; color: #065f46; border: 1px solid #a7f3d0; }
-  .status-bar.warn { display: block; background: #fffbeb; color: #92400e; border: 1px solid #fde68a; }
-  .status-bar.err { display: block; background: #fef2f2; color: #991b1b; border: 1px solid #fecaca; }
-  .q-item {
+  .status-msg.info { display: block; background: var(--primary-soft); color: #1e40af; }
+  .status-msg.error { display: block; background: #fef2f2; color: var(--danger); border: 1px solid #fecaca; }
+  .status-msg.ok { display: block; background: var(--teal-soft); color: var(--teal); border: 1px solid #99f6e4; }
+  .review-q {
     border: 1px solid var(--border);
+    border-left: 4px solid var(--primary);
     border-radius: 10px;
-    padding: 12px;
-    margin-bottom: 10px;
-    background: #f8fafc;
+    padding: 14px;
+    margin-bottom: 12px;
+    background: #fcfdff;
   }
-  .q-head {
+  .review-q-head {
     display: flex;
     justify-content: space-between;
     align-items: center;
     gap: 8px;
-    margin-bottom: 8px;
-    flex-wrap: wrap;
-  }
-  .q-badge {
-    background: var(--primary);
-    color: #fff;
-    font-size: 0.76rem;
-    font-weight: 700;
-    padding: 3px 9px;
-    border-radius: 999px;
-  }
-  .dl-grid { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; }
-  .check-inline {
-    display: inline-flex;
-    align-items: center;
-    gap: 6px;
-    font-size: 0.86rem;
-    font-weight: 600;
-    color: var(--text);
-    cursor: pointer;
-    margin-right: 14px;
-  }
-  .tip-pill {
-    display: inline-block;
-    background: #fef3c7;
-    color: #92400e;
-    border: 1px solid #fcd34d;
-    border-radius: 8px;
-    padding: 6px 10px;
-    font-size: 0.82rem;
     margin-bottom: 10px;
   }
+  .tag {
+    display: inline-block;
+    padding: 3px 9px;
+    border-radius: 999px;
+    font-size: 0.76rem;
+    font-weight: 700;
+    background: var(--primary-soft);
+    color: var(--primary);
+  }
+  .downloads-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 14px;
+  }
+  .hidden { display: none !important; }
+  .muted { color: var(--muted); font-size: 0.84rem; }
 </style>
+  <link rel="stylesheet" href="/static/unified.css?v=3">
 </head>
 <body>
-<header class="sub-hero">
+<header>
   <h1>Avaliação Adaptada — Layout Compacto em 1 Folha A4</h1>
-  <p>Mesmos perfis de inclusão e formatos intuitivos das atividades, otimizados com cabeçalho de nota e espaçamento breve para caber em frente única.</p>
+  <p>Mesmo visual, perfis de inclusão (DI, TEA, TDAH, Múltipla) e formatos intuitivos das atividades, em layout enxuto com cabeçalho de nota para caber em 1 folha A4.</p>
 </header>
 
 <main>
-  <!-- PASSO 1: PERFIL & APOIO -->
+  <!-- PASSO 1: PERFIL E NÍVEL DE APOIO -->
   <section class="card">
     <h2><span class="step-num">1</span> Perfil de Inclusão e Nível de Apoio</h2>
-    <div id="perfilGrid" class="perfil-grid"></div>
-    <div class="grid-2" style="margin-top:12px;">
+    <div id="profileGrid" class="profile-grid"></div>
+
+    <div class="grid-2" style="margin-top: 16px;">
       <div>
-        <label for="nivelApoio">Nível de Apoio / Dificuldade</label>
+        <label for="nivelApoio">Nível de Dificuldade / Apoio</label>
         <select id="nivelApoio"></select>
+        <div id="nivelDesc" class="muted" style="margin-top: 4px;"></div>
       </div>
       <div>
-        <label for="apiKey">Chave Gemini API (opcional se configurada no Cloud Run)</label>
-        <input type="password" id="apiKey" placeholder="Usando chave do servidor, se configurada">
+        <label for="instrucoes">Instruções no topo da folha (adaptadas ao perfil)</label>
+        <input type="text" id="instrucoes" value="Leia com calma. Faça uma questão de cada vez.">
       </div>
     </div>
   </section>
 
-  <!-- PASSO 2: DISCIPLINA E HABILIDADES -->
+  <!-- PASSO 2: TIPOGRAFIA E ACESSIBILIDADE VISUAL -->
   <section class="card">
-    <h2><span class="step-num">2</span> Disciplina, Ano e Habilidades BNCC</h2>
+    <h2><span class="step-num">2</span> Tipografia e Acessibilidade Visual (Configurável)</h2>
+    <div class="grid-4">
+      <div>
+        <label for="tipoFonte">Tipo de Letra</label>
+        <select id="tipoFonte">
+          <option value="sans" selected>Sem Serifa / Bastão (Helvetica)</option>
+          <option value="espacada">Alta Legibilidade (Espaçada)</option>
+          <option value="serif">Com Serifa Clássica (Latin Modern)</option>
+        </select>
+      </div>
+      <div>
+        <label for="tamanhoFonte">Tamanho da Letra</label>
+        <select id="tamanhoFonte">
+          <option value="11pt">11 pt — Normal</option>
+          <option value="12pt" selected>12 pt — Ampliada</option>
+          <option value="14pt">14 pt — Grande</option>
+          <option value="17pt">17 pt — Extra Grande (Baixa Visão)</option>
+        </select>
+      </div>
+      <div>
+        <label for="caixaTexto">Caixa das Letras</label>
+        <select id="caixaTexto">
+          <option value="normal">Normal (Maiúsculas e Minúsculas)</option>
+          <option value="caixa_alta">TUDO EM CAIXA ALTA (BASTÃO)</option>
+        </select>
+      </div>
+      <div>
+        <label for="espacamento">Espaçamento entre Linhas</label>
+        <select id="espacamento">
+          <option value="normal">Normal</option>
+          <option value="amplo" selected>Amplo (Mais conforto visual)</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="checks-row">
+      <label class="check-item"><input type="checkbox" id="mostrarChecklist" checked> Checklist por questão ("☐ Já fiz esta atividade!")</label>
+      <label class="check-item"><input type="checkbox" id="incluirDicas" checked> Incluir caixas de Dica / Exemplo</label>
+      <label class="check-item"><input type="checkbox" id="incluirVisuais" checked> Incluir tabelas/esquemas simples quando ajudar</label>
+      <label class="check-item"><input type="checkbox" id="mostrarBncc"> Mostrar código BNCC na folha do aluno</label>
+    </div>
+
+    <div class="preview-box">
+      <div class="preview-label">Prévia visual aproximada da tipografia escolhida</div>
+      <div id="typoPreview">
+        Atividade 1 — Marque a resposta certa: Qual planeta é conhecido como o Planeta Vermelho?
+      </div>
+    </div>
+  </section>
+
+  <!-- PASSO 3: DISCIPLINA, ANO E HABILIDADES BNCC -->
+  <section class="card">
+    <h2><span class="step-num">3</span> Disciplina, Ano e Habilidades Essenciais da BNCC</h2>
     <div class="grid-2">
       <div>
         <label for="disciplina">Disciplina</label>
@@ -228,95 +392,131 @@
       <div>
         <label for="anoSerie">Ano / Série</label>
         <select id="anoSerie">
-          <option value="6º Ano">6º Ano</option>
-          <option value="7º Ano">7º Ano</option>
-          <option value="8º Ano">8º Ano</option>
-          <option value="9º Ano">9º Ano</option>
+          <option>6º Ano</option>
+          <option>7º Ano</option>
+          <option>8º Ano</option>
+          <option>9º Ano</option>
         </select>
       </div>
     </div>
-    <div style="margin-top:10px;">
-      <label>Clique nas habilidades BNCC para selecionar:</label>
-      <div id="bnccChips" class="chips-box">Carregando catálogo BNCC...</div>
+
+    <div style="margin-top: 12px;">
+      <label>Clique nas habilidades BNCC abaixo para selecionar (ou digite temas livremente)</label>
+      <div id="bnccBox" class="bncc-box">Carregando catálogo BNCC...</div>
     </div>
-    <div style="margin-top:10px;">
-      <label for="habilidades">Habilidades / Temas Essenciais da Avaliação</label>
-      <textarea id="habilidades" placeholder="Selecione chips acima ou escreva o tema essencial da avaliação..."></textarea>
+
+    <div style="margin-top: 12px;">
+      <label for="habilidades">Habilidades BNCC / Temas selecionados</label>
+      <textarea id="habilidades" placeholder="Ex.: EF06MA01, Frações simples no cotidiano..."></textarea>
     </div>
   </section>
 
-  <!-- PASSO 3: QUANTIDADE DE QUESTÕES (OTIMIZADO PARA 1 FOLHA) -->
+  <!-- PASSO 4: FORMATOS INTUITIVOS DE ATIVIDADES -->
   <section class="card">
-    <h2><span class="step-num">3</span> Questões da Avaliação (Recomendado: 3 a 5 questões para 1 folha)</h2>
-    <div class="tip-pill">💡 Dica para caber em 1 folha: use de 3 a 5 questões curtas (ex.: 2 objetivas + 1 ligar + 1 completar) e 0 texto base. Se precisar de mais questões, ative o modo 2 colunas no Passo 5.</div>
-    <div class="grid-4">
-      <div>
-        <label for="qtdObjetivas">Objetivas Adaptadas</label>
-        <input type="number" id="qtdObjetivas" min="0" max="8" value="2">
+    <h2><span class="step-num">4</span> Formatos Intuitivos de Questões</h2>
+    <p class="muted" style="margin-top: -6px; margin-bottom: 12px;">
+      Combine os formatos que melhor funcionam para o estudante (total entre 1 e 20 atividades).
+    </p>
+    <div class="grid-3">
+      <div class="format-card">
+        <div>
+          <div class="f-name">Objetiva Adaptada</div>
+          <div class="f-hint">Múltipla escolha simplificada com caixinhas grandes.</div>
+        </div>
+        <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
+          <div class="stepper">
+            <button type="button" onclick="stepVal('qtdObjetivas', -1)">−</button>
+            <input type="number" id="qtdObjetivas" value="2" min="0" max="10">
+            <button type="button" onclick="stepVal('qtdObjetivas', 1)">+</button>
+          </div>
+          <select id="numAlternativas" style="width:auto; font-size:0.82rem; padding:6px;">
+            <option value="2">2 opções</option>
+            <option value="3" selected>3 opções</option>
+            <option value="4">4 opções</option>
+          </select>
+        </div>
       </div>
-      <div>
-        <label for="numAlternativas">Alternativas por Objetiva</label>
-        <select id="numAlternativas">
-          <option value="2">2 opções (A/B)</option>
-          <option value="3" selected>3 opções (A/B/C)</option>
-          <option value="4">4 opções (A/B/C/D)</option>
-        </select>
+
+      <div class="format-card">
+        <div>
+          <div class="f-name">Ligar Colunas</div>
+          <div class="f-hint">Coluna A e Coluna B com bolinhas e espaço para traçar linhas.</div>
+        </div>
+        <div class="stepper">
+          <button type="button" onclick="stepVal('qtdLigar', -1)">−</button>
+          <input type="number" id="qtdLigar" value="1" min="0" max="6">
+          <button type="button" onclick="stepVal('qtdLigar', 1)">+</button>
+        </div>
       </div>
-      <div>
-        <label for="qtdLigar">Ligar Colunas (3 pares)</label>
-        <input type="number" id="qtdLigar" min="0" max="4" value="1">
+
+      <div class="format-card">
+        <div>
+          <div class="f-name">Completar (Banco de Palavras)</div>
+          <div class="f-hint">Palavras em destaque no topo + frases curtas com lacunas.</div>
+        </div>
+        <div class="stepper">
+          <button type="button" onclick="stepVal('qtdCompletar', -1)">−</button>
+          <input type="number" id="qtdCompletar" value="1" min="0" max="6">
+          <button type="button" onclick="stepVal('qtdCompletar', 1)">+</button>
+        </div>
       </div>
-      <div>
-        <label for="qtdCompletar">Completar (Banco)</label>
-        <input type="number" id="qtdCompletar" min="0" max="4" value="1">
+
+      <div class="format-card">
+        <div>
+          <div class="f-name">Verdadeiro ou Falso Visual</div>
+          <div class="f-hint">Afirmações curtas e literais com quadradinhos V / F.</div>
+        </div>
+        <div class="stepper">
+          <button type="button" onclick="stepVal('qtdVf', -1)">−</button>
+          <input type="number" id="qtdVf" value="0" min="0" max="6">
+          <button type="button" onclick="stepVal('qtdVf', 1)">+</button>
+        </div>
       </div>
-      <div>
-        <label for="qtdVf">Verdadeiro ou Falso</label>
-        <input type="number" id="qtdVf" min="0" max="4" value="0">
+
+      <div class="format-card">
+        <div>
+          <div class="f-name">Ordenar / Sequenciar Passos</div>
+          <div class="f-hint">Etapas ou fatos para numerar 1, 2, 3 nos quadradinhos.</div>
+        </div>
+        <div class="stepper">
+          <button type="button" onclick="stepVal('qtdOrdenar', -1)">−</button>
+          <input type="number" id="qtdOrdenar" value="0" min="0" max="6">
+          <button type="button" onclick="stepVal('qtdOrdenar', 1)">+</button>
+        </div>
       </div>
-      <div>
-        <label for="qtdOrdenar">Ordenar Passos</label>
-        <input type="number" id="qtdOrdenar" min="0" max="4" value="0">
+
+      <div class="format-card">
+        <div>
+          <div class="f-name">Aberta Guiada / Desenho</div>
+          <div class="f-hint">Resposta curta com linhas altas ou quadro para desenho/cálculo.</div>
+        </div>
+        <div class="stepper">
+          <button type="button" onclick="stepVal('qtdAbertas', -1)">−</button>
+          <input type="number" id="qtdAbertas" value="0" min="0" max="8">
+          <button type="button" onclick="stepVal('qtdAbertas', 1)">+</button>
+        </div>
       </div>
+    </div>
+
+    <div class="grid-2" style="margin-top: 14px;">
       <div>
-        <label for="qtdAbertas">Abertas Curtas (1–2 linhas)</label>
-        <input type="number" id="qtdAbertas" min="0" max="4" value="0">
-      </div>
-      <div>
-        <label for="qtdTextos">Microtexto de Apoio</label>
+        <label for="qtdTextos">Textos de apoio curtos (0 a 2)</label>
         <select id="qtdTextos">
-          <option value="0" selected>0 (Mais espaço para questões)</option>
-          <option value="1">1 microtexto (3–4 linhas)</option>
+          <option value="0">0 — Sem texto de apoio</option>
+          <option value="1" selected>1 — Um texto bem curto</option>
+          <option value="2">2 — Dois textos bem curtos</option>
         </select>
       </div>
+      <div>
+        <label for="observacoes">Observações do PEI / Interesses do Estudante (opcional)</label>
+        <input type="text" id="observacoes" placeholder="Ex.: Gosta de futebol e animais; evitar contas com decimais; usar apoio concreto...">
+      </div>
     </div>
-    <div style="margin-top:10px;">
-      <label class="check-inline"><input type="checkbox" id="incluirDicas" checked> Incluir dicas ultracurtas</label>
-      <label class="check-inline"><input type="checkbox" id="incluirVisuais"> Incluir tabela/esquema simples quando útil</label>
-    </div>
-    <div style="margin-top:10px;">
-      <label for="observacoes">Observações do Professor / PEI (opcional)</label>
-      <textarea id="observacoes" placeholder="Ex.: Focar em multiplicação até 10, evitar textos longos, tema do bimestre..."></textarea>
-    </div>
-    <div style="margin-top:14px;">
-      <button class="btn btn-primary" id="btnGerar" onclick="gerarAvaliacao()">✨ Gerar Avaliação Adaptada com IA</button>
-    </div>
-    <div id="statusGen" class="status-bar"></div>
   </section>
 
-  <!-- PASSO 4: REVISÃO & PONTUAÇÃO -->
-  <section class="card" id="cardReview" style="display:none;">
-    <h2><span class="step-num">4</span> Revisar Questões e Pontuação</h2>
-    <div style="margin-bottom:10px; display:flex; gap:10px; flex-wrap:wrap; align-items:center;">
-      <button class="btn btn-outline" type="button" onclick="distribuirPontos()">⚖️ Distribuir Valor Total Igualmente</button>
-      <span style="font-size:0.84rem; color:var(--muted);">Edite qualquer enunciado ou peso antes de gerar o PDF.</span>
-    </div>
-    <div id="questoesEditor"></div>
-  </section>
-
-  <!-- PASSO 5: LAYOUT 1 FOLHA & CABEÇALHO -->
+  <!-- PASSO 5: CABEÇALHO E GERAÇÃO -->
   <section class="card">
-    <h2><span class="step-num">5</span> Cabeçalho da Avaliação, Tipografia e Geração (1 Folha)</h2>
+    <h2><span class="step-num">5</span> Cabeçalho Escolar e Geração da Atividade</h2>
     <div class="grid-3">
       <div>
         <label for="escolaPreset">Escola (Logo Embutido)</label>
@@ -333,64 +533,65 @@
         <input type="text" id="escolaNome" value="EMEF Profª Heloisa de Castro Encarnação Pinto Barboza">
       </div>
       <div>
-        <label for="logoFile">Logo Personalizado (opcional)</label>
-        <input type="file" id="logoFile" accept="image/*">
-      </div>
-      <div>
         <label for="professorNome">Professor(a)</label>
         <input type="text" id="professorNome" value="Prof. Heron Gonzalez">
       </div>
       <div>
-        <label for="estudanteNome">Nome do Estudante (opcional)</label>
+        <label for="tituloAtividade">Título da Atividade</label>
+        <input type="text" id="tituloAtividade" value="Avaliação Bimestral Adaptada">
+      </div>
+      <div>
+        <label for="estudanteNome">Nome do Estudante (opcional — PEI)</label>
         <input type="text" id="estudanteNome" placeholder="Deixe vazio para linha em branco">
       </div>
       <div>
-        <label for="tituloAvaliacao">Título da Avaliação</label>
-        <input type="text" id="tituloAvaliacao" value="Avaliação Bimestral Adaptada">
-      </div>
-      <div>
-        <label for="valorTotal">Valor Total da Avaliação</label>
-        <input type="text" id="valorTotal" value="10,0">
-      </div>
-      <div>
-        <label for="tamanhoFonte">Tamanho da Fonte</label>
-        <select id="tamanhoFonte">
-          <option value="11pt">11pt (Mais compacto)</option>
-          <option value="12pt" selected>12pt (Equilibrado — 1 Folha)</option>
-          <option value="14pt">14pt (Ampliado — use 3 questões)</option>
-        </select>
-      </div>
-      <div>
-        <label for="tipoFonte">Tipo de Letra</label>
-        <select id="tipoFonte">
-          <option value="sans" selected>Sem Serifa (Limpa / Inclusiva)</option>
-          <option value="espacada">Sem Serifa Espaçada</option>
-          <option value="serif">Com Serifa (Tradicional)</option>
-        </select>
-      </div>
-      <div>
-        <label for="colunas">Layout na Folha A4</label>
-        <select id="colunas">
-          <option value="1" selected>1 Coluna (Mais legível)</option>
-          <option value="2">2 Colunas (Cabe mais questões em 1 folha)</option>
-        </select>
-      </div>
-      <div style="grid-column: span 2;">
-        <label for="instrucoes">Orientações Breves (1 linha)</label>
-        <input type="text" id="instrucoes" value="Leia com calma e responda no seu tempo.">
+        <label for="logoFile">Enviar logo PNG/JPG (opcional)</label>
+        <input type="file" id="logoFile" accept="image/png,image/jpeg">
       </div>
     </div>
-    <div style="margin-top:10px;">
-      <label class="check-inline"><input type="checkbox" id="caixaAlta"> Tudo em CAIXA ALTA</label>
-      <label class="check-inline"><input type="checkbox" id="mostrarValor" checked> Mostrar pontos por questão</label>
-      <label class="check-inline"><input type="checkbox" id="mostrarBncc"> Mostrar código BNCC</label>
-      <label class="check-inline"><input type="checkbox" id="incluirLatex"> Incluir arquivos .tex</label>
+
+    <div id="apiKeyWrap" style="margin-top: 12px;">
+      <label for="apiKey">Chave da Gemini API (Google AI Studio)</label>
+      <input type="password" id="apiKey" placeholder="Cole sua GEMINI_API_KEY aqui (ou configure no servidor Cloud Run)">
     </div>
-    <div style="margin-top:14px;">
-      <button class="btn btn-accent" id="btnCompilar" onclick="compilarPdfs()">📄 Gerar PDF da Avaliação (1 Folha) + Gabarito</button>
+
+    <div class="actions-bar">
+      <button type="button" id="btnGerar" class="btn btn-primary" onclick="gerarAtividade()">
+        ✨ Gerar Avaliação Adaptada (1 Folha) com IA
+      </button>
+      <label class="check-item"><input type="checkbox" id="incluirLatex"> Incluir arquivos .tex no download</label>
     </div>
-    <div id="statusPdf" class="status-bar"></div>
-    <div id="downloadsArea" class="dl-grid"></div>
+
+    <div id="statusMsg" class="status-msg" style="margin-top: 12px;"></div>
+  </section>
+
+  <!-- PASSO 6: COMPILAR, BAIXAR E REVISAR -->
+  <section id="reviewSection" class="card hidden">
+    <div class="review-head-bar">
+      <h2><span class="step-num">6</span> Avaliação Pronta — Compilar e Baixar PDFs (1 Folha)</h2>
+      <button type="button" id="btnToggleEditor" class="btn-edit-toggle" onclick="toggleEditor()">
+        ✏️ Revisar / Editar Questões
+      </button>
+    </div>
+    <p class="muted" style="margin-top:0;">Compile e baixe os PDFs diretamente abaixo, ou clique em <strong>Revisar / Editar Questões</strong> para ajustar enunciados, dicas ou gabaritos.</p>
+
+    <div class="actions-bar" style="margin-top:10px;">
+      <button type="button" id="btnCompilar" class="btn btn-teal" onclick="compilarPdfs()">
+        📄 Compilar PDFs (Avaliação 1 Folha + Gabarito)
+      </button>
+    </div>
+    <div id="compileStatus" class="status-msg" style="margin-top: 12px;"></div>
+    <div id="downloadsGrid" class="downloads-grid"></div>
+
+    <div id="editorCollapse" class="editor-collapse hidden">
+      <div id="mediacaoBox" style="background: var(--teal-soft); border: 1px solid #99f6e4; border-radius: 10px; padding: 12px 14px; margin-bottom: 14px;">
+        <strong style="color: var(--teal);">Orientações de Mediação (vão no Guia do Professor):</strong>
+        <ul id="mediacaoList" style="margin: 6px 0 0 18px; padding: 0; font-size: 0.88rem;"></ul>
+      </div>
+      <div style="margin-bottom:10px; display:flex; gap:10px; align-items:center; flex-wrap:wrap;"><button type="button" class="btn-edit-toggle" onclick="distribuirPontosAval()">⚖️ Distribuir Valor Total Igualmente nas Questões</button><span class="muted" style="font-size:0.82rem;">(Calculado automaticamente com base no Valor Total)</span></div>
+      <div id="textosReview"></div>
+      <div id="questoesReview"></div>
+    </div>
   </section>
 </main>
 
@@ -408,102 +609,84 @@ const SCHOOL_NAMES = {
 };
 
 const TIPO_LABELS = {
-  objetiva_adaptada: "Objetiva",
+  objetiva_adaptada: "Objetiva Adaptada",
   ligar_colunas: "Ligar Colunas",
-  completar_banco: "Completar (Banco)",
-  vf_visual: "V ou F",
-  ordenar_passos: "Ordenar Passos",
-  aberta_guiada: "Aberta Curta",
+  completar_banco: "Completar (Banco de Palavras)",
+  vf_visual: "Verdadeiro ou Falso Visual",
+  ordenar_passos: "Ordenar / Sequenciar",
+  aberta_guiada: "Aberta Guiada",
 };
 
-function setStatus(id, type, msg) {
+
+
+function distribuirPontosAval() {
+  const qs = CURRENT_DATA.questoes || [];
+  if (!qs.length) return;
+  const totalNum = parseFloat(String(document.getElementById("valorTotal")?.value || "10").replace(",", ".")) || 10;
+  const each = (totalNum / qs.length).toFixed(1).replace(".", ",");
+  qs.forEach(q => { q.valor = each; });
+  if (CURRENT_DATA.questoes && CURRENT_DATA.questoes.length && !CURRENT_DATA.questoes[0].valor) { const tn = parseFloat(String(document.getElementById('valorTotal')?.value || '10').replace(',', '.')) || 10; const ev = (tn / CURRENT_DATA.questoes.length).toFixed(1).replace('.', ','); CURRENT_DATA.questoes.forEach(q => { if (!q.valor) q.valor = ev; }); }
+    renderReview();
+}
+
+function toggleEditor() {
+  const wrap = document.getElementById("editorCollapse");
+  const btn = document.getElementById("btnToggleEditor");
+  if (!wrap || !btn) return;
+  const isHidden = wrap.classList.toggle("hidden");
+  btn.textContent = isHidden ? "✏️ Revisar / Editar Questões" : "🔼 Ocultar Editor de Questões";
+}
+
+function stepVal(id, delta) {
   const el = document.getElementById(id);
-  el.className = "status-bar " + type;
-  el.textContent = msg;
+  const min = parseInt(el.min || "0", 10);
+  const max = parseInt(el.max || "15", 10);
+  const next = Math.max(min, Math.min(max, (parseInt(el.value || "0", 10) || 0) + delta));
+  el.value = next;
 }
 
-async function init() {
-  try {
-    const [hRes, cRes] = await Promise.all([fetch("/api/health"), fetch("/api/adaptado/catalogo")]);
-    const health = await hRes.json();
-    CATALOGO = await cRes.json();
-    if (health.has_server_key) {
-      document.getElementById("apiKey").placeholder = "Chave Gemini configurada no servidor (opcional preencher)";
-    }
-    renderPerfis();
-    renderNiveis();
-    renderDisciplinas();
-    renderBnccChips();
-  } catch (e) {
-    setStatus("statusGen", "err", "Erro ao carregar catálogo: " + e.message);
-  }
+function updatePreview() {
+  const box = document.getElementById("typoPreview");
+  const tipo = document.getElementById("tipoFonte").value;
+  const tam = document.getElementById("tamanhoFonte").value;
+  const caixa = document.getElementById("caixaTexto").value;
+  const esp = "normal";
+
+  const sizePx = { "11pt": "14px", "12pt": "16px", "14pt": "19px", "17pt": "23px" }[tam] || "16px";
+  box.style.fontSize = sizePx;
+  box.style.fontFamily = tipo === "serif" ? "Georgia, 'Times New Roman', serif" : "Helvetica, Arial, sans-serif";
+  box.style.letterSpacing = tipo === "espacada" ? "0.06em" : "0";
+  box.style.lineHeight = (tipo === "espacada" || esp === "amplo") ? "1.65" : "1.35";
+  box.style.textTransform = caixa === "caixa_alta" ? "uppercase" : "none";
 }
 
-function renderPerfis() {
-  const grid = document.getElementById("perfilGrid");
-  grid.innerHTML = "";
-  Object.values(CATALOGO.perfis_deficiencia).forEach(p => {
-    const div = document.createElement("div");
-    div.className = "perfil-card" + (p.id === SELECTED_PERFIL ? " active" : "");
-    div.innerHTML = `<div class="p-title">${p.nome}</div><div class="p-desc">${p.resumo}</div>`;
-    div.onclick = () => {
-      SELECTED_PERFIL = p.id;
-      document.getElementById("caixaAlta").checked = (p.caixa_padrao === "caixa_alta");
-      document.getElementById("numAlternativas").value = String(p.num_alternativas_padrao || 3);
-      renderPerfis();
-    };
-    grid.appendChild(div);
+function selectPerfil(pid) {
+  SELECTED_PERFIL = pid;
+  document.querySelectorAll(".profile-card").forEach(c => {
+    c.classList.toggle("active", c.dataset.pid === pid);
   });
-}
-
-function renderNiveis() {
-  const sel = document.getElementById("nivelApoio");
-  sel.innerHTML = "";
-  Object.values(CATALOGO.niveis_apoio).forEach(n => {
-    const opt = document.createElement("option");
-    opt.value = n.id;
-    opt.textContent = n.nome;
-    if (n.id === "apoio_moderado") opt.selected = true;
-    sel.appendChild(opt);
-  });
-}
-
-function renderDisciplinas() {
-  const sel = document.getElementById("disciplina");
-  sel.innerHTML = "";
-  Object.keys(CATALOGO.profiles).forEach(d => {
-    const opt = document.createElement("option");
-    opt.value = d;
-    opt.textContent = d;
-    sel.appendChild(opt);
-  });
-  sel.onchange = () => { SELECTED_HABS.clear(); renderBnccChips(); };
-  document.getElementById("anoSerie").onchange = () => { SELECTED_HABS.clear(); renderBnccChips(); };
-}
-
-function syncHabsTextarea() {
-  const disc = document.getElementById("disciplina").value;
-  const ano = document.getElementById("anoSerie").value;
-  const temas = (CATALOGO.bncc[disc] && CATALOGO.bncc[disc][ano]) || {};
-  const descMap = {};
-  Object.values(temas).flat().forEach(it => {
-    const code = Array.isArray(it) ? it[0] : it.codigo;
-    const desc = Array.isArray(it) ? it[1] : it.descricao;
-    descMap[code] = desc;
-  });
-  const lines = Array.from(SELECTED_HABS).map(c => descMap[c] ? `${c} — ${descMap[c]}` : c);
-  document.getElementById("habilidades").value = lines.join("\n");
+  const p = CATALOGO.perfis_deficiencia[pid];
+  if (!p) return;
+  document.getElementById("tipoFonte").value = p.fonte_padrao;
+  document.getElementById("tamanhoFonte").value = p.tamanho_padrao;
+  document.getElementById("caixaTexto").value = p.caixa_padrao;
+  document.getElementById("espacamento").value = p.espacamento_padrao;
+  document.getElementById("numAlternativas").value = String(p.num_alternativas_padrao);
+  // 1-folha usa pontuação em vez de checklist
+  document.getElementById("incluirDicas").checked = !!p.incluir_dica_padrao;
+  document.getElementById("instrucoes").value = p.instrucoes_padrao;
+  updatePreview();
 }
 
 function renderBnccChips() {
-  const box = document.getElementById("bnccChips");
   const disc = document.getElementById("disciplina").value;
   const ano = document.getElementById("anoSerie").value;
+  const box = document.getElementById("bnccBox");
+  box.innerHTML = "";
   const temas = (CATALOGO.bncc[disc] && CATALOGO.bncc[disc][ano]) || {};
   const entries = Object.entries(temas);
-  box.innerHTML = "";
   if (!entries.length) {
-    box.textContent = "Nenhuma habilidade cadastrada para este filtro. Digite livremente abaixo.";
+    box.innerHTML = '<span class="muted">Nenhuma habilidade listada para esta combinação.</span>';
     return;
   }
   entries.forEach(([tema, lista]) => {
@@ -511,11 +694,11 @@ function renderBnccChips() {
     tDiv.className = "bncc-theme";
     tDiv.textContent = tema;
     box.appendChild(tDiv);
-    (lista || []).forEach(item => {
+    lista.forEach(item => {
       const code = Array.isArray(item) ? item[0] : item.codigo;
       const desc = Array.isArray(item) ? item[1] : item.descricao;
       const chip = document.createElement("span");
-      chip.className = "chip" + (SELECTED_HABS.has(code) ? " selected" : "");
+      chip.className = "bncc-chip" + (SELECTED_HABS.has(code) ? " selected" : "");
       chip.title = desc;
       chip.textContent = `${code}: ${desc.slice(0, 72)}${desc.length > 72 ? "…" : ""}`;
       chip.onclick = () => {
@@ -529,65 +712,97 @@ function renderBnccChips() {
   });
 }
 
-document.getElementById("escolaPreset").onchange = (e) => {
-  if (SCHOOL_NAMES[e.target.value]) {
-    document.getElementById("escolaNome").value = SCHOOL_NAMES[e.target.value];
-  }
-};
-
-function distribuirPontos() {
-  const qs = CURRENT_DATA.questoes || [];
-  if (!qs.length) return;
-  const totalNum = parseFloat(String(document.getElementById("valorTotal").value || "10").replace(",", ".")) || 10;
-  const each = (totalNum / qs.length).toFixed(1).replace(".", ",");
-  qs.forEach(q => { q.valor = each; });
-  renderEditor();
-}
-
-function renderEditor() {
-  const card = document.getElementById("cardReview");
-  const box = document.getElementById("questoesEditor");
-  const qs = CURRENT_DATA.questoes || [];
-  if (!qs.length) { card.style.display = "none"; return; }
-  card.style.display = "block";
-  box.innerHTML = "";
-  qs.forEach((q, idx) => {
-    const div = document.createElement("div");
-    div.className = "q-item";
-    div.innerHTML = `
-      <div class="q-head">
-        <div>
-          <span class="q-badge">Questão ${idx + 1} · ${TIPO_LABELS[q.tipo] || q.tipo}</span>
-          <span style="font-size:0.78rem; color:#475569; margin-left:6px;">${q.habilidade || ""}</span>
-        </div>
-        <div style="display:flex; align-items:center; gap:6px;">
-          <label style="margin:0;">Valor:</label>
-          <input type="text" value="${q.valor || ""}" style="width:72px; padding:4px 6px;" onchange="CURRENT_DATA.questoes[${idx}].valor = this.value">
-          <button type="button" class="btn btn-outline" style="padding:4px 8px; font-size:0.76rem;" onclick="removerQuestao(${idx})">Remover</button>
-        </div>
-      </div>
-      <label>Enunciado</label>
-      <textarea onchange="CURRENT_DATA.questoes[${idx}].enunciado = this.value">${q.enunciado || ""}</textarea>
-      <div style="margin-top:6px; font-size:0.82rem; color:#0f766e;"><strong>Gabarito:</strong> ${q.gabarito || ""}</div>
-    `;
-    box.appendChild(div);
+function syncHabsTextarea() {
+  const ta = document.getElementById("habilidades");
+  const disc = document.getElementById("disciplina").value;
+  const ano = document.getElementById("anoSerie").value;
+  const temas = (CATALOGO.bncc[disc] && CATALOGO.bncc[disc][ano]) || {};
+  const descMap = {};
+  Object.values(temas).flat().forEach(it => {
+    const code = Array.isArray(it) ? it[0] : it.codigo;
+    const desc = Array.isArray(it) ? it[1] : it.descricao;
+    descMap[code] = desc;
   });
+  const lines = Array.from(SELECTED_HABS).map(c => `${c} — ${descMap[c] || ""}`);
+  ta.value = lines.join("\n");
 }
 
-function removerQuestao(idx) {
-  CURRENT_DATA.questoes.splice(idx, 1);
-  renderEditor();
+function setStatus(id, type, msg) {
+  const el = document.getElementById(id);
+  el.className = `status-msg ${type}`;
+  el.textContent = msg;
 }
 
-async function gerarAvaliacao() {
+async function init() {
+  const [hRes, cRes] = await Promise.all([fetch("/api/health"), fetch("/api/adaptado/catalogo")]);
+  const health = await hRes.json();
+  CATALOGO = await cRes.json();
+
+  if (health.has_server_key) {
+    document.getElementById("apiKeyWrap").classList.add("hidden");
+  }
+
+  // Render perfis
+  const pGrid = document.getElementById("profileGrid");
+  Object.values(CATALOGO.perfis_deficiencia).forEach(p => {
+    const div = document.createElement("div");
+    div.className = "profile-card";
+    div.dataset.pid = p.id;
+    div.innerHTML = `<div class="p-title" style="color:${p.cor_hex}">${p.nome}</div><div class="p-desc">${p.resumo}</div>`;
+    div.onclick = () => selectPerfil(p.id);
+    pGrid.appendChild(div);
+  });
+
+  // Render níveis de apoio
+  const nSel = document.getElementById("nivelApoio");
+  Object.values(CATALOGO.niveis_apoio).forEach(n => {
+    const opt = document.createElement("option");
+    opt.value = n.id;
+    opt.textContent = n.nome;
+    nSel.appendChild(opt);
+  });
+  nSel.value = "apoio_moderado";
+  const updateNivelDesc = () => {
+    const nv = CATALOGO.niveis_apoio[nSel.value];
+    document.getElementById("nivelDesc").textContent = nv ? nv.descricao : "";
+  };
+  nSel.onchange = updateNivelDesc;
+  updateNivelDesc();
+
+  // Render disciplinas
+  const dSel = document.getElementById("disciplina");
+  Object.keys(CATALOGO.bncc).forEach(d => {
+    const opt = document.createElement("option");
+    opt.value = d;
+    opt.textContent = d;
+    dSel.appendChild(opt);
+  });
+  dSel.onchange = () => { SELECTED_HABS.clear(); renderBnccChips(); syncHabsTextarea(); };
+  document.getElementById("anoSerie").onchange = () => { SELECTED_HABS.clear(); renderBnccChips(); syncHabsTextarea(); };
+
+  document.getElementById("escolaPreset").onchange = (e) => {
+    if (SCHOOL_NAMES[e.target.value]) {
+      document.getElementById("escolaNome").value = SCHOOL_NAMES[e.target.value];
+    }
+  };
+
+  ["tipoFonte", "tamanhoFonte", "caixaTexto", "espacamento"].forEach(id => {
+    document.getElementById(id).onchange = updatePreview;
+  });
+
+  selectPerfil("DI");
+  renderBnccChips();
+}
+
+async function gerarAtividade() {
   const habs = document.getElementById("habilidades").value.trim();
   if (!habs) {
-    setStatus("statusGen", "err", "Selecione ou digite pelo menos uma habilidade ou tema.");
+    setStatus("statusMsg", "error", "Selecione ao menos uma habilidade BNCC ou digite o tema da atividade.");
     return;
   }
   const btn = document.getElementById("btnGerar");
   btn.disabled = true;
-  setStatus("statusGen", "info", "Gerando avaliação adaptada compacta com Gemini...");
+  setStatus("statusMsg", "info", "Gerando atividade adaptada com Gemini... aguarde alguns segundos.");
 
   const fd = new FormData();
   fd.append("disciplina", document.getElementById("disciplina").value);
@@ -606,38 +821,111 @@ async function gerarAvaliacao() {
   fd.append("incluir_dicas", document.getElementById("incluirDicas").checked);
   fd.append("incluir_visuais", document.getElementById("incluirVisuais").checked);
   fd.append("observacoes", document.getElementById("observacoes").value);
-  fd.append("api_key", document.getElementById("apiKey").value);
+  const k = document.getElementById("apiKey").value.trim();
+  if (k) fd.append("api_key", k);
 
   try {
     const res = await fetch("/api/aval-adaptada/generate", { method: "POST", body: fd });
     const data = await res.json();
-    if (!res.ok) throw new Error(data.detail || "Falha ao gerar avaliação.");
+    if (!res.ok) throw new Error(data.detail || "Falha ao gerar atividade.");
     CURRENT_DATA = data;
-    distribuirPontos();
-    setStatus("statusGen", "ok", `Pronto! ${CURRENT_DATA.questoes.length} questão(ões) gerada(s). Revise abaixo e clique em Gerar PDF.`);
-  } catch (e) {
-    setStatus("statusGen", "err", e.message);
+    renderReview();
+    setStatus("statusMsg", "ok", `Atividade gerada com sucesso (${data.questoes.length} questões)! Revise abaixo e clique em Compilar PDFs.`);
+    document.getElementById("reviewSection").classList.remove("hidden");
+    document.getElementById("reviewSection").scrollIntoView({ behavior: "smooth" });
+  } catch (err) {
+    setStatus("statusMsg", "error", err.message);
   } finally {
     btn.disabled = false;
   }
 }
 
-function b64ToBlob(b64, mime) {
-  const bin = atob(b64);
-  const bytes = new Uint8Array(bin.length);
-  for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
-  return new Blob([bytes], { type: mime });
+function renderReview() {
+  const mList = document.getElementById("mediacaoList");
+  mList.innerHTML = "";
+  (CURRENT_DATA.orientacoes_mediacao_geral || []).forEach(o => {
+    const li = document.createElement("li");
+    li.textContent = o;
+    mList.appendChild(li);
+  });
+
+  const tBox = document.getElementById("textosReview");
+  tBox.innerHTML = "";
+  (CURRENT_DATA.textos_base || []).forEach((tb, i) => {
+    const div = document.createElement("div");
+    div.className = "review-q";
+    div.style.borderLeftColor = "#0f766e";
+    div.innerHTML = `
+      <div class="review-q-head"><strong>${tb.id}: ${tb.titulo || ""}</strong><span class="tag">${tb.genero || "Texto de Apoio"}</span></div>
+      <label>Conteúdo do texto de apoio</label>
+      <textarea onchange="CURRENT_DATA.textos_base[${i}].conteudo = this.value">${tb.conteudo || ""}</textarea>
+    `;
+    tBox.appendChild(div);
+  });
+
+  const qBox = document.getElementById("questoesReview");
+  qBox.innerHTML = "";
+  (CURRENT_DATA.questoes || []).forEach((q, i) => {
+    const div = document.createElement("div");
+    div.className = "review-q";
+    let extraHtml = "";
+    if (q.tipo === "objetiva_adaptada" && q.alternativas) {
+      extraHtml = `<div class="muted" style="margin-top:6px;"><strong>Alternativas:</strong> ${q.alternativas.map((a, idx) => `(${String.fromCharCode(97+idx)}) ${a}`).join(" &nbsp;|&nbsp; ")}</div>`;
+    } else if (q.tipo === "ligar_colunas" && q.pares_ligar) {
+      extraHtml = `<div class="muted" style="margin-top:6px;"><strong>Pares:</strong> ${q.pares_ligar.map(p => `${p.esquerda} ↔ ${p.direita}`).join(" &nbsp;|&nbsp; ")}</div>`;
+    } else if (q.tipo === "completar_banco") {
+      extraHtml = `<div class="muted" style="margin-top:6px;"><strong>Banco:</strong> ${(q.banco_palavras || []).join(", ")}<br><strong>Frases:</strong> ${(q.frases_lacunas || []).join(" / ")}</div>`;
+    } else if (q.tipo === "vf_visual" && q.afirmacoes_vf) {
+      extraHtml = `<div class="muted" style="margin-top:6px;"><strong>Afirmações:</strong> ${q.afirmacoes_vf.map(a => `[${a.correta ? "V" : "F"}] ${a.afirmacao}`).join(" &nbsp;|&nbsp; ")}</div>`;
+    } else if (q.tipo === "ordenar_passos" && q.passos_ordenar) {
+      extraHtml = `<div class="muted" style="margin-top:6px;"><strong>Passos embaralhados:</strong> ${q.passos_ordenar.join(" | ")}</div>`;
+    }
+
+    div.innerHTML = `
+      <div class="review-q-head">
+        <div><strong>Atividade ${i+1}</strong> — <span class="tag">${TIPO_LABELS[q.tipo] || q.tipo}</span> <span class="muted">${q.habilidade || ""}</span></div>
+        <button type="button" class="btn btn-outline" style="padding:4px 10px; font-size:0.78rem;" onclick="removeQuestao(${i})">Remover</button>
+      </div>
+      <div class="grid-2">
+        <div>
+          <label>Comando curto</label>
+          <input type="text" value="${(q.comando_curto || "").replace(/"/g, "&quot;")}" onchange="CURRENT_DATA.questoes[${i}].comando_curto = this.value">
+        </div>
+        <div>
+          <label>Dica (opcional)</label>
+          <input type="text" value="${(q.dica || "").replace(/"/g, "&quot;")}" onchange="CURRENT_DATA.questoes[${i}].dica = this.value">
+        </div>
+      </div>
+      <div style="margin-top:8px;">
+        <label>Enunciado</label>
+        <textarea onchange="CURRENT_DATA.questoes[${i}].enunciado = this.value">${q.enunciado || ""}</textarea>
+      </div>
+      ${extraHtml}
+      <div class="grid-2" style="margin-top:8px;">
+        <div>
+          <label>Gabarito</label>
+          <input type="text" value="${(q.gabarito || "").replace(/"/g, "&quot;")}" onchange="CURRENT_DATA.questoes[${i}].gabarito = this.value">
+        </div>
+        <div>
+          <label>Dica de Mediação (Guia do Professor)</label>
+          <input type="text" value="${(q.mediacao_professor || "").replace(/"/g, "&quot;")}" onchange="CURRENT_DATA.questoes[${i}].mediacao_professor = this.value">
+        </div>
+      </div>
+    `;
+    qBox.appendChild(div);
+  });
+}
+
+function removeQuestao(idx) {
+  CURRENT_DATA.questoes.splice(idx, 1);
+  renderReview();
 }
 
 async function compilarPdfs() {
-  if (!CURRENT_DATA.questoes || !CURRENT_DATA.questoes.length) {
-    setStatus("statusPdf", "err", "Gere as questões no Passo 3 antes de compilar o PDF.");
-    return;
-  }
   const btn = document.getElementById("btnCompilar");
   btn.disabled = true;
-  document.getElementById("downloadsArea").innerHTML = "";
-  setStatus("statusPdf", "info", "Compilando PDF da Avaliação Adaptada (1 Folha) e Gabarito...");
+  document.getElementById("downloadsGrid").innerHTML = "";
+  setStatus("compileStatus", "info", "Compilando PDFs com LaTeX (Atividade Adaptada + Guia do Professor)...");
 
   const fd = new FormData();
   fd.append("escola_preset", document.getElementById("escolaPreset").value);
@@ -646,51 +934,49 @@ async function compilarPdfs() {
   fd.append("estudante_nome", document.getElementById("estudanteNome").value);
   fd.append("disciplina", document.getElementById("disciplina").value);
   fd.append("ano_serie", document.getElementById("anoSerie").value);
-  fd.append("titulo_avaliacao", document.getElementById("tituloAvaliacao").value);
+  fd.append("titulo_avaliacao", document.getElementById("tituloAtividade").value);
+  fd.append("valor_total", document.getElementById("valorTotal").value || "10,0");
+  fd.append("colunas", document.getElementById("colunas").value || "1");
+  fd.append("mostrar_valor", document.getElementById("mostrarValor").checked);
   fd.append("instrucoes", document.getElementById("instrucoes").value);
-  fd.append("valor_total", document.getElementById("valorTotal").value);
   fd.append("perfil_id", SELECTED_PERFIL);
   fd.append("nivel_apoio_id", document.getElementById("nivelApoio").value);
   fd.append("tamanho_fonte", document.getElementById("tamanhoFonte").value);
   fd.append("tipo_fonte", document.getElementById("tipoFonte").value);
-  fd.append("caixa_alta", document.getElementById("caixaAlta").checked);
-  fd.append("colunas", document.getElementById("colunas").value);
+  fd.append("caixa_alta", document.getElementById("caixaTexto").value === "caixa_alta");
+  // colunas já enviado
   fd.append("mostrar_bncc", document.getElementById("mostrarBncc").checked);
-  fd.append("mostrar_valor", document.getElementById("mostrarValor").checked);
+  // mostrar_valor já enviado
   fd.append("incluir_latex", document.getElementById("incluirLatex").checked);
   fd.append("orientacoes_mediacao_json", JSON.stringify(CURRENT_DATA.orientacoes_mediacao_geral || []));
   fd.append("textos_json", JSON.stringify(CURRENT_DATA.textos_base || []));
   fd.append("questoes_json", JSON.stringify(CURRENT_DATA.questoes || []));
 
-  const logoInput = document.getElementById("logoFile");
-  if (logoInput.files && logoInput.files[0]) {
-    fd.append("logo_file", logoInput.files[0]);
-  }
+  const lf = document.getElementById("logoFile").files[0];
+  if (lf) fd.append("logo_file", lf);
 
   try {
     const res = await fetch("/api/aval-adaptada/compile-pdfs", { method: "POST", body: fd });
     const data = await res.json();
-    if (!res.ok) throw new Error(data.detail || "Erro ao compilar PDFs.");
+    if (!res.ok) throw new Error(data.detail || "Falha ao compilar PDFs.");
 
-    if (data.num_paginas === 1) {
-      setStatus("statusPdf", "ok", "✅ Perfeito! A avaliação coube inteira em 1 folha A4 (frente única). Baixe os arquivos abaixo:");
-    } else {
-      setStatus("statusPdf", "warn", `⚠️ A avaliação ficou com ${data.num_paginas} páginas. Para caber em 1 folha, reduza 1 questão, diminua a fonte para 11pt ou ative 2 colunas.`);
-    }
-
-    const dlArea = document.getElementById("downloadsArea");
-    (data.files || []).forEach(f => {
-      const blob = b64ToBlob(f.b64, f.mime || "application/pdf");
+    const grid = document.getElementById("downloadsGrid");
+    data.files.forEach(f => {
+      const bin = atob(f.b64);
+      const arr = new Uint8Array(bin.length);
+      for (let i = 0; i < bin.length; i++) arr[i] = bin.charCodeAt(i);
+      const blob = new Blob([arr], { type: f.mime });
       const url = URL.createObjectURL(blob);
       const a = document.createElement("a");
       a.href = url;
       a.download = f.filename;
-      a.className = "btn " + (f.filename.endsWith(".pdf") ? "btn-primary" : "btn-outline");
-      a.textContent = "⬇️ Baixar " + f.filename;
-      dlArea.appendChild(a);
+      a.className = f.filename.endsWith(".pdf") ? "btn btn-primary" : "btn btn-outline";
+      a.textContent = `⬇ Baixar ${f.filename}`;
+      grid.appendChild(a);
     });
-  } catch (e) {
-    setStatus("statusPdf", "err", e.message);
+    setStatus("compileStatus", "ok", "PDFs compilados com sucesso! Clique abaixo para baixar.");
+  } catch (err) {
+    setStatus("compileStatus", "error", err.message);
   } finally {
     btn.disabled = false;
   }

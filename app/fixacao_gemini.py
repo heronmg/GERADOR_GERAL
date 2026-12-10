@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
 import json
+import re
 from typing import List
 
 from google import genai
@@ -7,17 +8,46 @@ from google.genai import types
 from pydantic import BaseModel, Field
 
 
+def repair_latex_json_escapes(text: str) -> str:
+    """Repara comandos LaTeX corrompidos quando o JSON interpreta \\t, \\b, \\f, \\r, \\n como caracteres de controle."""
+    if not text:
+        return ""
+    s = str(text)
+
+    # Restaura \t -> \times, \text, \tan, \theta, \triangle, \to, \top
+    s = re.sub(r"\t(imes|ext|an|heta|riangle|op|o\b)", r"\\t\1", s)
+    # Restaura \b -> \begin, \big, \Big, \binom, \bar, \boldsymbol, \beta
+    s = re.sub(r"\x08(egin|ig|inom|ar|oldsymbol|eta)", r"\\b\1", s)
+    # Restaura \f -> \frac, \forall
+    s = re.sub(r"\x0c(rac|orall)", r"\\f\1", s)
+    # Restaura \r -> \right, \rho, \rm
+    s = re.sub(r"\r(ight|ho|m\b)", r"\\r\1", s)
+    # Restaura \n -> \neq, \not
+    s = re.sub(r"\n(eq\b|ot\b)", r"\\n\1", s)
+
+    # Também repara casos onde espaços/caracteres substituíram \times ou \big/ (ex.: "  imes ", " ig/ ")
+    s = re.sub(r"(?<![A-Za-z\\])\bimes\b", r"\\times", s)
+    s = re.sub(r"(?<![A-Za-z\\])\big/", r"\\div ", s)
+    s = re.sub(r"\\big/", r"\\div ", s)
+    s = re.sub(r"(?<![A-Za-z\\])\brac\{", r"\\frac{", s)
+    s = re.sub(r"(?<![A-Za-z\\])\bdfrac\{", r"\\dfrac{", s)
+
+    # Remove quaisquer caracteres de controle remanescentes (exceto quebra de linha)
+    s = re.sub(r"[\x00-\x08\x0b\x0c\x0e-\x1f]", " ", s)
+    return s.strip()
+
+
 class FixacaoItem(BaseModel):
     enunciado: str = Field(
         description=(
             "Exercício ultracondensado pronto para lista de fixação repetitiva em múltiplas colunas. "
-            "Para Matemática/Física use notação LaTeX limpa entre $...$ (ex.: '$3x - 5 = 16$', "
-            "'$\\begin{cases} x + y = 8 \\\\ x - y = 2 \\end{cases}$', '$\\dfrac{2}{3} + \\dfrac{1}{6} =$'). "
+            "Para Matemática/Física use $...$ com símbolos simples (use × ou \\\\times, ÷ ou \\\\div, \\\\dfrac{a}{b}, "
+            "\\\\begin{cases} ... \\\\end{cases}). Em JSON SEMPRE duplique a barra invertida (\\\\times, \\\\div, \\\\dfrac). "
             "Para outras disciplinas use frase/comando curtíssimo de 1 linha com lacuna '____' quando aplicável."
         )
     )
     gabarito: str = Field(
-        description="Resposta curta e direta do exercício (ex.: '$x = 7$', '$(5, 3)$', 'porque', 'Célula vegetal')."
+        description="Resposta curta e direta do exercício (ex.: 'x = 7', '(5, 3)', '12', 'porque', 'Célula vegetal')."
     )
 
 
@@ -41,13 +71,14 @@ def generate_fixacao_list(
 
     obs_block = f"\nOBSERVAÇÕES ESPECÍFICAS DO PROFESSOR:\n{observacoes[:4000]}\n" if observacoes.strip() else ""
 
-    math_rules = ""
     if disciplina in ("Matemática", "Ciências"):
         math_rules = (
-            "- Em cálculos, equações, frações, potências e sistemas, use LaTeX limpo entre $...$ "
-            "(ex.: `$2x + 4 = 10$`, `$\\dfrac{3}{4} + \\dfrac{1}{2} =$`, `$\\begin{cases} x + y = 8 \\\\ x - y = 2 \\end{cases}$`).\n"
+            "- Em operações básicas, prefira usar os símbolos Unicode × (multiplicação) e ÷ (divisão) dentro de $...$ "
+            "(ex.: `$(15 + 3) × 4 =$`, `$40 - 10 ÷ 2 =$`), pois eles nunca quebram no JSON e o compilador converte automaticamente para \\times e \\div!\n"
+            "- Quando precisar de comandos LaTeX (como frações, raízes, potências ou sistemas), SEMPRE escape a barra invertida no JSON usando DUAS barras: `\\\\dfrac{3}{4}`, `\\\\sqrt{25}`, `\\\\begin{cases} x + y = 8 \\\\\\\\ x - y = 2 \\\\end{cases}`. NUNCA use `\\big/` para divisão.\n"
             "- Prefira números inteiros e resultados exatos/limpos para treino fluido de fixação.\n"
-            "- NÃO escreva texto longo antes de cada conta (ex.: evite repetir 'Resolva a equação:' em todos os 30 itens — coloque a instrução UMA vez em 'instrucoes_sugeridas' e deixe cada item apenas com a expressão/exercício puro!).\n"
+            "- Em Geometria, dê as medidas diretamente de forma ultracondensada (ex.: 'Retângulo de base $8\\text{ cm}$ e altura $5\\text{ cm}$. Área = ?', 'Triângulo retângulo com catetos $6$ e $8$. Hipotenusa = ?').\n"
+            "- NÃO repita o comando geral em todos os itens — coloque a instrução UMA vez em 'instrucoes_sugeridas'.\n"
         )
     else:
         math_rules = (
@@ -83,7 +114,14 @@ Regras obrigatórias:
     )
 
     data = json.loads(response.text)
+    cleaned_ex = []
+    for item in data.get("exercicios", []):
+        cleaned_ex.append({
+            "enunciado": repair_latex_json_escapes(item.get("enunciado", "")),
+            "gabarito": repair_latex_json_escapes(item.get("gabarito", "")),
+        })
+
     return {
-        "instrucoes_sugeridas": data.get("instrucoes_sugeridas", ""),
-        "exercicios": data.get("exercicios", []),
+        "instrucoes_sugeridas": repair_latex_json_escapes(data.get("instrucoes_sugeridas", "")),
+        "exercicios": cleaned_ex,
     }

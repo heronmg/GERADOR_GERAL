@@ -1,3 +1,23 @@
+import re
+
+def repair_latex_json_escapes(text: str) -> str:
+    """Repara comandos LaTeX corrompidos quando o JSON interpreta \\t, \\b, \\f, \\r, \\n como caracteres de controle."""
+    if not text:
+        return ""
+    s = str(text)
+    s = re.sub(r"\t(imes|ext|an|heta|riangle|op|o\b)", r"\\t\1", s)
+    s = re.sub(r"\x08(egin|ig|inom|ar|oldsymbol|eta)", r"\\b\1", s)
+    s = re.sub(r"\x0c(rac|orall)", r"\\f\1", s)
+    s = re.sub(r"\r(ight|ho|m\b)", r"\\r\1", s)
+    s = re.sub(r"\n(eq\b|ot\b)", r"\\n\1", s)
+    s = re.sub(r"(?<![A-Za-z\\])\bimes\b", r"\\times", s)
+    s = re.sub(r"(?<![A-Za-z\\])\big/", r"\\div ", s)
+    s = re.sub(r"\\big/", r"\\div ", s)
+    s = re.sub(r"(?<![A-Za-z\\])\brac\{", r"\\frac{", s)
+    s = re.sub(r"(?<![A-Za-z\\])\bdfrac\{", r"\\dfrac{", s)
+    s = re.sub(r"[\x00-\x08\x0b\x0c\x0e-\x1f]", " ", s)
+    return s.strip()
+
 # -*- coding: utf-8 -*-
 from typing import List
 from .adaptado_latex import sanitize_latex_text
@@ -43,7 +63,7 @@ def render_fixacao_tex(
 
     items_lines = []
     for ex in exercicios:
-        enunc = sanitize_latex_text(ex.get("enunciado", ""))
+        enunc = sanitize_latex_text(repair_latex_json_escapes(ex.get("enunciado", "")))
         if enunc:
             items_lines.append(f"        \\item {enunc}")
 
@@ -142,7 +162,7 @@ def render_gabarito_fixacao_tex(
 ) -> str:
     items = []
     for ex in exercicios:
-        gab = sanitize_latex_text(ex.get("gabarito", ""))
+        gab = sanitize_latex_text(repair_latex_json_escapes(ex.get("gabarito", "")))
         items.append(f"  \\item {gab}")
 
     return (

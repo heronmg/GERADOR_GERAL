@@ -162,6 +162,7 @@
   }
   .dl-grid { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; }
 </style>
+  <link rel="stylesheet" href="/static/unified.css?v=3">
 </head>
 <body>
 <header class="sub-hero">
@@ -227,10 +228,18 @@
     <div id="statusGen" class="status-bar"></div>
   </section>
 
-  <!-- PASSO 3: REVISÃO RÁPIDA -->
+  <!-- PASSO 3: REVISÃO RÁPIDA (RECOLHÍVEL) -->
   <section class="card" id="cardReview" style="display:none;">
-    <h2><span class="step-num">3</span> Revisar Exercícios e Gabaritos (<span id="countEx">0</span> itens)</h2>
-    <div id="exEditor" class="ex-grid"></div>
+    <div class="review-head-bar">
+      <h2><span class="step-num">3</span> Lista Pronta (<span id="countEx">0</span> exercícios)</h2>
+      <button type="button" id="btnToggleEditor" class="btn-edit-toggle" onclick="toggleFixEditor()">
+        ✏️ Revisar / Editar Exercícios
+      </button>
+    </div>
+    <p style="margin:0; font-size:0.86rem; color:var(--muted);">Você já pode compilar os PDFs no Passo 4 abaixo, ou clicar em <strong>Revisar / Editar Exercícios</strong> para ajustar algum item.</p>
+    <div id="editorCollapse" class="editor-collapse hidden">
+      <div id="exEditor" class="ex-grid"></div>
+    </div>
   </section>
 
   <!-- PASSO 4: LAYOUT 2 POR FOLHA & COMPILAÇÃO -->
@@ -318,6 +327,15 @@ const SCHOOL_NAMES = {
   JOAQUIM: "EMEF Prof. Joaquim de Campos",
   ANA: "EMEIEF Profª Ana de Barros Sernigói",
 };
+
+
+function toggleFixEditor() {
+  const wrap = document.getElementById("editorCollapse");
+  const btn = document.getElementById("btnToggleEditor");
+  if (!wrap || !btn) return;
+  const isHidden = wrap.classList.toggle("hidden");
+  btn.textContent = isHidden ? "✏️ Revisar / Editar Exercícios" : "🔼 Ocultar Editor de Exercícios";
+}
 
 function setStatus(id, type, msg) {
   const el = document.getElementById(id);

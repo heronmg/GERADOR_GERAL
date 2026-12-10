@@ -302,6 +302,7 @@
   .hidden { display: none !important; }
   .muted { color: var(--muted); font-size: 0.84rem; }
 </style>
+  <link rel="stylesheet" href="/static/unified.css?v=3">
 </head>
 <body>
 <header>
@@ -556,7 +557,7 @@
 
     <div id="apiKeyWrap" style="margin-top: 12px;">
       <label for="apiKey">Chave da Gemini API (Google AI Studio)</label>
-      <input type="password" id="apiKey" placeholder="Cole sua GEMINI_API_KEY aqui (ou configure no servidor Render)">
+      <input type="password" id="apiKey" placeholder="Cole sua GEMINI_API_KEY aqui (ou configure no servidor Cloud Run)">
     </div>
 
     <div class="actions-bar">
@@ -569,26 +570,32 @@
     <div id="statusMsg" class="status-msg" style="margin-top: 12px;"></div>
   </section>
 
-  <!-- PASSO 6: REVISÃO E COMPILAÇÃO PDF -->
+  <!-- PASSO 6: COMPILAR, BAIXAR E REVISAR -->
   <section id="reviewSection" class="card hidden">
-    <h2><span class="step-num">6</span> Revisar Atividade e Gerar PDFs</h2>
-    <p class="muted" style="margin-top:-6px;">Você pode editar qualquer enunciado, dica ou gabarito abaixo antes de gerar os PDFs.</p>
-
-    <div id="mediacaoBox" style="background: var(--teal-soft); border: 1px solid #99f6e4; border-radius: 10px; padding: 12px 14px; margin-bottom: 14px;">
-      <strong style="color: var(--teal);">Orientações de Mediação (vão no Guia do Professor):</strong>
-      <ul id="mediacaoList" style="margin: 6px 0 0 18px; padding: 0; font-size: 0.88rem;"></ul>
+    <div class="review-head-bar">
+      <h2><span class="step-num">6</span> Atividade Pronta — Compilar e Baixar PDFs</h2>
+      <button type="button" id="btnToggleEditor" class="btn-edit-toggle" onclick="toggleEditor()">
+        ✏️ Revisar / Editar Questões
+      </button>
     </div>
+    <p class="muted" style="margin-top:0;">Compile e baixe os PDFs diretamente abaixo, ou clique em <strong>Revisar / Editar Questões</strong> para ajustar enunciados, dicas ou gabaritos.</p>
 
-    <div id="textosReview"></div>
-    <div id="questoesReview"></div>
-
-    <div class="actions-bar">
+    <div class="actions-bar" style="margin-top:10px;">
       <button type="button" id="btnCompilar" class="btn btn-teal" onclick="compilarPdfs()">
         📄 Compilar PDFs (Atividade + Guia do Professor)
       </button>
     </div>
     <div id="compileStatus" class="status-msg" style="margin-top: 12px;"></div>
     <div id="downloadsGrid" class="downloads-grid"></div>
+
+    <div id="editorCollapse" class="editor-collapse hidden">
+      <div id="mediacaoBox" style="background: var(--teal-soft); border: 1px solid #99f6e4; border-radius: 10px; padding: 12px 14px; margin-bottom: 14px;">
+        <strong style="color: var(--teal);">Orientações de Mediação (vão no Guia do Professor):</strong>
+        <ul id="mediacaoList" style="margin: 6px 0 0 18px; padding: 0; font-size: 0.88rem;"></ul>
+      </div>
+      <div id="textosReview"></div>
+      <div id="questoesReview"></div>
+    </div>
   </section>
 </main>
 
@@ -613,6 +620,15 @@ const TIPO_LABELS = {
   ordenar_passos: "Ordenar / Sequenciar",
   aberta_guiada: "Aberta Guiada",
 };
+
+
+function toggleEditor() {
+  const wrap = document.getElementById("editorCollapse");
+  const btn = document.getElementById("btnToggleEditor");
+  if (!wrap || !btn) return;
+  const isHidden = wrap.classList.toggle("hidden");
+  btn.textContent = isHidden ? "✏️ Revisar / Editar Questões" : "🔼 Ocultar Editor de Questões";
+}
 
 function stepVal(id, delta) {
   const el = document.getElementById(id);

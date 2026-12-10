@@ -107,6 +107,17 @@ def health():
     return {"status": "ok", "has_server_key": has_server_key}
 
 
+
+
+@app.get("/static/{filename}")
+def get_static_file(filename: str):
+    safe_name = os.path.basename(filename)
+    path = os.path.join(STATIC_DIR, safe_name)
+    if not os.path.isfile(path):
+        raise HTTPException(status_code=404, detail="Arquivo estático não encontrado.")
+    return FileResponse(path)
+
+
 @app.get("/assets/{filename}")
 def get_asset(filename: str):
     safe_name = os.path.basename(filename)
