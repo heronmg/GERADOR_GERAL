@@ -1,0 +1,736 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gerador de Simulados SAEB — 5º e 9º Ano (LP e Matemática)</title>
+<style>
+  :root {
+    --bg: #f4f7fb;
+    --card: #ffffff;
+    --ink: #0f172a;
+    --muted: #475569;
+    --border: #dbe3ef;
+    --primary: #1d4ed8;
+    --primary-soft: #eff6ff;
+    --teal: #0f766e;
+    --teal-soft: #f0fdfa;
+    --danger: #b91c1c;
+    --radius: 14px;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.5;
+  }
+  header {
+    background: linear-gradient(135deg, #1e3a8a 0%, #0f766e 100%);
+    color: #fff;
+    padding: 22px 20px;
+    box-shadow: 0 4px 18px rgba(15, 23, 42, 0.14);
+  }
+  .header-inner {
+    max-width: 1120px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+  }
+  header h1 { margin: 0; font-size: 1.5rem; letter-spacing: -0.01em; }
+  header p { margin: 4px 0 0; opacity: 0.92; font-size: 0.94rem; }
+  .badge-pill {
+    background: rgba(255,255,255,0.18);
+    border: 1px solid rgba(255,255,255,0.3);
+    padding: 6px 14px;
+    border-radius: 999px;
+    font-size: 0.84rem;
+    font-weight: 600;
+  }
+  main {
+    max-width: 1120px;
+    margin: 20px auto 60px;
+    padding: 0 16px;
+    display: grid;
+    gap: 18px;
+  }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 20px 22px;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+  }
+  .card h2 {
+    margin: 0 0 14px;
+    font-size: 1.12rem;
+    color: #1e3a8a;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .step-num {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: var(--primary);
+    color: #fff;
+    font-size: 0.85rem;
+    font-weight: 700;
+    flex-shrink: 0;
+  }
+  .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; }
+  .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; }
+  label {
+    display: block;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #334155;
+    margin-bottom: 5px;
+  }
+  input[type="text"], input[type="password"], input[type="number"], select, textarea {
+    width: 100%;
+    padding: 9px 11px;
+    border: 1px solid #cbd5e1;
+    border-radius: 9px;
+    font-size: 0.93rem;
+    font-family: inherit;
+    background: #fff;
+  }
+  textarea { resize: vertical; min-height: 68px; }
+  input:focus, select:focus, textarea:focus {
+    outline: none;
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(29, 78, 216, 0.14);
+  }
+  .stats-bar {
+    margin-top: 10px;
+    padding: 9px 12px;
+    border-radius: 10px;
+    background: var(--teal-soft);
+    border: 1px solid #99f6e4;
+    color: var(--teal);
+    font-size: 0.84rem;
+    font-weight: 600;
+  }
+  .desc-box {
+    max-height: 230px;
+    overflow-y: auto;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 10px;
+    background: #f8fafc;
+    margin-top: 8px;
+  }
+  .desc-eixo {
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: var(--teal);
+    margin: 8px 0 4px;
+    text-transform: uppercase;
+  }
+  .desc-chip {
+    display: inline-block;
+    margin: 3px 4px 3px 0;
+    padding: 5px 9px;
+    border-radius: 8px;
+    border: 1px solid #cbd5e1;
+    background: #fff;
+    font-size: 0.8rem;
+    cursor: pointer;
+    transition: 0.12s;
+  }
+  .desc-chip:hover { border-color: var(--primary); background: var(--primary-soft); }
+  .desc-chip.selected {
+    background: var(--primary);
+    color: #fff;
+    border-color: var(--primary);
+  }
+  .checks-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-top: 12px;
+  }
+  .check-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    font-size: 0.88rem;
+    font-weight: 500;
+    cursor: pointer;
+  }
+  .check-item input { width: 17px; height: 17px; cursor: pointer; }
+  .school-preview {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 12px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: #f8fafc;
+    margin-top: 10px;
+  }
+  .school-preview img {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+    border-radius: 6px;
+    background: #fff;
+    border: 1px solid #e2e8f0;
+    padding: 2px;
+  }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 11px 20px;
+    border-radius: 10px;
+    border: none;
+    font-size: 0.95rem;
+    font-weight: 700;
+    cursor: pointer;
+    text-decoration: none;
+    transition: 0.15s;
+  }
+  .btn-primary { background: var(--primary); color: #fff; }
+  .btn-primary:hover { background: #1e40af; }
+  .btn-teal { background: var(--teal); color: #fff; }
+  .btn-teal:hover { background: #115e59; }
+  .btn-outline { background: #fff; color: var(--ink); border: 1px solid #cbd5e1; }
+  .btn-outline:hover { background: #f1f5f9; }
+  .btn:disabled { opacity: 0.6; cursor: not-allowed; }
+  .actions-bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+    margin-top: 14px;
+  }
+  .status-msg {
+    font-size: 0.9rem;
+    font-weight: 600;
+    padding: 10px 14px;
+    border-radius: 10px;
+    display: none;
+    white-space: pre-wrap;
+  }
+  .status-msg.info { display: block; background: var(--primary-soft); color: #1e40af; }
+  .status-msg.error { display: block; background: #fef2f2; color: var(--danger); border: 1px solid #fecaca; }
+  .status-msg.ok { display: block; background: var(--teal-soft); color: var(--teal); border: 1px solid #99f6e4; }
+  .downloads-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 14px;
+  }
+  .review-q {
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--primary);
+    border-radius: 10px;
+    padding: 14px;
+    margin-bottom: 12px;
+    background: #fcfdff;
+  }
+  .review-q-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 10px;
+  }
+  .tag {
+    display: inline-block;
+    padding: 3px 9px;
+    border-radius: 999px;
+    font-size: 0.76rem;
+    font-weight: 700;
+    background: var(--primary-soft);
+    color: var(--primary);
+  }
+  .muted { color: var(--muted); font-size: 0.84rem; }
+  .hidden { display: none !important; }
+  .stepper { display: flex; align-items: center; gap: 8px; }
+  .stepper button {
+    width: 34px; height: 34px; border-radius: 8px;
+    border: 1px solid #cbd5e1; background: #fff;
+    font-size: 1.1rem; font-weight: 700; cursor: pointer;
+  }
+  .stepper button:hover { background: var(--primary-soft); border-color: var(--primary); }
+  .stepper input { width: 72px; text-align: center; font-weight: 700; }
+</style>
+</head>
+<body>
+<header>
+  <div class="header-inner">
+    <div>
+      <h1>Gerador de Simulados SAEB — 5º e 9º Ano</h1>
+      <p>Língua Portuguesa e Matemática • Matriz SAEB • Prova, Gabarito Comentado, Cartão-Resposta e Slides em PDF</p>
+    </div>
+    <span class="badge-pill">Página Única • Downloads Individuais</span>
+  </div>
+</header>
+
+<main>
+  <!-- PASSO 1: DISCIPLINA, ANO E DESCRITORES SAEB -->
+  <section class="card">
+    <h2><span class="step-num">1</span> Disciplina, Ano e Descritores SAEB</h2>
+    <div class="grid-2">
+      <div>
+        <label for="disciplina">Disciplina</label>
+        <select id="disciplina">
+          <option value="Matemática">Matemática</option>
+          <option value="Língua Portuguesa">Língua Portuguesa</option>
+        </select>
+      </div>
+      <div>
+        <label for="anoSerie">Ano / Série</label>
+        <select id="anoSerie">
+          <option value="9º Ano">9º Ano</option>
+          <option value="5º Ano">5º Ano</option>
+        </select>
+      </div>
+    </div>
+
+    <div id="bancoStatsBar" class="stats-bar">Carregando matriz SAEB e banco de referência...</div>
+
+    <div style="margin-top: 12px;">
+      <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px;">
+        <label style="margin:0;">Clique nos descritores SAEB abaixo para selecionar</label>
+        <div style="display:flex; gap:8px;">
+          <button type="button" class="btn btn-outline" style="padding:4px 10px; font-size:0.78rem;" onclick="clearDescritores()">Limpar seleção</button>
+        </div>
+      </div>
+      <div id="descBox" class="desc-box">Carregando descritores...</div>
+    </div>
+
+    <div style="margin-top: 12px;">
+      <label for="descritoresLivre">Descritores selecionados / Observações temáticas (opcional)</label>
+      <textarea id="descritoresLivre" placeholder="Ex.: 9N1.1, 9G1.4 — ou deixe vazio para sortear descritores da matriz selecionada."></textarea>
+    </div>
+  </section>
+
+  <!-- PASSO 2: QUANTIDADE, DIFICULDADE E LAYOUT -->
+  <section class="card">
+    <h2><span class="step-num">2</span> Configuração das Questões e Layout do Simulado</h2>
+    <div class="grid-3">
+      <div>
+        <label for="qtdQuestoes">Quantidade de Questões (1 a 30)</label>
+        <div class="stepper">
+          <button type="button" onclick="stepQtd(-1)">−</button>
+          <input type="number" id="qtdQuestoes" value="10" min="1" max="30">
+          <button type="button" onclick="stepQtd(1)">+</button>
+        </div>
+      </div>
+      <div>
+        <label for="dificuldade">Perfil de Dificuldade</label>
+        <select id="dificuldade">
+          <option>Equilibrada (Fácil, Média e Difícil)</option>
+          <option>Predominantemente Fácil / Diagnóstica</option>
+          <option>Predominantemente Média</option>
+          <option>Desafiadora (Média e Difícil)</option>
+        </select>
+      </div>
+      <div>
+        <label for="layoutColunas">Colunas na Prova</label>
+        <select id="layoutColunas">
+          <option value="auto" selected>Automático (2 col. Mat / 1 col. LP)</option>
+          <option value="2">2 Colunas</option>
+          <option value="1">1 Coluna</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="checks-row">
+      <label class="check-item"><input type="checkbox" id="usarBancoBase" checked> Usar banco de referência SAEB/SARESP/CAED</label>
+      <label class="check-item"><input type="checkbox" id="incluirTikz" checked> Incluir figuras, gráficos e tabelas (TikZ)</label>
+      <label class="check-item"><input type="checkbox" id="incluirCartao" checked> Incluir Cartão-Resposta na prova</label>
+    </div>
+
+    <div style="margin-top: 12px;">
+      <label for="bancoReferencia">Exemplos extras ou orientações do professor (opcional)</label>
+      <textarea id="bancoReferencia" placeholder="Cole aqui questões-modelo ou orientações específicas, se desejar..."></textarea>
+    </div>
+  </section>
+
+  <!-- PASSO 3: CABEÇALHO ESCOLAR E GERAÇÃO -->
+  <section class="card">
+    <h2><span class="step-num">3</span> Cabeçalho Escolar e Geração com IA</h2>
+    <div class="grid-3">
+      <div>
+        <label for="escolaPreset">Escola (Logo Embutido)</label>
+        <select id="escolaPreset">
+          <option value="FPS">EMEF Prof. Francisco de Paula Santos (FPS)</option>
+          <option value="HELO">EMEF Profª Heloisa de Castro (HELO)</option>
+          <option value="JOAQUIM">EMEF Prof. Joaquim de Campos (JOAQUIM)</option>
+          <option value="ANA">EMEIEF Profª Ana de Barros Sernigói (ANA)</option>
+          <option value="CUSTOM">Outra Escola / Logo Próprio</option>
+        </select>
+      </div>
+      <div>
+        <label for="escolaNome">Nome da Escola</label>
+        <input type="text" id="escolaNome" value="EMEF Prof. Francisco de Paula Santos">
+      </div>
+      <div>
+        <label for="professorNome">Professor(a)</label>
+        <input type="text" id="professorNome" value="Heron Gonzalez">
+      </div>
+      <div>
+        <label for="tipoAvaliacao">Tipo de Avaliação</label>
+        <input type="text" id="tipoAvaliacao" value="Simulado Diagnóstico - SAEB">
+      </div>
+      <div>
+        <label for="tituloProva">Título do Simulado</label>
+        <input type="text" id="tituloProva" value="Simulado de Matemática">
+      </div>
+      <div>
+        <label for="logoFile">Enviar logo PNG/JPG (opcional)</label>
+        <input type="file" id="logoFile" accept="image/png,image/jpeg">
+      </div>
+    </div>
+
+    <div class="school-preview">
+      <img id="logoPreview" src="/assets/FPS.png" alt="Logo da escola">
+      <div>
+        <div id="logoCaption" style="font-weight:700; font-size:0.9rem;">Logo selecionado: FPS.png</div>
+        <div class="muted">Este logo aparecerá automaticamente no cabeçalho do PDF.</div>
+      </div>
+    </div>
+
+    <div id="apiKeyWrap" style="margin-top: 12px;">
+      <label for="apiKey">Chave da Gemini API (Google AI Studio)</label>
+      <input type="password" id="apiKey" placeholder="Cole sua GEMINI_API_KEY aqui (ou configure no servidor Render)">
+    </div>
+
+    <div class="actions-bar">
+      <button type="button" id="btnGerar" class="btn btn-primary" onclick="gerarSimulado()">
+        ✨ Gerar Simulado SAEB com IA
+      </button>
+    </div>
+
+    <div id="statusMsg" class="status-msg" style="margin-top: 12px;"></div>
+  </section>
+
+  <!-- PASSO 4: COMPILAR, BAIXAR INDIVIDUALMENTE E REVISAR -->
+  <section id="reviewSection" class="card hidden">
+    <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; margin-bottom:10px;">
+      <h2 style="margin:0;"><span class="step-num">4</span> Simulado Pronto — Compilar e Baixar Arquivos Individuais</h2>
+      <button type="button" id="btnToggleEditor" class="btn btn-outline" style="padding:7px 14px; font-size:0.84rem;" onclick="toggleEditor()">
+        ✏️ Revisar / Editar Questões
+      </button>
+    </div>
+
+    <div class="checks-row" style="margin-top: 6px; margin-bottom: 12px;">
+      <label class="check-item"><input type="checkbox" id="incProva" checked> Gerar <strong>Prova.pdf</strong></label>
+      <label class="check-item"><input type="checkbox" id="incGabarito" checked> Gerar <strong>Gabarito.pdf</strong></label>
+      <label class="check-item"><input type="checkbox" id="incSlides"> Gerar <strong>Slides_Correcao.pdf</strong></label>
+    </div>
+
+    <div class="actions-bar" style="margin-top: 6px;">
+      <button type="button" id="btnCompilar" class="btn btn-teal" onclick="compilarPdfs()">
+        📄 Compilar PDFs do Simulado
+      </button>
+    </div>
+
+    <div id="compileStatus" class="status-msg" style="margin-top: 12px;"></div>
+    <div id="downloadsGrid" class="downloads-grid"></div>
+
+    <div id="editorPanel" class="hidden" style="margin-top: 18px; padding-top: 16px; border-top: 1px solid var(--border);">
+      <div id="questoesReview"></div>
+    </div>
+  </section>
+</main>
+
+<script>
+let CATALOGO = {};
+let BANCO_STATS = {};
+let SELECTED_CODES = new Set();
+let QUESTOES = [];
+
+const PRESET_SCHOOLS = {
+  FPS: { nome: "EMEF Prof. Francisco de Paula Santos", logo: "FPS.png" },
+  HELO: { nome: "EMEF Profª Heloisa de Castro Encarnação Pinto Barboza", logo: "HELO.png" },
+  JOAQUIM: { nome: "EMEF Prof. Joaquim de Campos", logo: "JOAQUIM.png" },
+  ANA: { nome: "EMEIEF Profª Ana de Barros Sernigói", logo: "ANA.png" },
+};
+
+function stepQtd(delta) {
+  const el = document.getElementById("qtdQuestoes");
+  const next = Math.max(1, Math.min(30, (parseInt(el.value || "10", 10) || 10) + delta));
+  el.value = next;
+}
+
+function setStatus(id, type, msg) {
+  const el = document.getElementById(id);
+  el.className = `status-msg ${type}`;
+  el.textContent = msg;
+}
+
+function updateSchoolPreview() {
+  const preset = document.getElementById("escolaPreset").value;
+  const fileIn = document.getElementById("logoFile");
+  const img = document.getElementById("logoPreview");
+  const cap = document.getElementById("logoCaption");
+
+  if (fileIn.files && fileIn.files[0]) {
+    const reader = new FileReader();
+    reader.onload = (e) => { img.src = e.target.result; };
+    reader.readAsDataURL(fileIn.files[0]);
+    cap.textContent = "Logo personalizado: " + fileIn.files[0].name;
+    return;
+  }
+  if (PRESET_SCHOOLS[preset]) {
+    img.src = "/assets/" + PRESET_SCHOOLS[preset].logo;
+    cap.textContent = "Logo selecionado: " + PRESET_SCHOOLS[preset].logo;
+  } else {
+    img.src = "";
+    cap.textContent = "Sem logo embutido (envie um arquivo PNG/JPG se desejar)";
+  }
+}
+
+function clearDescritores() {
+  SELECTED_CODES.clear();
+  renderDescritores();
+  syncDescritoresText();
+}
+
+function renderDescritores() {
+  const disc = document.getElementById("disciplina").value;
+  const ano = document.getElementById("anoSerie").value;
+  const box = document.getElementById("descBox");
+  box.innerHTML = "";
+
+  const st = BANCO_STATS[disc] && BANCO_STATS[disc][ano];
+  const bar = document.getElementById("bancoStatsBar");
+  if (st) {
+    bar.textContent = `Banco de referência (${disc} — ${ano}): ${st.total_itens} itens em ${st.descritores_banco} descritores • Bancas: ${(st.bancas || []).join(", ")}`;
+  } else {
+    bar.textContent = `Matriz SAEB: ${disc} — ${ano}`;
+  }
+
+  const eixos = (CATALOGO[disc] && CATALOGO[disc][ano]) || {};
+  const entries = Object.entries(eixos);
+  if (!entries.length) {
+    box.innerHTML = '<span class="muted">Nenhum descritor encontrado.</span>';
+    return;
+  }
+
+  entries.forEach(([eixo, lista]) => {
+    const eDiv = document.createElement("div");
+    eDiv.className = "desc-eixo";
+    eDiv.textContent = eixo;
+    box.appendChild(eDiv);
+
+    lista.forEach(item => {
+      const code = item[0];
+      const desc = item[1];
+      const chip = document.createElement("span");
+      chip.className = "desc-chip" + (SELECTED_CODES.has(code) ? " selected" : "");
+      chip.title = desc;
+      chip.textContent = `${code}: ${desc.slice(0, 74)}${desc.length > 74 ? "…" : ""}`;
+      chip.onclick = () => {
+        if (SELECTED_CODES.has(code)) SELECTED_CODES.delete(code);
+        else SELECTED_CODES.add(code);
+        chip.classList.toggle("selected");
+        syncDescritoresText();
+      };
+      box.appendChild(chip);
+    });
+  });
+}
+
+function syncDescritoresText() {
+  const codes = Array.from(SELECTED_CODES);
+  document.getElementById("descritoresLivre").value = codes.join(", ");
+}
+
+function toggleEditor() {
+  const panel = document.getElementById("editorPanel");
+  panel.classList.toggle("hidden");
+  document.getElementById("btnToggleEditor").textContent = panel.classList.contains("hidden")
+    ? "✏️ Revisar / Editar Questões"
+    : "▲ Ocultar Editor de Questões";
+}
+
+function renderReview() {
+  const box = document.getElementById("questoesReview");
+  box.innerHTML = "";
+  QUESTOES.forEach((q, i) => {
+    const div = document.createElement("div");
+    div.className = "review-q";
+    const altsHtml = (q.alternativas || []).map((a, idx) => {
+      const letra = String.fromCharCode(65 + idx);
+      return `<div style="margin-top:4px;"><label style="font-size:0.78rem;">Alternativa (${letra})</label><input type="text" value="${String(a).replace(/"/g, "&quot;")}" onchange="QUESTOES[${i}].alternativas[${idx}] = this.value"></div>`;
+    }).join("");
+
+    div.innerHTML = `
+      <div class="review-q-head">
+        <div><strong>Questão ${i + 1}</strong> — <span class="tag">${q.descritor || "SAEB"}</span> <span class="muted">${q.nivel || ""} • ${q.banca_inspiracao || "SAEB"}</span></div>
+        <button type="button" class="btn btn-outline" style="padding:4px 10px; font-size:0.78rem;" onclick="removeQuestao(${i})">Remover</button>
+      </div>
+      <label>Enunciado</label>
+      <textarea onchange="QUESTOES[${i}].enunciado = this.value">${q.enunciado || ""}</textarea>
+      <div class="grid-2" style="margin-top:6px;">${altsHtml}</div>
+      <div class="grid-2" style="margin-top:8px;">
+        <div>
+          <label>Gabarito (A, B, C ou D)</label>
+          <input type="text" value="${(q.gabarito || "").replace(/"/g, "&quot;")}" onchange="QUESTOES[${i}].gabarito = this.value">
+        </div>
+        <div>
+          <label>Resolução Comentada</label>
+          <input type="text" value="${(q.resolucao || "").replace(/"/g, "&quot;")}" onchange="QUESTOES[${i}].resolucao = this.value">
+        </div>
+      </div>
+    `;
+    box.appendChild(div);
+  });
+}
+
+function removeQuestao(idx) {
+  QUESTOES.splice(idx, 1);
+  renderReview();
+}
+
+async function init() {
+  const [hRes, cRes] = await Promise.all([fetch("/api/health"), fetch("/api/saeb/catalogo")]);
+  const health = await hRes.json();
+  const catData = await cRes.json();
+  CATALOGO = catData.catalogo || {};
+  BANCO_STATS = catData.banco_stats || {};
+
+  if (health.has_server_key) {
+    document.getElementById("apiKeyWrap").classList.add("hidden");
+  }
+
+  document.getElementById("disciplina").onchange = () => {
+    SELECTED_CODES.clear();
+    const d = document.getElementById("disciplina").value;
+    document.getElementById("tituloProva").value = "Simulado de " + d;
+    renderDescritores();
+    syncDescritoresText();
+  };
+  document.getElementById("anoSerie").onchange = () => {
+    SELECTED_CODES.clear();
+    renderDescritores();
+    syncDescritoresText();
+  };
+  document.getElementById("escolaPreset").onchange = () => {
+    const p = document.getElementById("escolaPreset").value;
+    if (PRESET_SCHOOLS[p]) {
+      document.getElementById("escolaNome").value = PRESET_SCHOOLS[p].nome;
+    }
+    updateSchoolPreview();
+  };
+  document.getElementById("logoFile").onchange = updateSchoolPreview;
+
+  renderDescritores();
+  updateSchoolPreview();
+}
+
+async function gerarSimulado() {
+  const btn = document.getElementById("btnGerar");
+  btn.disabled = true;
+  document.getElementById("downloadsGrid").innerHTML = "";
+  setStatus("statusMsg", "info", "Gerando simulado SAEB com Gemini... aguarde alguns segundos.");
+
+  const fd = new FormData();
+  fd.append("disciplina", document.getElementById("disciplina").value);
+  fd.append("ano_serie", document.getElementById("anoSerie").value);
+  fd.append("descritores_codes_json", JSON.stringify(Array.from(SELECTED_CODES)));
+  fd.append("descritores", document.getElementById("descritoresLivre").value.trim());
+  fd.append("qtd_questoes", document.getElementById("qtdQuestoes").value);
+  fd.append("dificuldade", document.getElementById("dificuldade").value);
+  fd.append("banco_referencia", document.getElementById("bancoReferencia").value);
+  fd.append("incluir_tikz", document.getElementById("incluirTikz").checked ? "true" : "false");
+  fd.append("usar_banco_base", document.getElementById("usarBancoBase").checked ? "true" : "false");
+  const k = document.getElementById("apiKey").value.trim();
+  if (k) fd.append("api_key", k);
+
+  try {
+    const res = await fetch("/api/saeb/generate-questions", { method: "POST", body: fd });
+    const data = await res.json().catch(() => ({}));
+    if (!res.ok) throw new Error(data.detail || "Falha ao gerar questões.");
+
+    QUESTOES = data.questoes || [];
+    renderReview();
+    document.getElementById("reviewSection").classList.remove("hidden");
+    setStatus("statusMsg", "ok", `Simulado gerado com ${QUESTOES.length} questões! Clique em "Compilar PDFs do Simulado" abaixo ou abra o editor para revisar.`);
+    document.getElementById("reviewSection").scrollIntoView({ behavior: "smooth" });
+  } catch (err) {
+    setStatus("statusMsg", "error", err.message);
+  } finally {
+    btn.disabled = false;
+  }
+}
+
+async function compilarPdfs() {
+  if (!QUESTOES.length) {
+    setStatus("compileStatus", "error", "Nenhuma questão para compilar.");
+    return;
+  }
+  const btn = document.getElementById("btnCompilar");
+  btn.disabled = true;
+  document.getElementById("downloadsGrid").innerHTML = "";
+  setStatus("compileStatus", "info", "Compilando PDFs com LaTeX... aguarde alguns segundos.");
+
+  const fd = new FormData();
+  fd.append("escola_preset", document.getElementById("escolaPreset").value);
+  fd.append("escola_nome", document.getElementById("escolaNome").value);
+  fd.append("professor_nome", document.getElementById("professorNome").value);
+  fd.append("disciplina", document.getElementById("disciplina").value);
+  fd.append("ano_serie", document.getElementById("anoSerie").value);
+  fd.append("tipo_avaliacao", document.getElementById("tipoAvaliacao").value);
+  fd.append("titulo_prova", document.getElementById("tituloProva").value);
+  fd.append("descritores_str", document.getElementById("descritoresLivre").value.trim() || "Geral");
+  fd.append("questoes_json", JSON.stringify(QUESTOES));
+  fd.append("incluir_prova", document.getElementById("incProva").checked ? "true" : "false");
+  fd.append("incluir_gabarito", document.getElementById("incGabarito").checked ? "true" : "false");
+  fd.append("incluir_slides", document.getElementById("incSlides").checked ? "true" : "false");
+  fd.append("incluir_cartao_resposta", document.getElementById("incluirCartao").checked ? "true" : "false");
+  fd.append("layout_colunas", document.getElementById("layoutColunas").value);
+
+  const lf = document.getElementById("logoFile").files[0];
+  if (lf) fd.append("logo_file", lf);
+
+  try {
+    const res = await fetch("/api/saeb/compile-pdfs", { method: "POST", body: fd });
+    const data = await res.json().catch(() => ({}));
+    if (!res.ok) throw new Error(data.detail || "Erro ao compilar PDFs.");
+
+    const grid = document.getElementById("downloadsGrid");
+    (data.files || []).forEach(f => {
+      const b64 = f.content_base64 || f.b64 || "";
+      const bin = atob(b64);
+      const arr = new Uint8Array(bin.length);
+      for (let i = 0; i < bin.length; i++) arr[i] = bin.charCodeAt(i);
+      const blob = new Blob([arr], { type: "application/pdf" });
+      const url = URL.createObjectURL(blob);
+
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = f.filename;
+      a.className = "btn btn-primary";
+      a.textContent = "⬇ Baixar " + f.filename;
+      grid.appendChild(a);
+    });
+
+    setStatus("compileStatus", "ok", "PDFs compilados com sucesso! Clique nos botões individuais abaixo para baixar cada arquivo.");
+  } catch (err) {
+    setStatus("compileStatus", "error", err.message);
+  } finally {
+    btn.disabled = false;
+  }
+}
+
+init();
+</script>
+</body>
+</html>

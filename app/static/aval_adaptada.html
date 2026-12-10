@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Avaliação Adaptada (1 Folha) — BNCC</title>
+<style>
+  :root {
+    --primary: #1e3a8a;
+    --primary-light: #eff6ff;
+    --accent: #0f766e;
+    --bg: #f1f5f9;
+    --card: #ffffff;
+    --border: #cbd5e1;
+    --text: #0f172a;
+    --muted: #475569;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.45;
+  }
+  header.sub-hero {
+    background: linear-gradient(135deg, #1e3a8a, #0f766e);
+    color: #fff;
+    padding: 18px 20px;
+  }
+  header.sub-hero h1 { margin: 0 0 4px; font-size: 1.35rem; }
+  header.sub-hero p { margin: 0; font-size: 0.9rem; opacity: 0.92; }
+  main { max-width: 1120px; margin: 18px auto 48px; padding: 0 14px; }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 18px;
+    margin-bottom: 16px;
+    box-shadow: 0 2px 6px rgba(15, 23, 42, 0.04);
+  }
+  .card h2 {
+    margin: 0 0 12px;
+    font-size: 1.08rem;
+    color: var(--primary);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .step-num {
+    background: var(--primary);
+    color: #fff;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.82rem;
+    font-weight: 700;
+  }
+  .grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  .grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+  .grid-4 { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+  @media (max-width: 780px) {
+    .grid-2, .grid-3, .grid-4 { grid-template-columns: 1fr; }
+  }
+  label { display: block; font-size: 0.83rem; font-weight: 600; color: var(--muted); margin-bottom: 4px; }
+  input[type="text"], input[type="password"], input[type="number"], select, textarea {
+    width: 100%;
+    padding: 9px 10px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    font-size: 0.93rem;
+    background: #fff;
+    color: var(--text);
+  }
+  textarea { resize: vertical; min-height: 68px; }
+  .perfil-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(195px, 1fr)); gap: 10px; }
+  .perfil-card {
+    border: 2px solid var(--border);
+    border-radius: 10px;
+    padding: 11px;
+    cursor: pointer;
+    background: #fff;
+    transition: all 0.15s;
+  }
+  .perfil-card:hover { border-color: var(--primary); }
+  .perfil-card.active { border-color: var(--primary); background: var(--primary-light); }
+  .perfil-card .p-title { font-weight: 700; font-size: 0.92rem; margin-bottom: 4px; }
+  .perfil-card .p-desc { font-size: 0.78rem; color: var(--muted); }
+  .chips-box {
+    max-height: 170px;
+    overflow-y: auto;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 8px;
+    background: #f8fafc;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .chip {
+    border: 1px solid #cbd5e1;
+    background: #fff;
+    border-radius: 999px;
+    padding: 5px 10px;
+    font-size: 0.78rem;
+    cursor: pointer;
+    transition: all 0.12s;
+  }
+  .chip.selected { background: var(--primary); color: #fff; border-color: var(--primary); }
+  .btn {
+    border: none;
+    border-radius: 9px;
+    padding: 11px 18px;
+    font-size: 0.95rem;
+    font-weight: 700;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .btn-primary { background: var(--primary); color: #fff; }
+  .btn-primary:hover { background: #1e40af; }
+  .btn-accent { background: var(--accent); color: #fff; }
+  .btn-accent:hover { background: #115e59; }
+  .btn-outline { background: #fff; color: var(--primary); border: 1.5px solid var(--primary); }
+  .btn:disabled { opacity: 0.55; cursor: not-allowed; }
+  .status-bar {
+    margin-top: 10px;
+    padding: 10px 12px;
+    border-radius: 8px;
+    font-size: 0.88rem;
+    display: none;
+  }
+  .status-bar.info { display: block; background: #eff6ff; color: #1e3a8a; border: 1px solid #bfdbfe; }
+  .status-bar.ok { display: block; background: #ecfdf5; color: #065f46; border: 1px solid #a7f3d0; }
+  .status-bar.warn { display: block; background: #fffbeb; color: #92400e; border: 1px solid #fde68a; }
+  .status-bar.err { display: block; background: #fef2f2; color: #991b1b; border: 1px solid #fecaca; }
+  .q-item {
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 12px;
+    margin-bottom: 10px;
+    background: #f8fafc;
+  }
+  .q-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 8px;
+    flex-wrap: wrap;
+  }
+  .q-badge {
+    background: var(--primary);
+    color: #fff;
+    font-size: 0.76rem;
+    font-weight: 700;
+    padding: 3px 9px;
+    border-radius: 999px;
+  }
+  .dl-grid { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; }
+  .check-inline {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.86rem;
+    font-weight: 600;
+    color: var(--text);
+    cursor: pointer;
+    margin-right: 14px;
+  }
+  .tip-pill {
+    display: inline-block;
+    background: #fef3c7;
+    color: #92400e;
+    border: 1px solid #fcd34d;
+    border-radius: 8px;
+    padding: 6px 10px;
+    font-size: 0.82rem;
+    margin-bottom: 10px;
+  }
+</style>
+</head>
+<body>
+<header class="sub-hero">
+  <h1>Avaliação Adaptada — Layout Compacto em 1 Folha A4</h1>
+  <p>Mesmos perfis de inclusão e formatos intuitivos das atividades, otimizados com cabeçalho de nota e espaçamento breve para caber em frente única.</p>
+</header>
+
+<main>
+  <!-- PASSO 1: PERFIL & APOIO -->
+  <section class="card">
+    <h2><span class="step-num">1</span> Perfil de Inclusão e Nível de Apoio</h2>
+    <div id="perfilGrid" class="perfil-grid"></div>
+    <div class="grid-2" style="margin-top:12px;">
+      <div>
+        <label for="nivelApoio">Nível de Apoio / Dificuldade</label>
+        <select id="nivelApoio"></select>
+      </div>
+      <div>
+        <label for="apiKey">Chave Gemini API (opcional se configurada no Cloud Run)</label>
+        <input type="password" id="apiKey" placeholder="Usando chave do servidor, se configurada">
+      </div>
+    </div>
+  </section>
+
+  <!-- PASSO 2: DISCIPLINA E HABILIDADES -->
+  <section class="card">
+    <h2><span class="step-num">2</span> Disciplina, Ano e Habilidades BNCC</h2>
+    <div class="grid-2">
+      <div>
+        <label for="disciplina">Disciplina</label>
+        <select id="disciplina"></select>
+      </div>
+      <div>
+        <label for="anoSerie">Ano / Série</label>
+        <select id="anoSerie">
+          <option value="6º Ano">6º Ano</option>
+          <option value="7º Ano">7º Ano</option>
+          <option value="8º Ano">8º Ano</option>
+          <option value="9º Ano">9º Ano</option>
+        </select>
+      </div>
+    </div>
+    <div style="margin-top:10px;">
+      <label>Clique nas habilidades BNCC para selecionar:</label>
+      <div id="bnccChips" class="chips-box">Carregando catálogo BNCC...</div>
+    </div>
+    <div style="margin-top:10px;">
+      <label for="habilidades">Habilidades / Temas Essenciais da Avaliação</label>
+      <textarea id="habilidades" placeholder="Selecione chips acima ou escreva o tema essencial da avaliação..."></textarea>
+    </div>
+  </section>
+
+  <!-- PASSO 3: QUANTIDADE DE QUESTÕES (OTIMIZADO PARA 1 FOLHA) -->
+  <section class="card">
+    <h2><span class="step-num">3</span> Questões da Avaliação (Recomendado: 3 a 5 questões para 1 folha)</h2>
+    <div class="tip-pill">💡 Dica para caber em 1 folha: use de 3 a 5 questões curtas (ex.: 2 objetivas + 1 ligar + 1 completar) e 0 texto base. Se precisar de mais questões, ative o modo 2 colunas no Passo 5.</div>
+    <div class="grid-4">
+      <div>
+        <label for="qtdObjetivas">Objetivas Adaptadas</label>
+        <input type="number" id="qtdObjetivas" min="0" max="8" value="2">
+      </div>
+      <div>
+        <label for="numAlternativas">Alternativas por Objetiva</label>
+        <select id="numAlternativas">
+          <option value="2">2 opções (A/B)</option>
+          <option value="3" selected>3 opções (A/B/C)</option>
+          <option value="4">4 opções (A/B/C/D)</option>
+        </select>
+      </div>
+      <div>
+        <label for="qtdLigar">Ligar Colunas (3 pares)</label>
+        <input type="number" id="qtdLigar" min="0" max="4" value="1">
+      </div>
+      <div>
+        <label for="qtdCompletar">Completar (Banco)</label>
+        <input type="number" id="qtdCompletar" min="0" max="4" value="1">
+      </div>
+      <div>
+        <label for="qtdVf">Verdadeiro ou Falso</label>
+        <input type="number" id="qtdVf" min="0" max="4" value="0">
+      </div>
+      <div>
+        <label for="qtdOrdenar">Ordenar Passos</label>
+        <input type="number" id="qtdOrdenar" min="0" max="4" value="0">
+      </div>
+      <div>
+        <label for="qtdAbertas">Abertas Curtas (1–2 linhas)</label>
+        <input type="number" id="qtdAbertas" min="0" max="4" value="0">
+      </div>
+      <div>
+        <label for="qtdTextos">Microtexto de Apoio</label>
+        <select id="qtdTextos">
+          <option value="0" selected>0 (Mais espaço para questões)</option>
+          <option value="1">1 microtexto (3–4 linhas)</option>
+        </select>
+      </div>
+    </div>
+    <div style="margin-top:10px;">
+      <label class="check-inline"><input type="checkbox" id="incluirDicas" checked> Incluir dicas ultracurtas</label>
+      <label class="check-inline"><input type="checkbox" id="incluirVisuais"> Incluir tabela/esquema simples quando útil</label>
+    </div>
+    <div style="margin-top:10px;">
+      <label for="observacoes">Observações do Professor / PEI (opcional)</label>
+      <textarea id="observacoes" placeholder="Ex.: Focar em multiplicação até 10, evitar textos longos, tema do bimestre..."></textarea>
+    </div>
+    <div style="margin-top:14px;">
+      <button class="btn btn-primary" id="btnGerar" onclick="gerarAvaliacao()">✨ Gerar Avaliação Adaptada com IA</button>
+    </div>
+    <div id="statusGen" class="status-bar"></div>
+  </section>
+
+  <!-- PASSO 4: REVISÃO & PONTUAÇÃO -->
+  <section class="card" id="cardReview" style="display:none;">
+    <h2><span class="step-num">4</span> Revisar Questões e Pontuação</h2>
+    <div style="margin-bottom:10px; display:flex; gap:10px; flex-wrap:wrap; align-items:center;">
+      <button class="btn btn-outline" type="button" onclick="distribuirPontos()">⚖️ Distribuir Valor Total Igualmente</button>
+      <span style="font-size:0.84rem; color:var(--muted);">Edite qualquer enunciado ou peso antes de gerar o PDF.</span>
+    </div>
+    <div id="questoesEditor"></div>
+  </section>
+
+  <!-- PASSO 5: LAYOUT 1 FOLHA & CABEÇALHO -->
+  <section class="card">
+    <h2><span class="step-num">5</span> Cabeçalho da Avaliação, Tipografia e Geração (1 Folha)</h2>
+    <div class="grid-3">
+      <div>
+        <label for="escolaPreset">Escola (Logo Embutido)</label>
+        <select id="escolaPreset">
+          <option value="HELO">EMEF Profª Heloisa de Castro (HELO)</option>
+          <option value="FPS">EMEF Prof. Francisco de Paula Santos (FPS)</option>
+          <option value="JOAQUIM">EMEF Prof. Joaquim de Campos (JOAQUIM)</option>
+          <option value="ANA">EMEIEF Profª Ana de Barros Sernigói (ANA)</option>
+          <option value="CUSTOM">Outra Escola / Logo Próprio</option>
+        </select>
+      </div>
+      <div>
+        <label for="escolaNome">Nome da Escola</label>
+        <input type="text" id="escolaNome" value="EMEF Profª Heloisa de Castro Encarnação Pinto Barboza">
+      </div>
+      <div>
+        <label for="logoFile">Logo Personalizado (opcional)</label>
+        <input type="file" id="logoFile" accept="image/*">
+      </div>
+      <div>
+        <label for="professorNome">Professor(a)</label>
+        <input type="text" id="professorNome" value="Prof. Heron Gonzalez">
+      </div>
+      <div>
+        <label for="estudanteNome">Nome do Estudante (opcional)</label>
+        <input type="text" id="estudanteNome" placeholder="Deixe vazio para linha em branco">
+      </div>
+      <div>
+        <label for="tituloAvaliacao">Título da Avaliação</label>
+        <input type="text" id="tituloAvaliacao" value="Avaliação Bimestral Adaptada">
+      </div>
+      <div>
+        <label for="valorTotal">Valor Total da Avaliação</label>
+        <input type="text" id="valorTotal" value="10,0">
+      </div>
+      <div>
+        <label for="tamanhoFonte">Tamanho da Fonte</label>
+        <select id="tamanhoFonte">
+          <option value="11pt">11pt (Mais compacto)</option>
+          <option value="12pt" selected>12pt (Equilibrado — 1 Folha)</option>
+          <option value="14pt">14pt (Ampliado — use 3 questões)</option>
+        </select>
+      </div>
+      <div>
+        <label for="tipoFonte">Tipo de Letra</label>
+        <select id="tipoFonte">
+          <option value="sans" selected>Sem Serifa (Limpa / Inclusiva)</option>
+          <option value="espacada">Sem Serifa Espaçada</option>
+          <option value="serif">Com Serifa (Tradicional)</option>
+        </select>
+      </div>
+      <div>
+        <label for="colunas">Layout na Folha A4</label>
+        <select id="colunas">
+          <option value="1" selected>1 Coluna (Mais legível)</option>
+          <option value="2">2 Colunas (Cabe mais questões em 1 folha)</option>
+        </select>
+      </div>
+      <div style="grid-column: span 2;">
+        <label for="instrucoes">Orientações Breves (1 linha)</label>
+        <input type="text" id="instrucoes" value="Leia com calma e responda no seu tempo.">
+      </div>
+    </div>
+    <div style="margin-top:10px;">
+      <label class="check-inline"><input type="checkbox" id="caixaAlta"> Tudo em CAIXA ALTA</label>
+      <label class="check-inline"><input type="checkbox" id="mostrarValor" checked> Mostrar pontos por questão</label>
+      <label class="check-inline"><input type="checkbox" id="mostrarBncc"> Mostrar código BNCC</label>
+      <label class="check-inline"><input type="checkbox" id="incluirLatex"> Incluir arquivos .tex</label>
+    </div>
+    <div style="margin-top:14px;">
+      <button class="btn btn-accent" id="btnCompilar" onclick="compilarPdfs()">📄 Gerar PDF da Avaliação (1 Folha) + Gabarito</button>
+    </div>
+    <div id="statusPdf" class="status-bar"></div>
+    <div id="downloadsArea" class="dl-grid"></div>
+  </section>
+</main>
+
+<script>
+let CATALOGO = null;
+let SELECTED_PERFIL = "DI";
+let SELECTED_HABS = new Set();
+let CURRENT_DATA = { orientacoes_mediacao_geral: [], textos_base: [], questoes: [] };
+
+const SCHOOL_NAMES = {
+  HELO: "EMEF Profª Heloisa de Castro Encarnação Pinto Barboza",
+  FPS: "EMEF Prof. Francisco de Paula Santos",
+  JOAQUIM: "EMEF Prof. Joaquim de Campos",
+  ANA: "EMEIEF Profª Ana de Barros Sernigói",
+};
+
+const TIPO_LABELS = {
+  objetiva_adaptada: "Objetiva",
+  ligar_colunas: "Ligar Colunas",
+  completar_banco: "Completar (Banco)",
+  vf_visual: "V ou F",
+  ordenar_passos: "Ordenar Passos",
+  aberta_guiada: "Aberta Curta",
+};
+
+function setStatus(id, type, msg) {
+  const el = document.getElementById(id);
+  el.className = "status-bar " + type;
+  el.textContent = msg;
+}
+
+async function init() {
+  try {
+    const [hRes, cRes] = await Promise.all([fetch("/api/health"), fetch("/api/adaptado/catalogo")]);
+    const health = await hRes.json();
+    CATALOGO = await cRes.json();
+    if (health.has_server_key) {
+      document.getElementById("apiKey").placeholder = "Chave Gemini configurada no servidor (opcional preencher)";
+    }
+    renderPerfis();
+    renderNiveis();
+    renderDisciplinas();
+    renderBnccChips();
+  } catch (e) {
+    setStatus("statusGen", "err", "Erro ao carregar catálogo: " + e.message);
+  }
+}
+
+function renderPerfis() {
+  const grid = document.getElementById("perfilGrid");
+  grid.innerHTML = "";
+  Object.values(CATALOGO.perfis_deficiencia).forEach(p => {
+    const div = document.createElement("div");
+    div.className = "perfil-card" + (p.id === SELECTED_PERFIL ? " active" : "");
+    div.innerHTML = `<div class="p-title">${p.nome}</div><div class="p-desc">${p.resumo}</div>`;
+    div.onclick = () => {
+      SELECTED_PERFIL = p.id;
+      document.getElementById("caixaAlta").checked = (p.caixa_padrao === "caixa_alta");
+      document.getElementById("numAlternativas").value = String(p.num_alternativas_padrao || 3);
+      renderPerfis();
+    };
+    grid.appendChild(div);
+  });
+}
+
+function renderNiveis() {
+  const sel = document.getElementById("nivelApoio");
+  sel.innerHTML = "";
+  Object.values(CATALOGO.niveis_apoio).forEach(n => {
+    const opt = document.createElement("option");
+    opt.value = n.id;
+    opt.textContent = n.nome;
+    if (n.id === "apoio_moderado") opt.selected = true;
+    sel.appendChild(opt);
+  });
+}
+
+function renderDisciplinas() {
+  const sel = document.getElementById("disciplina");
+  sel.innerHTML = "";
+  Object.keys(CATALOGO.profiles).forEach(d => {
+    const opt = document.createElement("option");
+    opt.value = d;
+    opt.textContent = d;
+    sel.appendChild(opt);
+  });
+  sel.onchange = () => { SELECTED_HABS.clear(); renderBnccChips(); };
+  document.getElementById("anoSerie").onchange = () => { SELECTED_HABS.clear(); renderBnccChips(); };
+}
+
+function renderBnccChips() {
+  const box = document.getElementById("bnccChips");
+  const disc = document.getElementById("disciplina").value;
+  const ano = document.getElementById("anoSerie").value;
+  const list = (CATALOGO.bncc[disc] && CATALOGO.bncc[disc][ano]) ? CATALOGO.bncc[disc][ano] : [];
+  box.innerHTML = "";
+  if (!list.length) {
+    box.textContent = "Nenhuma habilidade cadastrada para este filtro. Digite livremente abaixo.";
+    return;
+  }
+  list.forEach(h => {
+    const label = typeof h === "string" ? h : `${h.codigo} — ${h.descricao}`;
+    const code = typeof h === "string" ? h.split(" ")[0] : h.codigo;
+    const chip = document.createElement("span");
+    chip.className = "chip" + (SELECTED_HABS.has(label) ? " selected" : "");
+    chip.textContent = label.length > 85 ? label.slice(0, 82) + "..." : label;
+    chip.title = label;
+    chip.onclick = () => {
+      if (SELECTED_HABS.has(label)) SELECTED_HABS.delete(label);
+      else SELECTED_HABS.add(label);
+      chip.classList.toggle("selected");
+      document.getElementById("habilidades").value = Array.from(SELECTED_HABS).join("\n");
+    };
+    box.appendChild(chip);
+  });
+}
+
+document.getElementById("escolaPreset").onchange = (e) => {
+  if (SCHOOL_NAMES[e.target.value]) {
+    document.getElementById("escolaNome").value = SCHOOL_NAMES[e.target.value];
+  }
+};
+
+function distribuirPontos() {
+  const qs = CURRENT_DATA.questoes || [];
+  if (!qs.length) return;
+  const totalNum = parseFloat(String(document.getElementById("valorTotal").value || "10").replace(",", ".")) || 10;
+  const each = (totalNum / qs.length).toFixed(1).replace(".", ",");
+  qs.forEach(q => { q.valor = each; });
+  renderEditor();
+}
+
+function renderEditor() {
+  const card = document.getElementById("cardReview");
+  const box = document.getElementById("questoesEditor");
+  const qs = CURRENT_DATA.questoes || [];
+  if (!qs.length) { card.style.display = "none"; return; }
+  card.style.display = "block";
+  box.innerHTML = "";
+  qs.forEach((q, idx) => {
+    const div = document.createElement("div");
+    div.className = "q-item";
+    div.innerHTML = `
+      <div class="q-head">
+        <div>
+          <span class="q-badge">Questão ${idx + 1} · ${TIPO_LABELS[q.tipo] || q.tipo}</span>
+          <span style="font-size:0.78rem; color:#475569; margin-left:6px;">${q.habilidade || ""}</span>
+        </div>
+        <div style="display:flex; align-items:center; gap:6px;">
+          <label style="margin:0;">Valor:</label>
+          <input type="text" value="${q.valor || ""}" style="width:72px; padding:4px 6px;" onchange="CURRENT_DATA.questoes[${idx}].valor = this.value">
+          <button type="button" class="btn btn-outline" style="padding:4px 8px; font-size:0.76rem;" onclick="removerQuestao(${idx})">Remover</button>
+        </div>
+      </div>
+      <label>Enunciado</label>
+      <textarea onchange="CURRENT_DATA.questoes[${idx}].enunciado = this.value">${q.enunciado || ""}</textarea>
+      <div style="margin-top:6px; font-size:0.82rem; color:#0f766e;"><strong>Gabarito:</strong> ${q.gabarito || ""}</div>
+    `;
+    box.appendChild(div);
+  });
+}
+
+function removerQuestao(idx) {
+  CURRENT_DATA.questoes.splice(idx, 1);
+  renderEditor();
+}
+
+async function gerarAvaliacao() {
+  const habs = document.getElementById("habilidades").value.trim();
+  if (!habs) {
+    setStatus("statusGen", "err", "Selecione ou digite pelo menos uma habilidade ou tema.");
+    return;
+  }
+  const btn = document.getElementById("btnGerar");
+  btn.disabled = true;
+  setStatus("statusGen", "info", "Gerando avaliação adaptada compacta com Gemini...");
+
+  const fd = new FormData();
+  fd.append("disciplina", document.getElementById("disciplina").value);
+  fd.append("ano_serie", document.getElementById("anoSerie").value);
+  fd.append("habilidades", habs);
+  fd.append("perfil_id", SELECTED_PERFIL);
+  fd.append("nivel_apoio_id", document.getElementById("nivelApoio").value);
+  fd.append("num_alternativas", document.getElementById("numAlternativas").value);
+  fd.append("qtd_objetivas", document.getElementById("qtdObjetivas").value);
+  fd.append("qtd_ligar", document.getElementById("qtdLigar").value);
+  fd.append("qtd_completar", document.getElementById("qtdCompletar").value);
+  fd.append("qtd_vf", document.getElementById("qtdVf").value);
+  fd.append("qtd_ordenar", document.getElementById("qtdOrdenar").value);
+  fd.append("qtd_abertas", document.getElementById("qtdAbertas").value);
+  fd.append("qtd_textos_base", document.getElementById("qtdTextos").value);
+  fd.append("incluir_dicas", document.getElementById("incluirDicas").checked);
+  fd.append("incluir_visuais", document.getElementById("incluirVisuais").checked);
+  fd.append("observacoes", document.getElementById("observacoes").value);
+  fd.append("api_key", document.getElementById("apiKey").value);
+
+  try {
+    const res = await fetch("/api/aval-adaptada/generate", { method: "POST", body: fd });
+    const data = await res.json();
+    if (!res.ok) throw new Error(data.detail || "Falha ao gerar avaliação.");
+    CURRENT_DATA = data;
+    distribuirPontos();
+    setStatus("statusGen", "ok", `Pronto! ${CURRENT_DATA.questoes.length} questão(ões) gerada(s). Revise abaixo e clique em Gerar PDF.`);
+  } catch (e) {
+    setStatus("statusGen", "err", e.message);
+  } finally {
+    btn.disabled = false;
+  }
+}
+
+function b64ToBlob(b64, mime) {
+  const bin = atob(b64);
+  const bytes = new Uint8Array(bin.length);
+  for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+  return new Blob([bytes], { type: mime });
+}
+
+async function compilarPdfs() {
+  if (!CURRENT_DATA.questoes || !CURRENT_DATA.questoes.length) {
+    setStatus("statusPdf", "err", "Gere as questões no Passo 3 antes de compilar o PDF.");
+    return;
+  }
+  const btn = document.getElementById("btnCompilar");
+  btn.disabled = true;
+  document.getElementById("downloadsArea").innerHTML = "";
+  setStatus("statusPdf", "info", "Compilando PDF da Avaliação Adaptada (1 Folha) e Gabarito...");
+
+  const fd = new FormData();
+  fd.append("escola_preset", document.getElementById("escolaPreset").value);
+  fd.append("escola_nome", document.getElementById("escolaNome").value);
+  fd.append("professor_nome", document.getElementById("professorNome").value);
+  fd.append("estudante_nome", document.getElementById("estudanteNome").value);
+  fd.append("disciplina", document.getElementById("disciplina").value);
+  fd.append("ano_serie", document.getElementById("anoSerie").value);
+  fd.append("titulo_avaliacao", document.getElementById("tituloAvaliacao").value);
+  fd.append("instrucoes", document.getElementById("instrucoes").value);
+  fd.append("valor_total", document.getElementById("valorTotal").value);
+  fd.append("perfil_id", SELECTED_PERFIL);
+  fd.append("nivel_apoio_id", document.getElementById("nivelApoio").value);
+  fd.append("tamanho_fonte", document.getElementById("tamanhoFonte").value);
+  fd.append("tipo_fonte", document.getElementById("tipoFonte").value);
+  fd.append("caixa_alta", document.getElementById("caixaAlta").checked);
+  fd.append("colunas", document.getElementById("colunas").value);
+  fd.append("mostrar_bncc", document.getElementById("mostrarBncc").checked);
+  fd.append("mostrar_valor", document.getElementById("mostrarValor").checked);
+  fd.append("incluir_latex", document.getElementById("incluirLatex").checked);
+  fd.append("orientacoes_mediacao_json", JSON.stringify(CURRENT_DATA.orientacoes_mediacao_geral || []));
+  fd.append("textos_json", JSON.stringify(CURRENT_DATA.textos_base || []));
+  fd.append("questoes_json", JSON.stringify(CURRENT_DATA.questoes || []));
+
+  const logoInput = document.getElementById("logoFile");
+  if (logoInput.files && logoInput.files[0]) {
+    fd.append("logo_file", logoInput.files[0]);
+  }
+
+  try {
+    const res = await fetch("/api/aval-adaptada/compile-pdfs", { method: "POST", body: fd });
+    const data = await res.json();
+    if (!res.ok) throw new Error(data.detail || "Erro ao compilar PDFs.");
+
+    if (data.num_paginas === 1) {
+      setStatus("statusPdf", "ok", "✅ Perfeito! A avaliação coube inteira em 1 folha A4 (frente única). Baixe os arquivos abaixo:");
+    } else {
+      setStatus("statusPdf", "warn", `⚠️ A avaliação ficou com ${data.num_paginas} páginas. Para caber em 1 folha, reduza 1 questão, diminua a fonte para 11pt ou ative 2 colunas.`);
+    }
+
+    const dlArea = document.getElementById("downloadsArea");
+    (data.files || []).forEach(f => {
+      const blob = b64ToBlob(f.b64, f.mime || "application/pdf");
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = f.filename;
+      a.className = "btn " + (f.filename.endsWith(".pdf") ? "btn-primary" : "btn-outline");
+      a.textContent = "⬇️ Baixar " + f.filename;
+      dlArea.appendChild(a);
+    });
+  } catch (e) {
+    setStatus("statusPdf", "err", e.message);
+  } finally {
+    btn.disabled = false;
+  }
+}
+
+init();
+</script>
+</body>
+</html>

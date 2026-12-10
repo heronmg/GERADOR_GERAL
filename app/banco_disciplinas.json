@@ -1,0 +1,2953 @@
+{
+  "Educação Física": {
+    "fonte": "Coleção Se Liga na Educação Física (Editora Moderna, 1ª ed., 2022, PNLD 2024)",
+    "anos": {
+      "6º Ano": {
+        "unidades": [
+          {
+            "unidade": "Unidade 1",
+            "habilidades": [
+              "EF67EF01",
+              "EF67EF02"
+            ],
+            "resumo": "Esta unidade contribui para desenvolver as habilidades (EF67EF01) e (EF67EF02), ao apresentar as características dos jogos eletrônicos em função dos avanços das tecnologias. Serão propostas reflexões com base no conhecimento prévio do estudante sobre jogos populares e eletrônicos para adentrar a temática da unidade. A seguir, será apresentada a evolução dos jogos eletrônicos no decorrer das últimas décadas. Na seção “Vamos à prática\\!”, será proposto que a turma experimente os jogos eletrônicos, desfrute deles na escola e os ressignifique em um",
+            "titulo": "Evolução dos jogos eletrônicos"
+          },
+          {
+            "unidade": "Unidade 2",
+            "habilidades": [
+              "EF67EF03",
+              "EF67EF04",
+              "EF67EF05",
+              "EF67EF06",
+              "EF67EF07"
+            ],
+            "resumo": "Esta unidade contempla os esportes de marca e técnico-combinatórios em consonância com a Base Nacional Comum Curricular (BNCC). Essa temática é muito conhecida por envolver movimentos naturais, como correr, saltar, girar e lançar. O objetivo é apresentar uma proposta pedagógica sobre atletismo e ginástica artística como exemplos dessas categorias de esporte, valorizando o trabalho em equipe e respeitando as diferenças individuais durante as vivências. Nos esportes de marca, serão abordados o processo histórico do atletismo, provas de salto em d",
+            "titulo": "Esportes de marca e técnico-combinatórios"
+          },
+          {
+            "unidade": "Unidade 3",
+            "habilidades": [
+              "EF67EF11",
+              "EF67EF12",
+              "EF67EF13"
+            ],
+            "resumo": "A unidade inicia com questões que resgatam os conhecimentos prévios da turma sobre a dança construídos nas experiências escolares e comunitárias dos estudantes. É apresentada, em seguida, a trajetória histórica da dança, retomando conhecimentos propostos nos Anos Iniciais do Ensino Fundamental para que sejam associados aos novos saberes relacionados às danças urbanas neste novo ciclo de ensino. O intuito é explorar o conjunto das práticas corporais relacionadas às danças urbanas, apresentando seu conceito e identificando alguns exemplos que com",
+            "titulo": "Danças urbanas"
+          },
+          {
+            "unidade": "Unidade 4",
+            "habilidades": [
+              "EF67EF08",
+              "EF67EF09",
+              "EF67EF10"
+            ],
+            "resumo": "Esta unidade tem como objetivo apresentar as ginásticas de condicionamento físico explicando suas capacidades físicas, a diferença entre atividade física e exercício físico e implicações no estilo de vida das pessoas. Como proposta de vivência, sugerimos um circuito de ginástica funcional. Propusemos a conexão de saberes com saúde, trazendo os Objetivos de Desenvolvimento Sustentável (ODS) e os Temas Contemporâneos Transversais (TCTs) Saúde e Processo de envelhecimento e respeito e valorização do idoso, com o trabalho com as Academias ao Ar Liv",
+            "titulo": "Ginásticas de condicionamento físico"
+          },
+          {
+            "unidade": "Unidade 5",
+            "habilidades": [
+              "EF67EF18",
+              "EF67EF19",
+              "EF67EF20",
+              "EF67EF21"
+            ],
+            "resumo": "A Base Nacional Comum Curricular (BRASIL, 2018) introduziu as práticas corporais de aventura como unidade temática no ensino dos Anos Finais (6o ao 9o ano) do componente curricular de Educação Física. Essa temática se divide em dois segmentos: **práticas corporais**",
+            "titulo": "Superando obstáculos em aventuras urbanas"
+          },
+          {
+            "unidade": "Unidade 6",
+            "habilidades": [
+              "EF67EF14",
+              "EF67EF15",
+              "EF67EF16",
+              "EF67EF17"
+            ],
+            "resumo": "Esta unidade contempla as habilidades (EF67EF14), (EF67EF15), (EF67EF16) e (EF67EF17) por meio da apresentação das lutas brasileiras capoeira e *huka-huka*, apresentando informações para a valorização desse universo cultural. A escolha se deu por representarem lutas dos povos que constituem a formação do povo brasileiro, etnias indígenas e africanas. São abordados os conceitos das lutas brasileiras, os motivos do seu surgimento e sua origem, características, regras, vestimentas, movimentos, além de elementos da cultura de cada luta. Na seção “V",
+            "titulo": "Universo cultural das lutas brasileiras"
+          }
+        ]
+      },
+      "7º Ano": {
+        "unidades": [
+          {
+            "unidade": "Unidade 1",
+            "titulo": "Jogos eletrônicos nos tempos modernos",
+            "habilidades": [
+              "EF67EF01",
+              "EF67EF02"
+            ],
+            "resumo": "Analisa os jogos eletrônicos contemporâneos, avanços tecnológicos, exigências corporais, sedentarismo e sentidos atribuídos por diferentes grupos sociais."
+          },
+          {
+            "unidade": "Unidade 2",
+            "titulo": "Esportes de invasão e de precisão",
+            "habilidades": [
+              "EF67EF03",
+              "EF67EF04",
+              "EF67EF05",
+              "EF67EF06",
+              "EF67EF07"
+            ],
+            "resumo": "Aborda tchoukball, bocha, curling, shuffleboard e o jogo indígena ta, explorando habilidades técnico-táticas, trabalho coletivo, regras e adaptações comunitárias."
+          },
+          {
+            "unidade": "Unidade 3",
+            "titulo": "Universo hip-hop",
+            "habilidades": [
+              "EF67EF11",
+              "EF67EF12",
+              "EF67EF13"
+            ],
+            "resumo": "Explora as danças urbanas no universo hip-hop, elementos constitutivos (ritmo, espaço, gestos), valorização cultural e combate a preconceitos."
+          },
+          {
+            "unidade": "Unidade 4",
+            "titulo": "Condicionamento físico na academia e no trabalho",
+            "habilidades": [
+              "EF67EF08",
+              "EF67EF09",
+              "EF67EF10"
+            ],
+            "resumo": "Trata de ginásticas de condicionamento físico, capacidades físicas (força, velocidade, resistência, flexibilidade), saúde e prevenção de lesões no cotidiano e trabalho."
+          },
+          {
+            "unidade": "Unidade 5",
+            "titulo": "Aventuras urbanas: manobras contra o preconceito",
+            "habilidades": [
+              "EF67EF18",
+              "EF67EF19",
+              "EF67EF20",
+              "EF67EF21"
+            ],
+            "resumo": "Tematiza o skate e práticas corporais de aventura urbana, segurança, equipamentos de proteção, uso democrático dos espaços públicos e inclusão."
+          },
+          {
+            "unidade": "Unidade 6",
+            "titulo": "Artes marciais e defesa pessoal nas lutas brasileiras",
+            "habilidades": [
+              "EF67EF14",
+              "EF67EF15",
+              "EF67EF16",
+              "EF67EF17"
+            ],
+            "resumo": "Apresenta o jiu-jítsu e a luta marajoara, diferenciando lutas de brigas/violência e valorizando matrizes culturais brasileiras."
+          }
+        ]
+      },
+      "8º Ano": {
+        "unidades": [
+          {
+            "unidade": "Unidade 1",
+            "habilidades": [
+              "EF89EF01",
+              "EF89EF02",
+              "EF89EF03",
+              "EF89EF04",
+              "EF89EF05"
+            ],
+            "resumo": "Esta unidade tem o objetivo de apresentar esportes de combate, rede e parede sob a perspectiva da espetacularização esportiva. Iniciamos com o karatê, tecendo relações com suas transformações ao longo da história em razão dos processos de esportivização, abordando seu desenvolvimento histórico, seus elementos, além de uma vivência utilizando bexigas. Também sugerimos a tematização do punhobol, como esporte de rede, e da pelota basca, como esporte de parede, com vivências integradas e possibilitando o uso de materiais acessíveis. Propusemos a co",
+            "titulo": "Esportes de combate, rede e parede (karatê, punhobol, pelota basca)"
+          },
+          {
+            "unidade": "Unidade 2",
+            "habilidades": [
+              "EF89EF16",
+              "EF89EF17",
+              "EF89EF18"
+            ],
+            "resumo": "Esta unidade tem o objetivo de apresentar o boxe e o *dambe* (boxe nigeriano), bem como suas transformações ao longo da história, abordando os elementos e as curiosidades sobre essas lutas; pretende-se também que os estudantes vivenciem essas práticas. Na primeira seção “Conectando saberes”, são feitas as relações com o TCT Educação em direitos humanos, discutindo questões raciais e de gênero (os direitos das mulheres no boxe). Na segunda seção “Conectando saberes”, são feitas as relações com o TCT Diversidade cultural ao propormos um trabalho ",
+            "titulo": "Lutas do mundo e suas transformações (boxe, dambe)"
+          },
+          {
+            "unidade": "Unidade 3",
+            "habilidades": [
+              "EF89EF12",
+              "EF89EF13",
+              "EF89EF14",
+              "EF89EF15"
+            ],
+            "resumo": "Esta unidade temática apresenta o percurso histórico das danças de salão sob a perspectiva da resistência cultural, refletindo acerca dos preconceitos e dos estereótipos e tratando das africanidades na América Latina. Serão propostas vivências com os elementos do tango argentino e do samba\\-*rock*, trazendo conexões com Língua Portuguesa, Geografia, Arte e o Tema Contemporâneo Transversal (TCT) Educação em direitos humanos. Serão tematizados os primórdios e as contemporaneidades dessas danças, com o intuito de desconstruir perspectivas negativa",
+            "titulo": "Danças de salão (tango, samba-rock)"
+          },
+          {
+            "unidade": "Unidade 4",
+            "habilidades": [
+              "EF89EF07",
+              "EF89EF08",
+              "EF89EF09",
+              "EF89EF10",
+              "EF89EF11"
+            ],
+            "resumo": "Esta unidade tem como objetivo apresentar as ginásticas de conscientização corporal e de condicionamento físico. Destacamos a ioga, seus diferentes tipos, sua filosofia e os benefícios de sua prática regular. Como proposta de prática, selecionamos posturas de ioga relacionadas a animais e a execução da respiração profunda. Propusemos, também, um programa de caminhada voltado aos estudantes, com propostas de caminhada na escola e fora dela. O conteúdo abordado na seção “Conectando saberes” está relacionado com as Ciências da Natureza por associa",
+            "titulo": "Ginásticas de conscientização corporal e condicionamento físico (ioga, caminhada)"
+          },
+          {
+            "unidade": "Unidade 5",
+            "habilidades": [
+              "EF89EF19",
+              "EF89EF20",
+              "EF89EF21"
+            ],
+            "resumo": "Esta unidade tem o objetivo de apresentar aos estudantes a corrida de orientação, uma prática corporal de aventura na natureza, bem como seu processo histórico, seus benefícios para a saúde mental e os procedimentos para realizar essa prática com segurança e com respeito ao meio ambiente. Com o objetivo de levar a turma a fazer conexões entre os saberes dos diferentes componentes curriculares, sugerimos propostas pedagógicas que trabalhem com Geografia, Língua Portuguesa e Ciências, além dos Temas Contemporâneos Transversais (TCTs) Meio ambient",
+            "titulo": "Práticas corporais de aventura e preservação da natureza (corrida de orientação)"
+          }
+        ]
+      },
+      "9º Ano": {
+        "unidades": [
+          {
+            "unidade": "Unidade 1",
+            "habilidades": [
+              "EF89EF01",
+              "EF89EF02",
+              "EF89EF03",
+              "EF89EF04",
+              "EF89EF05",
+              "EF89EF06"
+            ],
+            "resumo": "Esta unidade contemplará os esportes na perspectiva educacional, recreativa e competitiva, apresentando implicações da mercantilização esportiva na vida do atleta. Os estudantes entenderão como os esportes de campo, taco e rede são pela visão competitiva, e será ressaltado o contexto no tempo de lazer e, principalmente, na perspectiva educacional escolar. Serão propostas vivências adaptadas do críquete e do beisebol (esportes de campo e de taco), além do *streetball* e do futebol *callejero*, que são esportes de invasão. Em “Conectando saberes”",
+            "titulo": "Esportes de campo, taco e invasão (críquete, beisebol, streetball, futebol callejero)"
+          },
+          {
+            "unidade": "Unidade 2",
+            "habilidades": [
+              "EF89EF16",
+              "EF89EF17",
+              "EF89EF18"
+            ],
+            "resumo": "Esta unidade temática apresenta os significados, os conceitos e as classificações que permeiam as representações das lutas, dando oportunidade aos estudantes de refletir sobre questões éticas por meio do espírito esportivo. Esse tema associa-se às habilidades (EF08ER01), (EF08ER04) e (EF08ER02) de Ensino Religioso, ao analisar e discutir como crenças, filosofias de vida, princípios éticos e tradições podem influenciar escolhas e atitudes pessoais e coletivas. A unidade focará, também, no Tema Contemporâneo Transversal (TCT) Educação em direitos",
+            "titulo": "Espírito esportivo nas lutas do mundo (laamb, kung fu/wushu, palo canario)"
+          },
+          {
+            "unidade": "Unidade 3",
+            "habilidades": [
+              "EF89EF12",
+              "EF89EF13",
+              "EF89EF14",
+              "EF89EF15"
+            ],
+            "resumo": "Esta unidade temática apresenta a dança de salão e sua trajetória como prática corporal e social, valorizando a diversidade. As danças tematizadas e vivenciadas serão a valsa e o xote, do gênero musical forró, considerando o contexto dos estudantes de 9o ano, que passam por momentos em que alguns rituais nos quais algumas dessas danças se mostram relevantes estão presentes, como a formatura, as festas de 15 anos e os bailes e as festas da adolescência. Na seção “Por dentro do tema”, serão retomados o percurso histórico e alguns conceitos sobre ",
+            "titulo": "Danças de salão (valsa, xote)"
+          },
+          {
+            "unidade": "Unidade 4",
+            "habilidades": [
+              "EF89EF07",
+              "EF89EF08",
+              "EF89EF09",
+              "EF89EF10",
+              "EF89EF11"
+            ],
+            "resumo": "Esta unidade contribui para as habilidades (EF89EF07), (EF89EF08), (EF89EF09), (EF89EF10) e (EF89EF11) ao ampliar os conhecimentos sobre as ginásticas de conscientização corporal e de condicionamento físico, visto que ambas já foram abordadas nos anos anteriores. Desta vez, serão apresentados aos estudantes o pilates de solo e o *High Intensity Interval* *Training* (HIIT). Na seção “Vamos à prática\\!”, selecionamos exercícios de pilates de solo sem e com acessórios e um HIIT elaborado especialmente para os estudantes. Propusemos o primeiro “Con",
+            "titulo": "Ginásticas e autocuidado (pilates, HIIT)"
+          },
+          {
+            "unidade": "Unidade 5",
+            "habilidades": [
+              "EF89EF19",
+              "EF89EF20",
+              "EF89EF21"
+            ],
+            "resumo": "Nesta unidade, vamos apresentar a prática corporal de aventura na natureza chamada *stand up paddle*, tendo como enfoque o processo histórico, as medidas de segurança necessárias e os equipamentos utilizados para vivenciá-la. Além disso, mostraremos que essa atividade pode funcionar como agente de inclusão social para pessoas com deficiência, pois há soluções e adaptações que possibilitam a todos desfrutar essa experiência. Vamos também propor uma reflexão sobre a importância de se respeitar os espaços em que ocorrem as atividades, de modo a ev",
+            "titulo": "Aventuras na natureza e inclusão (stand up paddle)"
+          }
+        ]
+      }
+    }
+  },
+  "Língua Inglesa": {
+    "fonte": "Coleção Se Liga na Língua Inglesa – New Beyond Words (Editora Moderna, 1ª ed., 2022, PNLD 2024)",
+    "anos": {
+      "6º Ano": {
+        "unidades": [
+          {
+            "unidade": "Unit 1",
+            "titulo": "Who are you?",
+            "generos": "Documento pessoal (carteira de identidade, certidão de nascimento) e apresentação pessoal escrita e oral",
+            "habilidades": [
+              "EF06LI01",
+              "EF06LI02",
+              "EF06LI04",
+              "EF06LI05",
+              "EF06LI07",
+              "EF06LI08",
+              "EF06LI09",
+              "EF06LI11",
+              "EF06LI12",
+              "EF06LI17",
+              "EF06LI19"
+            ],
+            "resumo": "Tema: Identidade e cidadania. Foco em leitura rápida (skimming/scanning), palavras cognatas, repertório lexical de informações pessoais e presente do indicativo (verbo to be)."
+          },
+          {
+            "unidade": "Unit 2",
+            "titulo": "English everywhere",
+            "generos": "Tirinha, verbete de dicionário bilíngue e vídeo informativo",
+            "habilidades": [
+              "EF06LI01",
+              "EF06LI03",
+              "EF06LI07",
+              "EF06LI08",
+              "EF06LI09",
+              "EF06LI10",
+              "EF06LI12",
+              "EF06LI13",
+              "EF06LI14",
+              "EF06LI17",
+              "EF06LI25",
+              "EF06LI26"
+            ],
+            "resumo": "Tema: Presença e uso da língua inglesa no cotidiano brasileiro e consumo. Explora estrangeirismos, uso de dicionário bilíngue, classroom language e problematização cultural."
+          },
+          {
+            "unidade": "Unit 3",
+            "titulo": "Our school",
+            "generos": "Quadro de horários escolar, cartaz de campanha social, quote poster e enquete",
+            "habilidades": [
+              "EF06LI01",
+              "EF06LI02",
+              "EF06LI03",
+              "EF06LI04",
+              "EF06LI05",
+              "EF06LI06",
+              "EF06LI07",
+              "EF06LI08",
+              "EF06LI09",
+              "EF06LI11",
+              "EF06LI12",
+              "EF06LI13",
+              "EF06LI14",
+              "EF06LI15",
+              "EF06LI16",
+              "EF06LI17",
+              "EF06LI19",
+              "EF06LI21"
+            ],
+            "resumo": "Tema: Escolas, educação e convívio escolar. Trabalha vocabulário escolar, presente simples (to be/rotinas), imperativo em comandos/instruções e produção de cartazes/tirinhas (Project 1: Our school in comic strips)."
+          },
+          {
+            "unidade": "Unit 4",
+            "titulo": "One language, different realities",
+            "generos": "Mapa-múndi, dados e fatos (facts and figures), programa educativo e anotações de aula",
+            "habilidades": [
+              "EF06LI01",
+              "EF06LI03",
+              "EF06LI04",
+              "EF06LI07",
+              "EF06LI08",
+              "EF06LI09",
+              "EF06LI12",
+              "EF06LI13",
+              "EF06LI14",
+              "EF06LI15",
+              "EF06LI17",
+              "EF06LI18",
+              "EF06LI19",
+              "EF06LI24"
+            ],
+            "resumo": "Tema: Presença da língua inglesa ao redor do mundo (países anglófonos como língua materna ou oficial). Explora alcance global do inglês, pronúncia e diversidade linguística."
+          },
+          {
+            "unidade": "Unit 5",
+            "titulo": "Day-to-day life at school",
+            "generos": "Textos sobre rotina escolar, entrevistas e apresentações orais",
+            "habilidades": [
+              "EF06LI01",
+              "EF06LI02",
+              "EF06LI03",
+              "EF06LI04",
+              "EF06LI05",
+              "EF06LI06",
+              "EF06LI07",
+              "EF06LI08",
+              "EF06LI09",
+              "EF06LI12",
+              "EF06LI17",
+              "EF06LI18",
+              "EF06LI19",
+              "EF06LI23"
+            ],
+            "resumo": "Tema: Cotidiano escolar, vida familiar/social e trabalho. Foco em presente simples para rotinas diárias, adjetivos possessivos (my, your, his, her, our, their) e pronúncia."
+          },
+          {
+            "unidade": "Unit 6",
+            "titulo": "Games connecting the world",
+            "generos": "Verbete de enciclopédia, instruções de dobradura e tutorial de jogos",
+            "habilidades": [
+              "EF06LI01",
+              "EF06LI04",
+              "EF06LI07",
+              "EF06LI08",
+              "EF06LI09",
+              "EF06LI11",
+              "EF06LI12",
+              "EF06LI13",
+              "EF06LI14",
+              "EF06LI17",
+              "EF06LI21"
+            ],
+            "resumo": "Tema: Jogos ao redor do mundo como identidade cultural e prática social. Foco em textos injuntivos/instrucionais e uso do imperativo em comandos e regras de jogos."
+          },
+          {
+            "unidade": "Unit 7",
+            "titulo": "At the end of the day, family is family",
+            "generos": "Pôster de filme, sinopse de filme e diálogo familiar",
+            "habilidades": [
+              "EF06LI01",
+              "EF06LI02",
+              "EF06LI04",
+              "EF06LI05",
+              "EF06LI06",
+              "EF06LI07",
+              "EF06LI08",
+              "EF06LI09",
+              "EF06LI10",
+              "EF06LI12",
+              "EF06LI17",
+              "EF06LI19",
+              "EF06LI20",
+              "EF06LI22"
+            ],
+            "resumo": "Tema: Vida familiar e diversidade de agrupamentos familiares. Trabalha presente simples, presente contínuo (ações em progresso) e caso genitivo ('s) para relações familiares."
+          },
+          {
+            "unidade": "Unit 8",
+            "titulo": "A place in the sun",
+            "generos": "Textos sobre moradia, comunidade e postagens em blogue",
+            "habilidades": [
+              "EF06LI01",
+              "EF06LI02",
+              "EF06LI04",
+              "EF06LI06",
+              "EF06LI07",
+              "EF06LI08",
+              "EF06LI09",
+              "EF06LI12",
+              "EF06LI13",
+              "EF06LI14",
+              "EF06LI15",
+              "EF06LI17"
+            ],
+            "resumo": "Tema: Comunidade, meio ambiente, saúde, trânsito e consumo consciente no lugar onde vivemos (culmina no Project 2: The place we belong – blogue comunitário)."
+          }
+        ]
+      },
+      "7º Ano": {
+        "unidades": [
+          {
+            "unidade": "Unit 1",
+            "titulo": "Information: here, there and everywhere",
+            "generos": "Capa de revista, primeira página de jornal impresso, home page de jornal digital e noticiário de televisão",
+            "habilidades": [
+              "EF07LI01",
+              "EF07LI03",
+              "EF07LI04",
+              "EF07LI05",
+              "EF07LI06",
+              "EF07LI07",
+              "EF07LI08",
+              "EF07LI09",
+              "EF07LI10",
+              "EF07LI11",
+              "EF07LI15",
+              "EF07LI17",
+              "EF07LI18",
+              "EF07LI19"
+            ],
+            "resumo": "Tema: O mundo da informação e gêneros digitais. Trabalha antecipação/inferência em leitura, polissemia, verbos no passado simples e contínuo, conectores e pronomes sujeito/objeto."
+          },
+          {
+            "unidade": "Unit 2",
+            "titulo": "Women who made a difference",
+            "generos": "Biografia escrita e oral e linha do tempo (timeline)",
+            "habilidades": [
+              "EF07LI01",
+              "EF07LI03",
+              "EF07LI06",
+              "EF07LI07",
+              "EF07LI08",
+              "EF07LI09",
+              "EF07LI11",
+              "EF07LI15"
+            ],
+            "resumo": "Tema: Mulheres que contribuíram positivamente para a história da humanidade. Foco em leitura de biografias/linhas do tempo, verbos regulares e irregulares no passado e preposições de tempo (in, on, at)."
+          },
+          {
+            "unidade": "Unit 3",
+            "titulo": "You have the right to know your rights!",
+            "generos": "Convenção (versão para crianças) e entrevista oral",
+            "habilidades": [
+              "EF07LI01",
+              "EF07LI02",
+              "EF07LI03",
+              "EF07LI04",
+              "EF07LI06",
+              "EF07LI07",
+              "EF07LI08",
+              "EF07LI09",
+              "EF07LI11",
+              "EF07LI15",
+              "EF07LI20"
+            ],
+            "resumo": "Tema: Direitos da criança e do adolescente e Direitos Humanos. Trabalha entrevistas, leitura de documentos normativos adaptados e verbo modal can (presente e passado)."
+          },
+          {
+            "unidade": "Unit 4",
+            "titulo": "We're all Africa",
+            "generos": "Verbete de enciclopédia e filme documentário",
+            "habilidades": [
+              "EF07LI01",
+              "EF07LI03",
+              "EF07LI04",
+              "EF07LI06",
+              "EF07LI07",
+              "EF07LI08",
+              "EF07LI09",
+              "EF07LI11",
+              "EF07LI15",
+              "EF07LI21",
+              "EF07LI22",
+              "EF07LI23"
+            ],
+            "resumo": "Tema: Conexões históricas e culturais entre África e Brasil, cultura afro-brasileira e luta por igualdade (Project 1: 'Englishes' around the globe – minienciclopédia sobre variação linguística)."
+          },
+          {
+            "unidade": "Unit 5",
+            "titulo": "War and peace",
+            "generos": "Notícia de jornal e relato histórico oral",
+            "habilidades": [
+              "EF07LI01",
+              "EF07LI03",
+              "EF07LI04",
+              "EF07LI06",
+              "EF07LI07",
+              "EF07LI08",
+              "EF07LI09",
+              "EF07LI11",
+              "EF07LI15",
+              "EF07LI18"
+            ],
+            "resumo": "Tema: Eventos históricos marcantes e Educação em Direitos Humanos. Trabalha passado simples e passado contínuo (sequência e causalidade) e conectores narrativos."
+          },
+          {
+            "unidade": "Unit 6",
+            "titulo": "Humor is in the air",
+            "generos": "História em quadrinhos e série de comédia",
+            "habilidades": [
+              "EF07LI01",
+              "EF07LI03",
+              "EF07LI04",
+              "EF07LI06",
+              "EF07LI07",
+              "EF07LI08",
+              "EF07LI09",
+              "EF07LI11",
+              "EF07LI12",
+              "EF07LI13",
+              "EF07LI17"
+            ],
+            "resumo": "Tema: Humor e crítica social. Foco em polissemia e ambiguidade de palavras em quadrinhos/comédia, organização textual e planejamento de escrita."
+          },
+          {
+            "unidade": "Unit 7",
+            "titulo": "Sports in our lives",
+            "generos": "Reportagem e relato histórico oral",
+            "habilidades": [
+              "EF07LI01",
+              "EF07LI03",
+              "EF07LI04",
+              "EF07LI05",
+              "EF07LI06",
+              "EF07LI07",
+              "EF07LI08",
+              "EF07LI09",
+              "EF07LI11",
+              "EF07LI15",
+              "EF07LI16",
+              "EF07LI18"
+            ],
+            "resumo": "Tema: Esportes em nossas vidas (prática, entretenimento e valores). Trabalha pronúncia de verbos regulares no passado (-ed), narrativas no passado simples/contínuo e conectores."
+          },
+          {
+            "unidade": "Unit 8",
+            "titulo": "A better place!",
+            "generos": "Anúncio publicitário, folheto (campanha antibullying) e fôlder",
+            "habilidades": [
+              "EF07LI01",
+              "EF07LI03",
+              "EF07LI04",
+              "EF07LI06",
+              "EF07LI07",
+              "EF07LI08",
+              "EF07LI09",
+              "EF07LI11",
+              "EF07LI12",
+              "EF07LI13",
+              "EF07LI14",
+              "EF07LI18",
+              "EF07LI20"
+            ],
+            "resumo": "Tema: Campanhas sociais, cidadania e combate ao bullying (Project 2: Let's play 'No bullying!' – jogo de tabuleiro e post de blogue). Trabalha verbo modal can e persuasão social."
+          }
+        ]
+      },
+      "8º Ano": {
+        "unidades": [
+          {
+            "unidade": "Unit 1",
+            "titulo": "Art is freedom",
+            "generos": "Agenda cultural, press release e notícia cultural",
+            "habilidades": [
+              "EF08LI01",
+              "EF08LI02",
+              "EF08LI03",
+              "EF08LI05",
+              "EF08LI08",
+              "EF08LI09",
+              "EF08LI10",
+              "EF08LI17",
+              "EF08LI18",
+              "EF08LI19"
+            ],
+            "resumo": "Tema: Artes visuais, cultura, identidade e sociedade (ex.: molas Kuna do Panamá). Trabalha inferência de implícitos, pronomes relativos (who, which, that, whose) e repertório artístico-cultural."
+          },
+          {
+            "unidade": "Unit 2",
+            "titulo": "Just having a good time!",
+            "generos": "Textos sobre lazer, cultura jovem e entretenimento",
+            "habilidades": [
+              "EF08LI01",
+              "EF08LI02",
+              "EF08LI03",
+              "EF08LI05",
+              "EF08LI08",
+              "EF08LI10",
+              "EF08LI11",
+              "EF08LI13",
+              "EF08LI15",
+              "EF08LI16",
+              "EF08LI18"
+            ],
+            "resumo": "Tema: Diversidade cultural, lazer e vida social. Foco em formação de palavras (prefixos e sufixos), comparativos e superlativos, e quantificadores (some, any, many, much)."
+          },
+          {
+            "unidade": "Unit 3",
+            "titulo": "Let's go green!",
+            "generos": "Textos informativos e críticos sobre meio ambiente e consumo",
+            "habilidades": [
+              "EF08LI01",
+              "EF08LI02",
+              "EF08LI03",
+              "EF08LI05",
+              "EF08LI08",
+              "EF08LI13"
+            ],
+            "resumo": "Tema: Consumo consciente, educação ambiental e sustentabilidade. Trabalha comparação crítica de perspectivas em textos, inferência e formação de palavras por afixação."
+          },
+          {
+            "unidade": "Unit 4",
+            "titulo": "The art of reading and writing",
+            "generos": "Flash fiction escrito e oral, conto e romance",
+            "habilidades": [
+              "EF08LI01",
+              "EF08LI02",
+              "EF08LI03",
+              "EF08LI05",
+              "EF08LI06",
+              "EF08LI07",
+              "EF08LI08",
+              "EF08LI09",
+              "EF08LI11",
+              "EF08LI13",
+              "EF08LI18"
+            ],
+            "resumo": "Tema: Dimensões criativas e transformadoras da leitura literária (ex.: 'The Shoes', reflexão sobre bullying). Culmina no Project 1: #PeopleAndArts (postagens sobre arte popular)."
+          },
+          {
+            "unidade": "Unit 5",
+            "titulo": "Technology in the future",
+            "generos": "Textos jornalísticos e multimodais sobre inovação tecnológica",
+            "habilidades": [
+              "EF08LI01",
+              "EF08LI02",
+              "EF08LI03",
+              "EF08LI04",
+              "EF08LI05",
+              "EF08LI08",
+              "EF08LI12",
+              "EF08LI14"
+            ],
+            "resumo": "Tema: Tecnologias do futuro e seus impactos na vida e no ambiente. Foco em formas verbais de futuro (planos, previsões e expectativas) e repertório lexical tecnológico."
+          },
+          {
+            "unidade": "Unit 6",
+            "titulo": "Is the world a fair place?",
+            "generos": "Reportagens, relatos e textos opinativos sobre justiça social",
+            "habilidades": [
+              "EF08LI01",
+              "EF08LI02",
+              "EF08LI03",
+              "EF08LI05",
+              "EF08LI08",
+              "EF08LI09",
+              "EF08LI10",
+              "EF08LI11",
+              "EF08LI12",
+              "EF08LI14"
+            ],
+            "resumo": "Tema: Desigualdade social no mundo e combate a estereótipos. Trabalha comparação crítica de perspectivas, escrita/revisão colaborativa e formas de futuro para projetos sociais."
+          },
+          {
+            "unidade": "Unit 7",
+            "titulo": "Music all around",
+            "generos": "Letra de música (ex.: 'Three Little Birds' – Bob Marley) e comentário crítico",
+            "habilidades": [
+              "EF08LI01",
+              "EF08LI02",
+              "EF08LI03",
+              "EF08LI05",
+              "EF08LI08",
+              "EF08LI11",
+              "EF08LI12",
+              "EF08LI14",
+              "EF08LI15",
+              "EF08LI18"
+            ],
+            "resumo": "Tema: Música, sentimentos, identidades, questões étnico-raciais e variedades da língua inglesa. Foco em comparativos/superlativos, futuro e argumentação em comentários críticos."
+          },
+          {
+            "unidade": "Unit 8",
+            "titulo": "Living in a multicultural world",
+            "generos": "Narrativas interculturais e gêneros jornalísticos (Project 2: More than words – jornal multicultural)",
+            "habilidades": [
+              "EF08LI01",
+              "EF08LI02",
+              "EF08LI03",
+              "EF08LI05",
+              "EF08LI06",
+              "EF08LI08",
+              "EF08LI09",
+              "EF08LI10",
+              "EF08LI11",
+              "EF08LI19",
+              "EF08LI20"
+            ],
+            "resumo": "Tema: Convivência multicultural e comunicação intercultural. Examina como expressões, gestos e fatores culturais afetam o entendimento entre falantes de inglês de diferentes culturas."
+          }
+        ]
+      },
+      "9º Ano": {
+        "unidades": [
+          {
+            "unidade": "Unit 1",
+            "titulo": "A healthy lifestyle for everyone",
+            "generos": "Infográfico, fact sheets e diretrizes de saúde",
+            "habilidades": [
+              "EF09LI01",
+              "EF09LI03",
+              "EF09LI09",
+              "EF09LI11",
+              "EF09LI12",
+              "EF09LI14",
+              "EF09LI16"
+            ],
+            "resumo": "Tema: O direito à saúde e estilo de vida saudável (saúde física, mental, emocional e comportamental). Foco em compreensão leitora de infográficos e fact sheets, conectores e argumentação."
+          },
+          {
+            "unidade": "Unit 2",
+            "titulo": "Education: the only way to citizenship",
+            "generos": "Op-ed (artigo de opinião) e apresentação institucional",
+            "habilidades": [
+              "EF09LI01",
+              "EF09LI03",
+              "EF09LI06",
+              "EF09LI07",
+              "EF09LI09",
+              "EF09LI14",
+              "EF09LI16"
+            ],
+            "resumo": "Tema: Educação e cidadania. Trabalha verbos modais (must, have to), conectores de contraste e exemplificação, e distinção entre fatos e opiniões."
+          },
+          {
+            "unidade": "Unit 3",
+            "titulo": "Taking care of our planet",
+            "generos": "Fotorreportagem e discurso",
+            "habilidades": [
+              "EF09LI01",
+              "EF09LI02",
+              "EF09LI03",
+              "EF09LI06",
+              "EF09LI07",
+              "EF09LI09",
+              "EF09LI10",
+              "EF09LI11",
+              "EF09LI12",
+              "EF09LI15"
+            ],
+            "resumo": "Tema: Meio ambiente, sustentabilidade e política social. Explora leitura crítica de fotorreportagens e estratégias de persuasão em discursos."
+          },
+          {
+            "unidade": "Unit 4",
+            "titulo": "Languages of science",
+            "generos": "Resenha de livro, coluna de opinião e conferência",
+            "habilidades": [
+              "EF09LI01",
+              "EF09LI03",
+              "EF09LI04",
+              "EF09LI06",
+              "EF09LI07",
+              "EF09LI09",
+              "EF09LI14",
+              "EF09LI18"
+            ],
+            "resumo": "Tema: A língua inglesa e a difusão do conhecimento científico (aspectos positivos e críticos). Trabalha exposição de argumentos e contra-argumentos."
+          },
+          {
+            "unidade": "Unit 5",
+            "titulo": "That's what the digital world is for",
+            "generos": "Meme, postagem em redes sociais, carta do leitor e vlogue",
+            "habilidades": [
+              "EF09LI01",
+              "EF09LI03",
+              "EF09LI05",
+              "EF09LI06",
+              "EF09LI07",
+              "EF09LI08",
+              "EF09LI09",
+              "EF09LI12",
+              "EF09LI13",
+              "EF09LI14",
+              "EF09LI15"
+            ],
+            "resumo": "Tema: Influência da tecnologia digital na vida das pessoas e letramento crítico/digital (avaliação de validade de informações on-line)."
+          },
+          {
+            "unidade": "Unit 6",
+            "titulo": "The world of work",
+            "generos": "Entrevista jornalística e videocurrículo",
+            "habilidades": [
+              "EF09LI01",
+              "EF09LI06",
+              "EF09LI07",
+              "EF09LI14",
+              "EF09LI16",
+              "EF09LI18",
+              "EF09LI19"
+            ],
+            "resumo": "Tema: Trabalho no mundo contemporâneo, formas de organização e valorização profissional."
+          },
+          {
+            "unidade": "Unit 7",
+            "titulo": "In the beginning, the land was theirs",
+            "generos": "Science news article, pop-science article, depoimento e resumo",
+            "habilidades": [
+              "EF09LI01",
+              "EF09LI02",
+              "EF09LI03",
+              "EF09LI04",
+              "EF09LI06",
+              "EF09LI07",
+              "EF09LI08",
+              "EF09LI18",
+              "EF09LI19"
+            ],
+            "resumo": "Tema: Direitos dos povos originários e formação multiétnica. Foco em leitura de artigos de divulgação científica e uso de conectores (summary/opposition)."
+          },
+          {
+            "unidade": "Unit 8",
+            "titulo": "Our north is the south",
+            "generos": "Postagem em blogue e debate oral",
+            "habilidades": [
+              "EF09LI01",
+              "EF09LI02",
+              "EF09LI03",
+              "EF09LI06",
+              "EF09LI07",
+              "EF09LI08",
+              "EF09LI14",
+              "EF09LI17",
+              "EF09LI18",
+              "EF09LI19"
+            ],
+            "resumo": "Tema: Colonização, descolonização e World Englishes (descentramento da língua inglesa e diversidade linguística). Nível CEFR A1–A2 e eixos Saeb."
+          }
+        ]
+      }
+    }
+  },
+  "Língua Portuguesa": {
+    "fonte": "Coleção Araribá Conecta – Português (Editora Moderna, 1ª ed., 2022, PNLD 2024)",
+    "anos": {
+      "6º Ano": {
+        "unidades": [
+          {
+            "unidade": "Unidade 1",
+            "titulo": "A sua voz pode ser ouvida!",
+            "generos": "Carta de reclamação e textos legais/reivindicatórios (Campo de atuação na vida pública)",
+            "habilidades": [
+              "EF67LP15",
+              "EF67LP16",
+              "EF67LP17",
+              "EF67LP18",
+              "EF67LP19",
+              "EF69LP21",
+              "EF69LP22",
+              "EF69LP24",
+              "EF69LP25",
+              "EF69LP27",
+              "EF69LP28"
+            ],
+            "resumo": "Tema: Cidadania, direitos e reivindicação social. Explora estrutura composicional da carta de reclamação, modalização deôntica/apreciativa e análise de artigos de leis (ECA, CDC)."
+          },
+          {
+            "unidade": "Unidade 2",
+            "titulo": "Eu conto e reconto",
+            "generos": "Conto popular (Campo artístico-literário)",
+            "habilidades": [
+              "EF67LP27",
+              "EF67LP28",
+              "EF67LP30",
+              "EF67LP32",
+              "EF67LP33",
+              "EF69LP44",
+              "EF69LP46",
+              "EF69LP47",
+              "EF69LP53",
+              "EF69LP55",
+              "EF69LP56"
+            ],
+            "resumo": "Tema: Tradição oral, diversidade cultural e matrizes brasileiras (ex.: Pedro Malasartes). Foco em elementos da narrativa, discurso direto/indireto, variação linguística e pontuação."
+          },
+          {
+            "unidade": "Unidade 3",
+            "titulo": "Para ler a informação",
+            "generos": "Notícia impressa, digital e telejornal (Campo jornalístico-midiático)",
+            "habilidades": [
+              "EF06LP01",
+              "EF06LP02",
+              "EF67LP01",
+              "EF67LP02",
+              "EF67LP03",
+              "EF67LP04",
+              "EF67LP06",
+              "EF67LP08",
+              "EF67LP09",
+              "EF67LP10",
+              "EF69LP03",
+              "EF69LP16",
+              "EF69LP17"
+            ],
+            "resumo": "Tema: Jornalismo, credibilidade da informação e educação ambiental. Trabalha pirâmide invertida, manchete/lide, distinção fato vs. opinião, parcialidade e recursos multissemióticos."
+          },
+          {
+            "unidade": "Unidade 4",
+            "titulo": "O que eu vivi",
+            "generos": "Diário e relato de experiência vivida (Campo artístico-literário)",
+            "habilidades": [
+              "EF06LP04",
+              "EF06LP05",
+              "EF06LP06",
+              "EF67LP28",
+              "EF67LP30",
+              "EF67LP36",
+              "EF69LP44",
+              "EF69LP47",
+              "EF69LP56"
+            ],
+            "resumo": "Tema: Memórias, subjetividade e vivências pessoais. Foco em narrativa em 1ª pessoa, tempos e modos verbais (pretérito, locuções verbais), coesão referencial e sequencial."
+          },
+          {
+            "unidade": "Unidade 5",
+            "titulo": "Roteiro de teatro",
+            "generos": "Roteiro de teatro / texto dramático (Campo artístico-literário)",
+            "habilidades": [
+              "EF06LP07",
+              "EF06LP08",
+              "EF06LP09",
+              "EF67LP29",
+              "EF67LP33",
+              "EF69LP47",
+              "EF69LP50",
+              "EF69LP52",
+              "EF69LP53"
+            ],
+            "resumo": "Tema: Dramaturgia e encenação. Explora rubricas, diálogos, pontuação expressiva, estrutura do período simples/composto e relação entre oralidade e escrita."
+          },
+          {
+            "unidade": "Unidade 6",
+            "titulo": "Anúncio de propaganda",
+            "generos": "Anúncio de propaganda e campanha social (Campo jornalístico-midiático)",
+            "habilidades": [
+              "EF06LP04",
+              "EF06LP11",
+              "EF67LP05",
+              "EF67LP08",
+              "EF67LP13",
+              "EF69LP02",
+              "EF69LP04",
+              "EF69LP05",
+              "EF69LP17"
+            ],
+            "resumo": "Tema: Persuasão, consumo consciente e campanhas sociais. Analisa recursos verbais e visuais (multissemiose), modo imperativo, slogans e ambiguidade/humor."
+          },
+          {
+            "unidade": "Unidade 7",
+            "titulo": "Poema e poema visual",
+            "generos": "Poema e poema visual (Campo artístico-literário)",
+            "habilidades": [
+              "EF06LP03",
+              "EF06LP12",
+              "EF67LP27",
+              "EF67LP28",
+              "EF67LP31",
+              "EF67LP38",
+              "EF69LP48",
+              "EF69LP54"
+            ],
+            "resumo": "Tema: Linguagem poética, ritmo e visualidade. Trabalha versos, estrofes, rimas, recursos gráficos/espaciais no poema visual, figuras de linguagem e sentidos conotativos."
+          },
+          {
+            "unidade": "Unidade 8",
+            "titulo": "Verbete enciclopédico e de dicionário",
+            "generos": "Verbete enciclopédico e verbete de dicionário (Campo das práticas de estudo e pesquisa)",
+            "habilidades": [
+              "EF06LP03",
+              "EF06LP10",
+              "EF67LP20",
+              "EF67LP21",
+              "EF67LP22",
+              "EF67LP25",
+              "EF67LP34",
+              "EF67LP35",
+              "EF69LP29",
+              "EF69LP32",
+              "EF69LP36"
+            ],
+            "resumo": "Tema: Pesquisa escolar e estudo do léxico. Explora estrutura de verbetes, acepções, polissemia, formação de palavras (derivação/composição) e coesão em textos expositivos."
+          }
+        ]
+      },
+      "7º Ano": {
+        "unidades": [
+          {
+            "unidade": "Unidade 1",
+            "titulo": "No início era assim",
+            "generos": "Mito de diferentes origens (Campo artístico-literário)",
+            "habilidades": [
+              "EF67LP27",
+              "EF67LP28",
+              "EF67LP30",
+              "EF69LP44",
+              "EF69LP47",
+              "EF69LP53",
+              "EF69LP54"
+            ],
+            "resumo": "Tema: Narrativas míticas de origem (indígenas, africanas, gregas). Explora estrutura narrativa, cosmogonias, foco narrativo, tempos verbais e apreciação literária."
+          },
+          {
+            "unidade": "Unidade 2",
+            "titulo": "Resumo e texto expositivo",
+            "generos": "Resumo e texto expositivo (Campo das práticas de estudo e pesquisa)",
+            "habilidades": [
+              "EF07LP03",
+              "EF07LP12",
+              "EF07LP13",
+              "EF67LP20",
+              "EF67LP21",
+              "EF67LP22",
+              "EF67LP24",
+              "EF67LP25",
+              "EF69LP29",
+              "EF69LP32",
+              "EF69LP34"
+            ],
+            "resumo": "Tema: Estratégias de estudo, curadoria e síntese de informações. Foco em seleção de ideias principais, paráfrase, conectores lógicos e coesão textual."
+          },
+          {
+            "unidade": "Unidade 3",
+            "titulo": "Conto",
+            "generos": "Conto literário (Campo artístico-literário)",
+            "habilidades": [
+              "EF07LP04",
+              "EF07LP05",
+              "EF07LP06",
+              "EF07LP07",
+              "EF67LP28",
+              "EF67LP30",
+              "EF69LP44",
+              "EF69LP47"
+            ],
+            "resumo": "Tema: Narrativas de ficção e diversidade lusófona (ex.: 'O Kazukuta', de Ondjaki). Trabalha conflito, clímax, variação do português no mundo, transitividade verbal e termos da oração."
+          },
+          {
+            "unidade": "Unidade 4",
+            "titulo": "Poema narrativo e literatura de cordel",
+            "generos": "Poema narrativo e literatura de cordel (Campo artístico-literário)",
+            "habilidades": [
+              "EF07LP08",
+              "EF07LP09",
+              "EF67LP28",
+              "EF67LP31",
+              "EF67LP38",
+              "EF69LP48",
+              "EF69LP53",
+              "EF69LP54",
+              "EF69LP55"
+            ],
+            "resumo": "Tema: Tradição poética popular brasileira e métrica/rima no cordel. Explora figuras de linguagem, adjetivos/advérbios e variação linguística regional."
+          },
+          {
+            "unidade": "Unidade 5",
+            "titulo": "Narrativa de aventura",
+            "generos": "Narrativa de aventura (Campo artístico-literário)",
+            "habilidades": [
+              "EF07LP10",
+              "EF07LP11",
+              "EF67LP28",
+              "EF67LP30",
+              "EF67LP32",
+              "EF67LP33",
+              "EF69LP47"
+            ],
+            "resumo": "Tema: Aventura, desafios e jornada do herói. Foco em ritmo narrativo, regras de acentuação gráfica (Novo Acordo Ortográfico), ortografia e pontuação."
+          },
+          {
+            "unidade": "Unidade 6",
+            "titulo": "Carta aberta",
+            "generos": "Carta aberta (Campo de atuação na vida pública)",
+            "habilidades": [
+              "EF07LP01",
+              "EF07LP02",
+              "EF07LP14",
+              "EF67LP15",
+              "EF67LP17",
+              "EF67LP18",
+              "EF67LP19",
+              "EF69LP22",
+              "EF69LP25",
+              "EF69LP27"
+            ],
+            "resumo": "Tema: Participação cidadã e causas coletivas. Analisa argumentação, modalização, distinção entre fato e opinião e estratégias de sustentação de reivindicações."
+          },
+          {
+            "unidade": "Unidade 7",
+            "titulo": "Anúncio de propaganda e publicidade",
+            "generos": "Anúncio de propaganda e anúncio publicitário (Campo jornalístico-midiático)",
+            "habilidades": [
+              "EF07LP01",
+              "EF07LP14",
+              "EF67LP05",
+              "EF67LP08",
+              "EF67LP13",
+              "EF69LP02",
+              "EF69LP04",
+              "EF69LP05",
+              "EF69LP17"
+            ],
+            "resumo": "Tema: Consumo, publicidade e propagandas institucionais. Explora recursos persuasivos verbais/não verbais, jogos de palavras, ironia e leitura crítica de mídias."
+          },
+          {
+            "unidade": "Unidade 8",
+            "titulo": "Entrevista e tomada de notas",
+            "generos": "Entrevista (gênero textual e fonte de pesquisa) e tomada de notas (Campos jornalístico-midiático e de estudo e pesquisa)",
+            "habilidades": [
+              "EF07LP02",
+              "EF07LP13",
+              "EF67LP14",
+              "EF67LP23",
+              "EF67LP24",
+              "EF69LP03",
+              "EF69LP16",
+              "EF69LP26",
+              "EF69LP39"
+            ],
+            "resumo": "Tema: Apuração de informações e registros de pesquisa. Trabalha roteiro de entrevista, marcas da oralidade na transcrição, discurso direto/indireto e tomada de notas."
+          }
+        ]
+      },
+      "8º Ano": {
+        "unidades": [
+          {
+            "unidade": "Unidade 1",
+            "titulo": "Texto dramático",
+            "generos": "Texto dramático / peça teatral (Campo artístico-literário)",
+            "habilidades": [
+              "EF08LP04",
+              "EF08LP06",
+              "EF89LP33",
+              "EF89LP34",
+              "EF69LP47",
+              "EF69LP50",
+              "EF69LP52",
+              "EF69LP53"
+            ],
+            "resumo": "Tema: Teatro, conflito dramático e representação social. Explora estrutura de atos/cenas/rubricas, termos constitutivos da oração (sujeito e predicado) e entonação."
+          },
+          {
+            "unidade": "Unidade 2",
+            "titulo": "Fichamento e texto de divulgação científica",
+            "generos": "Fichamento e artigo/texto de divulgação científica (Campo das práticas de estudo e pesquisa)",
+            "habilidades": [
+              "EF08LP04",
+              "EF08LP07",
+              "EF08LP08",
+              "EF89LP24",
+              "EF89LP25",
+              "EF89LP26",
+              "EF89LP29",
+              "EF69LP29",
+              "EF69LP32",
+              "EF69LP36"
+            ],
+            "resumo": "Tema: Ciência, pesquisa e divulgação do conhecimento. Foco em voz ativa e voz passiva, regência/complementos verbais, seleção de dados e procedimentos de fichamento."
+          },
+          {
+            "unidade": "Unidade 3",
+            "titulo": "Resenha",
+            "generos": "Resenha crítica de livros, filmes e obras culturais (Campo jornalístico-midiático)",
+            "habilidades": [
+              "EF08LP01",
+              "EF08LP02",
+              "EF08LP03",
+              "EF08LP16",
+              "EF89LP03",
+              "EF89LP04",
+              "EF89LP06",
+              "EF69LP06",
+              "EF69LP08"
+            ],
+            "resumo": "Tema: Apreciação cultural e argumentação crítica. Trabalha distinção entre descrição da obra e avaliação crítica, argumentos de autoridade/exemplificação e modalização."
+          },
+          {
+            "unidade": "Unidade 4",
+            "titulo": "Crônica",
+            "generos": "Crônica narrativa, reflexiva, lírica, dialogada e humorística (Campo artístico-literário)",
+            "habilidades": [
+              "EF08LP05",
+              "EF08LP09",
+              "EF08LP10",
+              "EF89LP33",
+              "EF89LP35",
+              "EF89LP37",
+              "EF69LP44",
+              "EF69LP47"
+            ],
+            "resumo": "Tema: Olhar atento sobre o cotidiano e condição humana (ex.: Rubem Braga, Drummond, Daniel Munduruku). Foco em figuras de linguagem (metáfora, comparação), adjuntos/modificadores e estilo coloquial."
+          },
+          {
+            "unidade": "Unidade 5",
+            "titulo": "Texto de lei e abaixo-assinado",
+            "generos": "Texto de lei e abaixo-assinado (Campo de atuação na vida pública)",
+            "habilidades": [
+              "EF08LP11",
+              "EF08LP12",
+              "EF08LP13",
+              "EF89LP17",
+              "EF89LP18",
+              "EF89LP19",
+              "EF89LP20",
+              "EF89LP21",
+              "EF69LP22",
+              "EF69LP27",
+              "EF69LP28"
+            ],
+            "resumo": "Tema: Direitos civis, legislação e mobilização coletiva. Trabalha estrutura normativa (artigos, incisos, parágrafos), orações coordenadas e subordinadas e modalização deôntica."
+          },
+          {
+            "unidade": "Unidade 6",
+            "titulo": "Reportagem e debate",
+            "generos": "Reportagem multimidiática e debate regrado (Campo jornalístico-midiático)",
+            "habilidades": [
+              "EF08LP01",
+              "EF08LP02",
+              "EF08LP03",
+              "EF08LP14",
+              "EF08LP15",
+              "EF89LP01",
+              "EF89LP02",
+              "EF89LP08",
+              "EF89LP10",
+              "EF89LP12",
+              "EF89LP14"
+            ],
+            "resumo": "Tema: Jornalismo investigativo, checagem de fatos e argumentação oral. Explora polifonia, diferentes fontes/perspectivas, coesão referencial e contra-argumentação em debates."
+          },
+          {
+            "unidade": "Unidade 7",
+            "titulo": "Sonetos",
+            "generos": "Sonetos clássicos, modernos e contemporâneos (Campo artístico-literário)",
+            "habilidades": [
+              "EF08LP04",
+              "EF08LP05",
+              "EF89LP33",
+              "EF89LP36",
+              "EF89LP37",
+              "EF69LP48",
+              "EF69LP54"
+            ],
+            "resumo": "Tema: Poesia de forma fixa e expressão lírica. Analisa estrutura do soneto (quartetos e tercetos), métrica, esquema de rimas, figuras de linguagem (antítese, ironia, paradoxo) e efeitos sonoros."
+          },
+          {
+            "unidade": "Unidade 8",
+            "titulo": "Haicai e micronarrativas",
+            "generos": "Haicai e micronarrativas (miniconto, microconto, nanoconto) (Campo artístico-literário)",
+            "habilidades": [
+              "EF08LP04",
+              "EF08LP14",
+              "EF89LP33",
+              "EF89LP35",
+              "EF89LP36",
+              "EF89LP37",
+              "EF69LP47",
+              "EF69LP48"
+            ],
+            "resumo": "Tema: Síntese expressiva, elipse e sugestão de sentidos na literatura breve. Trabalha concisão, implícitos, pontuação expressiva e recursos estilísticos."
+          }
+        ]
+      },
+      "9º Ano": {
+        "unidades": [
+          {
+            "unidade": "Unidade 1",
+            "titulo": "Ficção científica",
+            "generos": "Romance de ficção científica e conto de ficção científica (Campo artístico-literário)",
+            "habilidades": [
+              "EF09LP04",
+              "EF09LP05",
+              "EF09LP06",
+              "EF89LP32",
+              "EF89LP33",
+              "EF89LP35",
+              "EF69LP44",
+              "EF69LP47"
+            ],
+            "resumo": "Tema: Ciência, tecnologia, distopias e futuro da humanidade. Trabalha verossimilhança, foco narrativo, verbos de ligação/predicativo e estrutura do período."
+          },
+          {
+            "unidade": "Unidade 2",
+            "titulo": "Infográfico e gráfico ilustrado",
+            "generos": "Infográfico e gráfico ilustrado (Campo das práticas de estudo e pesquisa)",
+            "habilidades": [
+              "EF09LP04",
+              "EF09LP07",
+              "EF89LP24",
+              "EF89LP25",
+              "EF89LP29",
+              "EF89LP30",
+              "EF69LP32",
+              "EF69LP33",
+              "EF69LP36"
+            ],
+            "resumo": "Tema: Leitura de dados e textos multissemióticos em divulgação científica. Foco na articulação texto verbal + gráficos/imagens, regência verbal/nominal e síntese de dados."
+          },
+          {
+            "unidade": "Unidade 3",
+            "titulo": "Retratos do humor cotidiano",
+            "generos": "Crônica de humor (Campo artístico-literário)",
+            "habilidades": [
+              "EF09LP04",
+              "EF09LP08",
+              "EF09LP10",
+              "EF89LP33",
+              "EF89LP35",
+              "EF89LP37",
+              "EF69LP05",
+              "EF69LP47"
+            ],
+            "resumo": "Tema: Humor, ironia e crítica de costumes no cotidiano. Explora efeitos de sentido do humor, ambiguidade, conjunções coordenativas/subordinativas e concordância."
+          },
+          {
+            "unidade": "Unidade 4",
+            "titulo": "Seminário",
+            "generos": "Seminário e exposição oral sobre políticas públicas (Campo das práticas de estudo e pesquisa)",
+            "habilidades": [
+              "EF09LP08",
+              "EF09LP11",
+              "EF89LP24",
+              "EF89LP27",
+              "EF89LP28",
+              "EF69LP25",
+              "EF69LP26",
+              "EF69LP38",
+              "EF69LP39"
+            ],
+            "resumo": "Tema: Pesquisa sobre políticas públicas e apresentação oral formal. Trabalha roteiro de seminário, uso de slides/apoio visual, tomada de notas, debate e coesão sequencial."
+          },
+          {
+            "unidade": "Unidade 5",
+            "titulo": "Conto de terror",
+            "generos": "Conto de terror e suspense (Campo artístico-literário)",
+            "habilidades": [
+              "EF09LP04",
+              "EF09LP09",
+              "EF09LP11",
+              "EF89LP33",
+              "EF89LP35",
+              "EF69LP44",
+              "EF69LP47",
+              "EF69LP53"
+            ],
+            "resumo": "Tema: Suspense, atmosfera sombria e psicologia das personagens. Explora caracterização de espaço/tempo psicológico, escolhas lexicais expressivas e pontuação."
+          },
+          {
+            "unidade": "Unidade 6",
+            "titulo": "Carta de leitor",
+            "generos": "Carta de leitor (Campo jornalístico-midiático)",
+            "habilidades": [
+              "EF09LP01",
+              "EF09LP02",
+              "EF09LP03",
+              "EF89LP02",
+              "EF89LP03",
+              "EF89LP04",
+              "EF89LP06",
+              "EF69LP06",
+              "EF69LP16"
+            ],
+            "resumo": "Tema: Participação do leitor na imprensa, checagem de informações e posicionamento crítico. Trabalha estrutura da carta de leitor, argumentos/contra-argumentos e modalização."
+          },
+          {
+            "unidade": "Unidade 7",
+            "titulo": "O jogo das opiniões",
+            "generos": "Artigo de opinião e estatuto (Campos jornalístico-midiático e de atuação na vida pública)",
+            "habilidades": [
+              "EF09LP01",
+              "EF09LP03",
+              "EF09LP08",
+              "EF09LP11",
+              "EF89LP03",
+              "EF89LP04",
+              "EF89LP06",
+              "EF89LP14",
+              "EF89LP16",
+              "EF89LP17",
+              "EF89LP18",
+              "EF89LP23"
+            ],
+            "resumo": "Tema: Debates contemporâneos, tese e defesa argumentativa (júri simulado). Foco em tipos de argumentos, operadores argumentativos, conjunções e estrutura de estatutos."
+          },
+          {
+            "unidade": "Unidade 8",
+            "titulo": "Legenda",
+            "generos": "Legenda jornalística, fotolegenda e textos multimodais (Campo jornalístico-midiático)",
+            "habilidades": [
+              "EF09LP01",
+              "EF09LP04",
+              "EF09LP12",
+              "EF89LP01",
+              "EF89LP05",
+              "EF89LP07",
+              "EF89LP11",
+              "EF69LP03",
+              "EF69LP05"
+            ],
+            "resumo": "Tema: Relação imagem-texto na mídia contemporânea, concisão e efeitos de sentido. Trabalha análise crítica de fotolegendas, estrangeirismos/neologismos e variação linguística."
+          }
+        ]
+      }
+    }
+  },
+  "Ciências": {
+    "fonte": "Coleção Araribá Conecta – Ciências (Editora Moderna, 1ª ed., 2022, PNLD 2024)",
+    "anos": {
+      "6º Ano": {
+        "unidades": [
+          {
+            "unidade": "Unidade 1",
+            "titulo": "Um ambiente dinâmico",
+            "habilidades": [
+              "EF06CI11"
+            ],
+            "resumo": "Terra e Universo: Introdução às camadas da Terra (estrutura interna, litosfera, hidrosfera, atmosfera e biosfera) e interações entre componentes naturais."
+          },
+          {
+            "unidade": "Unidade 2",
+            "titulo": "O planeta Terra",
+            "habilidades": [
+              "EF06CI11",
+              "EF06CI13"
+            ],
+            "resumo": "Terra e Universo: Estrutura interna da Terra (crosta, manto, núcleo), atmosfera e evidências científicas que demonstram a esfericidade da Terra."
+          },
+          {
+            "unidade": "Unidade 3",
+            "titulo": "A água",
+            "habilidades": [
+              "EF06CI01",
+              "EF06CI03"
+            ],
+            "resumo": "Matéria e energia: Misturas homogêneas e heterogêneas, métodos de separação de materiais (filtração, decantação, destilação, evaporação), tratamento de água e sustentabilidade."
+          },
+          {
+            "unidade": "Unidade 4",
+            "titulo": "A crosta terrestre",
+            "habilidades": [
+              "EF06CI12"
+            ],
+            "resumo": "Terra e Universo: Tipos de rochas (magmáticas, sedimentares e metamórficas), solo e relação entre rochas sedimentares e a formação de fósseis em diferentes períodos geológicos."
+          },
+          {
+            "unidade": "Unidade 5",
+            "titulo": "De olho no céu",
+            "habilidades": [
+              "EF06CI13",
+              "EF06CI14"
+            ],
+            "resumo": "Terra e Universo: Evidências da esfericidade da Terra e movimentos de rotação e translação (variação de sombras ao longo do dia/ano e sucessão de dias e noites)."
+          },
+          {
+            "unidade": "Unidade 6",
+            "titulo": "Os materiais",
+            "habilidades": [
+              "EF06CI02",
+              "EF06CI04"
+            ],
+            "resumo": "Matéria e energia: Evidências de transformações químicas em misturas cotidianas e produção de medicamentos e materiais sintéticos (benefícios e impactos socioambientais)."
+          },
+          {
+            "unidade": "Unidade 7",
+            "titulo": "Vida, célula e sistema nervoso humano",
+            "habilidades": [
+              "EF06CI05",
+              "EF06CI06",
+              "EF06CI07",
+              "EF06CI10"
+            ],
+            "resumo": "Vida e evolução: Célula como unidade estrutural e funcional, níveis de organização dos seres vivos, coordenação pelo sistema nervoso e efeitos de substâncias psicoativas."
+          },
+          {
+            "unidade": "Unidade 8",
+            "titulo": "Os sentidos e os movimentos",
+            "habilidades": [
+              "EF06CI07",
+              "EF06CI08",
+              "EF06CI09"
+            ],
+            "resumo": "Vida e evolução: Órgãos dos sentidos, visão e lentes corretivas (miopia/hipermetropia) e interação entre os sistemas nervoso, esquelético e muscular na locomoção."
+          }
+        ]
+      },
+      "7º Ano": {
+        "unidades": [
+          {
+            "unidade": "Unidade 1",
+            "titulo": "A vida no planeta Terra",
+            "habilidades": [
+              "EF07CI15",
+              "EF07CI16"
+            ],
+            "resumo": "Terra e Universo: Placas tectônicas, fenômenos naturais (vulcões, terremotos, tsunamis), rara ocorrência no Brasil e teoria da deriva continental (costas brasileira e africana)."
+          },
+          {
+            "unidade": "Unidade 2",
+            "titulo": "A classificação dos seres vivos",
+            "habilidades": [
+              "EF07CI09",
+              "EF07CI10",
+              "EF07CI11"
+            ],
+            "resumo": "Vida e evolução: Classificação biológica, microrganismos, indicadores de saúde pública (saneamento, mortalidade infantil), importância da vacinação e avanços tecnológicos na saúde."
+          },
+          {
+            "unidade": "Unidade 3",
+            "titulo": "O reino das plantas",
+            "habilidades": [
+              "EF07CI06",
+              "EF07CI07"
+            ],
+            "resumo": "Vida e evolução / Matéria e energia: Diversidade vegetal, relações com o ambiente e mudanças econômicas/sociais ligadas a novos materiais e tecnologias."
+          },
+          {
+            "unidade": "Unidade 4",
+            "titulo": "O reino dos animais",
+            "habilidades": [
+              "EF07CI08"
+            ],
+            "resumo": "Vida e evolução: Diversidade animal e impactos de catástrofes naturais e alterações ambientais sobre populações, migrações e extinção de espécies."
+          },
+          {
+            "unidade": "Unidade 5",
+            "titulo": "Relações ecológicas e ecossistemas brasileiros",
+            "habilidades": [
+              "EF07CI07",
+              "EF07CI08"
+            ],
+            "resumo": "Vida e evolução: Caracterização dos biomas/ecossistemas brasileiros (clima, solo, água, flora e fauna), relações ecológicas e impactos ambientais."
+          },
+          {
+            "unidade": "Unidade 6",
+            "titulo": "O ar",
+            "habilidades": [
+              "EF07CI12",
+              "EF07CI13",
+              "EF07CI14"
+            ],
+            "resumo": "Terra e Universo: Composição do ar como mistura de gases, efeito estufa natural e intensificado por ações humanas, e importância e preservação da camada de ozônio."
+          },
+          {
+            "unidade": "Unidade 7",
+            "titulo": "Calor e temperatura",
+            "habilidades": [
+              "EF07CI02",
+              "EF07CI03",
+              "EF07CI04"
+            ],
+            "resumo": "Matéria e energia: Diferença entre calor, temperatura e sensação térmica, formas de propagação do calor (condução, convecção, irradiação), condutores/isolantes e equilíbrio termodinâmico."
+          },
+          {
+            "unidade": "Unidade 8",
+            "titulo": "Máquinas simples e máquinas térmicas",
+            "habilidades": [
+              "EF07CI01",
+              "EF07CI05",
+              "EF07CI06",
+              "EF07CI11"
+            ],
+            "resumo": "Matéria e energia: Máquinas simples (alavancas, roldanas, plano inclinado), combustíveis e máquinas térmicas ao longo da história, automação e impactos socioambientais."
+          }
+        ]
+      },
+      "8º Ano": {
+        "unidades": [
+          {
+            "unidade": "Unidade 1",
+            "titulo": "A nutrição e o sistema digestório humano",
+            "habilidades": [
+              "EF08CI07"
+            ],
+            "resumo": "Vida e evolução: Nutrientes, alimentação equilibrada, digestão mecânica e química e integração metabólica no organismo humano."
+          },
+          {
+            "unidade": "Unidade 2",
+            "titulo": "Sistemas: cardiovascular, linfático e imunitário humanos",
+            "habilidades": [
+              "EF08CI10"
+            ],
+            "resumo": "Vida e evolução: Circulação sanguínea, defesa imunitária, infecções sexualmente transmissíveis (ISTs, com ênfase na AIDS) e estratégias de prevenção."
+          },
+          {
+            "unidade": "Unidade 4",
+            "titulo": "Reprodução e fases da vida",
+            "habilidades": [
+              "EF08CI07",
+              "EF08CI08",
+              "EF08CI09",
+              "EF08CI10",
+              "EF08CI11"
+            ],
+            "resumo": "Vida e evolução: Reprodução assexuada e sexuada em plantas e animais, puberdade e hormônios, métodos contraceptivos, prevenção de ISTs e múltiplas dimensões da sexualidade."
+          },
+          {
+            "unidade": "Unidade 5",
+            "titulo": "Força e movimento",
+            "habilidades": [
+              "EF08CI12",
+              "EF08CI13"
+            ],
+            "resumo": "Terra e Universo / Física básica: Interações gravitacionais, movimentos orbitais, rotação/translação da Terra e relação com fases da Lua, eclipses e estações do ano."
+          },
+          {
+            "unidade": "Unidade 6",
+            "titulo": "Energia",
+            "habilidades": [
+              "EF08CI01",
+              "EF08CI03",
+              "EF08CI06"
+            ],
+            "resumo": "Matéria e energia: Fontes renováveis e não renováveis, transformações de energia em aparelhos residenciais e comparação de usinas elétricas (hidrelétricas, termelétricas, eólicas, solares) e seus impactos."
+          },
+          {
+            "unidade": "Unidade 7",
+            "titulo": "Eletricidade e magnetismo",
+            "habilidades": [
+              "EF08CI02",
+              "EF08CI03",
+              "EF08CI04",
+              "EF08CI05"
+            ],
+            "resumo": "Matéria e energia: Circuitos elétricos simples e residenciais, cálculo de consumo elétrico (potência × tempo em kWh), eficiência energética e uso consciente de eletricidade."
+          },
+          {
+            "unidade": "Unidade 8",
+            "titulo": "Sol, Terra e Lua",
+            "habilidades": [
+              "EF08CI12",
+              "EF08CI13",
+              "EF08CI14",
+              "EF08CI15",
+              "EF08CI16"
+            ],
+            "resumo": "Terra e Universo: Fases da Lua, eclipses, estações do ano, circulação atmosférica e oceânica, climas regionais, variáveis da previsão do tempo e mudanças climáticas."
+          }
+        ]
+      },
+      "9º Ano": {
+        "unidades": [
+          {
+            "unidade": "Unidade 1",
+            "titulo": "Estudo da matéria",
+            "habilidades": [
+              "EF09CI01",
+              "EF09CI13"
+            ],
+            "resumo": "Matéria e energia: Mudanças de estado físico explicadas pelo modelo submicroscópico de partículas e iniciativas de consumo consciente e sustentabilidade."
+          },
+          {
+            "unidade": "Unidade 2",
+            "titulo": "A estrutura da matéria",
+            "habilidades": [
+              "EF09CI03"
+            ],
+            "resumo": "Matéria e energia: Evolução histórica dos modelos atômicos (Dalton, Thomson, Rutherford, Bohr), constituição do átomo, elementos químicos e composição de moléculas simples."
+          },
+          {
+            "unidade": "Unidade 3",
+            "titulo": "Transformações químicas",
+            "habilidades": [
+              "EF09CI02",
+              "EF09CI03"
+            ],
+            "resumo": "Matéria e energia: Reagentes e produtos, conservação e proporção das massas em reações químicas (Lavoisier/Proust), representação por equações e rearranjo de átomos."
+          },
+          {
+            "unidade": "Unidade 4",
+            "titulo": "Grupos de substâncias",
+            "habilidades": [
+              "EF09CI02"
+            ],
+            "resumo": "Matéria e energia: Funções inorgânicas básicas (ácidos, bases, sais e óxidos), escala de pH e aspectos quantitativos de transformações químicas no cotidiano."
+          },
+          {
+            "unidade": "Unidade 5",
+            "titulo": "Evolução biológica",
+            "habilidades": [
+              "EF09CI10",
+              "EF09CI11",
+              "EF09CI12",
+              "EF09CI13"
+            ],
+            "resumo": "Vida e evolução: Ideias evolucionistas de Lamarck e Darwin, seleção natural, diversidade biológica, unidades de conservação (parques, reservas, florestas) e sustentabilidade."
+          },
+          {
+            "unidade": "Unidade 6",
+            "titulo": "Genética",
+            "habilidades": [
+              "EF09CI08",
+              "EF09CI09"
+            ],
+            "resumo": "Vida e evolução: Gametas, DNA, cromossomos, transmissão de características hereditárias e leis/ideias de Mendel (segregação, dominância, cruzamentos simples)."
+          },
+          {
+            "unidade": "Unidade 7",
+            "titulo": "Ondas: som e luz",
+            "habilidades": [
+              "EF09CI04",
+              "EF09CI05",
+              "EF09CI06",
+              "EF09CI07"
+            ],
+            "resumo": "Matéria e energia: Cores primárias da luz e percepção visual, transmissão/recepção de som e imagem, espectro eletromagnético e aplicações médicas das radiações (raio X, ultrassom, RM, laser)."
+          },
+          {
+            "unidade": "Unidade 8",
+            "titulo": "Terra e Universo",
+            "habilidades": [
+              "EF09CI14",
+              "EF09CI15",
+              "EF09CI16",
+              "EF09CI17"
+            ],
+            "resumo": "Terra e Universo: Sistema Solar e Via Láctea, leituras culturais do céu, viabilidade da vida humana fora da Terra (zona habitável e viagens espaciais) e ciclo evolutivo do Sol e das estrelas."
+          }
+        ]
+      }
+    }
+  },
+  "História": {
+    "fonte": "Coleção Araribá Conecta – História (Editora Moderna, 1ª ed., 2022, PNLD 2024)",
+    "anos": {
+      "6º Ano": {
+        "unidades": [
+          {
+            "unidade": "Unidade 1",
+            "titulo": "A história e os seres humanos: tempo e espaço",
+            "habilidades": [
+              "EF06HI01",
+              "EF06HI02",
+              "EF06HI03",
+              "EF06HI04",
+              "EF06HI06"
+            ],
+            "resumo": "Noções de tempo e cronologias, fontes históricas, origens da espécie humana e rotas de povoamento da América."
+          },
+          {
+            "unidade": "Unidade 2",
+            "titulo": "Modos de vida e as modificações da natureza",
+            "habilidades": [
+              "EF06HI02",
+              "EF06HI05",
+              "EF06HI07",
+              "EF06HI08"
+            ],
+            "resumo": "Transformações da natureza por povos indígenas e africanos, cultura material e oral, astecas, maias, incas e povos indígenas do Brasil."
+          },
+          {
+            "unidade": "Unidade 3",
+            "titulo": "Sociedades antigas do Oriente",
+            "habilidades": [
+              "EF06HI07",
+              "EF06HI17"
+            ],
+            "resumo": "Mesopotâmia e Oriente Médio antigo, formas de registro escrito e diferenciação entre escravidão, servidão e trabalho livre."
+          },
+          {
+            "unidade": "Unidade 4",
+            "titulo": "Povos da Antiguidade na África",
+            "habilidades": [
+              "EF06HI07",
+              "EF06HI13",
+              "EF06HI19"
+            ],
+            "resumo": "Egípcios, Reino de Cuxe e sociedades africanas antigas, conceito de império na Antiguidade e papéis sociais das mulheres."
+          },
+          {
+            "unidade": "Unidade 5",
+            "titulo": "A Grécia Antiga",
+            "habilidades": [
+              "EF06HI09",
+              "EF06HI10",
+              "EF06HI12",
+              "EF06HI15",
+              "EF06HI19"
+            ],
+            "resumo": "Antiguidade Clássica, formação da pólis grega, cidadania e exclusão, dinâmicas no Mediterrâneo e papel da mulher."
+          },
+          {
+            "unidade": "Unidade 6",
+            "titulo": "Roma Antiga",
+            "habilidades": [
+              "EF06HI09",
+              "EF06HI11",
+              "EF06HI12",
+              "EF06HI13",
+              "EF06HI15",
+              "EF06HI16",
+              "EF06HI17",
+              "EF06HI19"
+            ],
+            "resumo": "Monarquia, República e Império Romano, cidadania, expansão pelo Mediterrâneo, escravidão, trabalho e papel social das mulheres."
+          },
+          {
+            "unidade": "Unidade 7",
+            "titulo": "O nascimento do mundo medieval",
+            "habilidades": [
+              "EF06HI14",
+              "EF06HI15",
+              "EF06HI16",
+              "EF06HI18"
+            ],
+            "resumo": "Passagem do mundo antigo para o medieval, contatos culturais no Mediterrâneo, relações entre senhores e servos e papel da religião cristã e dos mosteiros."
+          },
+          {
+            "unidade": "Unidade 8",
+            "titulo": "O feudalismo e a Baixa Idade Média",
+            "habilidades": [
+              "EF06HI14",
+              "EF06HI15",
+              "EF06HI16",
+              "EF06HI17",
+              "EF06HI18",
+              "EF06HI19"
+            ],
+            "resumo": "Fragmentação política feudal, relações servis e trabalho, renascimento comercial e urbano, cristianismo medieval e papel da mulher."
+          }
+        ]
+      },
+      "7º Ano": {
+        "unidades": [
+          {
+            "unidade": "Unidade 1",
+            "titulo": "Reinos e povos da África",
+            "habilidades": [
+              "EF07HI03"
+            ],
+            "resumo": "Sociedades africanas antes da chegada dos europeus, organização política e social, redes comerciais, saberes e técnicas."
+          },
+          {
+            "unidade": "Unidade 2",
+            "titulo": "A Europa moderna em formação",
+            "habilidades": [
+              "EF07HI01",
+              "EF07HI04",
+              "EF07HI05",
+              "EF07HI07",
+              "EF07HI13",
+              "EF07HI17"
+            ],
+            "resumo": "Conceito de modernidade, Humanismos e Renascimentos, Reformas religiosas, monarquias centralizadas, mercantilismo e emergência do capitalismo."
+          },
+          {
+            "unidade": "Unidade 3",
+            "titulo": "América: terra de muitos povos",
+            "habilidades": [
+              "EF07HI03"
+            ],
+            "resumo": "Sociedades pré-colombianas, cultura material e imaterial, organização social, saberes e técnicas dos povos ameríndios."
+          },
+          {
+            "unidade": "Unidade 4",
+            "titulo": "A conquista e a resistência na América",
+            "habilidades": [
+              "EF07HI01",
+              "EF07HI02",
+              "EF07HI06",
+              "EF07HI08",
+              "EF07HI09"
+            ],
+            "resumo": "Grandes navegações pelo Atlântico e Pacífico, interações globais, conquista europeia, alianças, confrontos e resistências ameríndias."
+          },
+          {
+            "unidade": "Unidade 5",
+            "titulo": "A colonização da América",
+            "habilidades": [
+              "EF07HI01",
+              "EF07HI02",
+              "EF07HI05",
+              "EF07HI06",
+              "EF07HI08",
+              "EF07HI09",
+              "EF07HI10",
+              "EF07HI11",
+              "EF07HI13",
+              "EF07HI14",
+              "EF07HI16"
+            ],
+            "resumo": "Administração colonial (vice-reinos e América Portuguesa), leitura de mapas históricos, comércio atlântico e tráfico transatlântico de escravizados."
+          },
+          {
+            "unidade": "Unidade 6",
+            "titulo": "A economia açucareira",
+            "habilidades": [
+              "EF07HI10",
+              "EF07HI13",
+              "EF07HI14",
+              "EF07HI15"
+            ],
+            "resumo": "Dinâmicas econômicas e sociais da produção açucareira colonial, lógicas mercantis e diferenças entre escravidão moderna, escravismo antigo e servidão."
+          },
+          {
+            "unidade": "Unidade 7",
+            "titulo": "A expansão da América Portuguesa",
+            "habilidades": [
+              "EF07HI09",
+              "EF07HI10",
+              "EF07HI11",
+              "EF07HI12",
+              "EF07HI13"
+            ],
+            "resumo": "Formação territorial do Brasil colonial por meio de mapas históricos, distribuição étnico-racial e cultural da população e resistências indígenas."
+          },
+          {
+            "unidade": "Unidade 8",
+            "titulo": "A mineração no Brasil colonial",
+            "habilidades": [
+              "EF07HI09",
+              "EF07HI10",
+              "EF07HI12",
+              "EF07HI13",
+              "EF07HI16"
+            ],
+            "resumo": "Sociedade mineradora colonial, urbanização e distribuição populacional, tráfico de escravizados e dinâmicas econômicas da colônia."
+          }
+        ]
+      },
+      "8º Ano": {
+        "unidades": [
+          {
+            "unidade": "Unidade 1",
+            "titulo": "Revoluções na Inglaterra",
+            "habilidades": [
+              "EF08HI02",
+              "EF08HI03"
+            ],
+            "resumo": "Revoluções inglesas do século XVII, Revolução Gloriosa, origens do liberalismo político e impactos da Revolução Industrial."
+          },
+          {
+            "unidade": "Unidade 2",
+            "titulo": "O Iluminismo, a independência dos Estados Unidos e a Revolução Francesa",
+            "habilidades": [
+              "EF08HI01",
+              "EF08HI04",
+              "EF08HI06",
+              "EF08HI07"
+            ],
+            "resumo": "Pensamento iluminista e liberalismo, Revolução Francesa, conceitos de Estado, nação e território e independência das Treze Colônias."
+          },
+          {
+            "unidade": "Unidade 3",
+            "titulo": "A era de Napoleão e as independências na América",
+            "habilidades": [
+              "EF08HI04",
+              "EF08HI06",
+              "EF08HI07",
+              "EF08HI08",
+              "EF08HI10",
+              "EF08HI11",
+              "EF08HI13",
+              "EF08HI14"
+            ],
+            "resumo": "Desdobramentos napoleônicos, independências hispano-americanas, Revolução do Haiti/São Domingo, protagonismo étnico-social, tutela indígena e escravidão."
+          },
+          {
+            "unidade": "Unidade 4",
+            "titulo": "A independência do Brasil e o Primeiro Reinado",
+            "habilidades": [
+              "EF08HI05",
+              "EF08HI06",
+              "EF08HI07",
+              "EF08HI11",
+              "EF08HI12",
+              "EF08HI14",
+              "EF08HI15",
+              "EF08HI16",
+              "EF08HI21"
+            ],
+            "resumo": "Conjurações Mineira e Baiana, transferência da Corte (1808–1822), processo de independência, Primeiro Reinado e políticas oficiais em relação aos indígenas."
+          },
+          {
+            "unidade": "Unidade 5",
+            "titulo": "Revoluções e novas teorias políticas do século XIX",
+            "habilidades": [
+              "EF08HI03",
+              "EF08HI23",
+              "EF08HI27"
+            ],
+            "resumo": "Impactos sociais da Revolução Industrial, nacionalismos, ideologias raciais e deterministas e discursos civilizatórios do século XIX."
+          },
+          {
+            "unidade": "Unidade 6",
+            "titulo": "A era do imperialismo",
+            "habilidades": [
+              "EF08HI23",
+              "EF08HI24",
+              "EF08HI26"
+            ],
+            "resumo": "Imperialismo europeu no século XIX, partilha da África e da Ásia, exploração econômica e movimentos de resistência locais."
+          },
+          {
+            "unidade": "Unidade 7",
+            "titulo": "Brasil: da Regência ao Segundo Reinado",
+            "habilidades": [
+              "EF08HI15",
+              "EF08HI16",
+              "EF08HI17",
+              "EF08HI18",
+              "EF08HI19",
+              "EF08HI20",
+              "EF08HI22"
+            ],
+            "resumo": "Rebeliões regenciais, definição de fronteiras e Guerra do Paraguai, escravismo, leis abolicionistas e legados, ações afirmativas, Romantismo e identidades."
+          },
+          {
+            "unidade": "Unidade 8",
+            "titulo": "A expansão dos Estados Unidos no século XIX",
+            "habilidades": [
+              "EF08HI09",
+              "EF08HI25",
+              "EF08HI27"
+            ],
+            "resumo": "Pan-americanismo, relações entre Estados Unidos e América Latina e impactos dos discursos civilizatórios sobre populações indígenas e negras."
+          }
+        ]
+      },
+      "9º Ano": {
+        "unidades": [
+          {
+            "unidade": "Unidade 1",
+            "titulo": "A República chega ao Brasil",
+            "habilidades": [
+              "EF09HI01",
+              "EF09HI02",
+              "EF09HI03",
+              "EF09HI04",
+              "EF09HI05",
+              "EF09HI09"
+            ],
+            "resumo": "Proclamação da República, Primeira República, pós-abolição e imprensa negra, urbanização, modernização e movimentos sociais."
+          },
+          {
+            "unidade": "Unidade 2",
+            "titulo": "A Grande Guerra e a Revolução Russa",
+            "habilidades": [
+              "EF09HI10",
+              "EF09HI11"
+            ],
+            "resumo": "Primeira Guerra Mundial, conflitos europeus do início do século XX e a Revolução Russa de 1917."
+          },
+          {
+            "unidade": "Unidade 3",
+            "titulo": "O período entreguerras e a Segunda Guerra",
+            "habilidades": [
+              "EF09HI10",
+              "EF09HI12",
+              "EF09HI13",
+              "EF09HI15",
+              "EF09HI16"
+            ],
+            "resumo": "Crise de 1929, ascensão do fascismo e do nazismo, Segunda Guerra Mundial, Holocausto, criação da ONU e Declaração Universal dos Direitos Humanos."
+          },
+          {
+            "unidade": "Unidade 4",
+            "titulo": "A Era Vargas",
+            "habilidades": [
+              "EF09HI02",
+              "EF09HI06",
+              "EF09HI07",
+              "EF09HI08",
+              "EF09HI09"
+            ],
+            "resumo": "Ciclos republicanos até 1954, trabalhismo varguista, pautas indígenas, afrodescendentes e femininas e consolidação de direitos sociais."
+          },
+          {
+            "unidade": "Unidade 5",
+            "titulo": "O mundo bipolar",
+            "habilidades": [
+              "EF09HI10",
+              "EF09HI28",
+              "EF09HI36"
+            ],
+            "resumo": "Guerra Fria, Revoluções Chinesa e Cubana, tensões geopolíticas da bipolaridade e diversidades identitárias."
+          },
+          {
+            "unidade": "Unidade 6",
+            "titulo": "As independências na África e na Ásia",
+            "habilidades": [
+              "EF09HI14",
+              "EF09HI31"
+            ],
+            "resumo": "Colonialismo contemporâneo, movimentos nacionalistas e processos de descolonização na África e na Ásia."
+          },
+          {
+            "unidade": "Unidade 7",
+            "titulo": "Democracia e ditadura na América do Sul",
+            "habilidades": [
+              "EF09HI17",
+              "EF09HI18",
+              "EF09HI19",
+              "EF09HI20",
+              "EF09HI21",
+              "EF09HI22",
+              "EF09HI23",
+              "EF09HI26",
+              "EF09HI29",
+              "EF09HI30"
+            ],
+            "resumo": "Era JK, ditadura civil-militar no Brasil, resistências, demandas indígenas e quilombolas, redemocratização, Constituição de 1988 e ditaduras latino-americanas."
+          },
+          {
+            "unidade": "Unidade 8",
+            "titulo": "O mundo globalizado",
+            "habilidades": [
+              "EF09HI24",
+              "EF09HI25",
+              "EF09HI26",
+              "EF09HI27",
+              "EF09HI32",
+              "EF09HI33",
+              "EF09HI34",
+              "EF09HI35",
+              "EF09HI36"
+            ],
+            "resumo": "Brasil pós-1989, atuação da sociedade civil, globalização, tecnologias digitais, políticas econômicas na América Latina, terrorismo, migrações e diversidades no século XXI."
+          }
+        ]
+      }
+    }
+  },
+  "Geografia": {
+    "fonte": "Coleção Araribá Conecta – Geografia (Editora Moderna, 1ª ed., 2022, PNLD 2024)",
+    "anos": {
+      "6º Ano": {
+        "unidades": [
+          {
+            "unidade": "Unidade 1",
+            "titulo": "A Geografia e a compreensão do mundo",
+            "habilidades": [
+              "EF06GE01",
+              "EF06GE02",
+              "EF06GE08"
+            ],
+            "resumo": "Paisagem, lugar e espaço geográfico, transformações das paisagens em diferentes tempos e sociedades (incluindo povos originários), orientação, coordenadas geográficas e escalas cartográficas."
+          },
+          {
+            "unidade": "Unidade 2",
+            "titulo": "O Planeta Terra",
+            "habilidades": [
+              "EF06GE03",
+              "EF06GE08",
+              "EF06GE09"
+            ],
+            "resumo": "Movimentos de rotação e translação da Terra, zonas térmicas, fusos horários, estrutura interna do planeta, tempo geológico e representações da superfície terrestre."
+          },
+          {
+            "unidade": "Unidade 3",
+            "titulo": "As Esferas da Terra, os Continentes, as Ilhas e os Oceanos",
+            "habilidades": [
+              "EF06GE02",
+              "EF06GE09",
+              "EF06GE11"
+            ],
+            "resumo": "Litosfera, hidrosfera, atmosfera e biosfera, distribuição de continentes, ilhas, mares e oceanos, e interações entre sociedades humanas e componentes físico-naturais."
+          },
+          {
+            "unidade": "Unidade 4",
+            "titulo": "Relevo e Hidrografia",
+            "habilidades": [
+              "EF06GE04",
+              "EF06GE05",
+              "EF06GE09",
+              "EF06GE12"
+            ],
+            "resumo": "Formação e formas do relevo (agentes internos e externos), perfis topográficos, ciclo da água, escoamento superficial urbano e rural, bacias hidrográficas e consumo dos recursos hídricos."
+          },
+          {
+            "unidade": "Unidade 5",
+            "titulo": "Clima e Vegetação",
+            "habilidades": [
+              "EF06GE03",
+              "EF06GE05",
+              "EF06GE11",
+              "EF06GE13"
+            ],
+            "resumo": "Elementos e fatores do clima, circulação atmosférica, grandes tipos climáticos e formações vegetais no Brasil e no mundo, biodiversidade e impactos humanos na dinâmica climática."
+          },
+          {
+            "unidade": "Unidade 6",
+            "titulo": "Os Espaços Rural e Urbano",
+            "habilidades": [
+              "EF06GE01",
+              "EF06GE04",
+              "EF06GE07",
+              "EF06GE13"
+            ],
+            "resumo": "Surgimento e crescimento das cidades, relações entre campo e cidade, transformações das paisagens urbanas e rurais e problemáticas socioambientais urbanas (ilhas de calor, escoamento e impermeabilização)."
+          },
+          {
+            "unidade": "Unidade 7",
+            "titulo": "Extrativismo e Agropecuária",
+            "habilidades": [
+              "EF06GE06",
+              "EF06GE10",
+              "EF06GE11",
+              "EF06GE12"
+            ],
+            "resumo": "Recursos naturais e atividades econômicas primárias, extrativismo, agricultura e pecuária, técnicas de uso do solo (rotação, terraceamento) e irrigação/apropriação dos recursos hídricos."
+          },
+          {
+            "unidade": "Unidade 8",
+            "titulo": "Indústria, Comércio e Prestação de Serviços",
+            "habilidades": [
+              "EF06GE06",
+              "EF06GE07",
+              "EF06GE11",
+              "EF06GE13"
+            ],
+            "resumo": "Do artesanato à indústria moderna, tipos de indústrias, comércio, serviços e turismo, e transformações das paisagens e do clima decorrentes do trabalho humano e da industrialização."
+          }
+        ]
+      },
+      "7º Ano": {
+        "unidades": [
+          {
+            "unidade": "Unidade 1",
+            "titulo": "O Território Brasileiro",
+            "habilidades": [
+              "EF07GE01",
+              "EF07GE02",
+              "EF07GE03",
+              "EF07GE05",
+              "EF07GE09",
+              "EF07GE11",
+              "EF07GE12"
+            ],
+            "resumo": "Formação territorial e fronteiras do Brasil, regionalizações (IBGE e geoeconômicas), territorialidades indígenas e quilombolas, biomas brasileiros, unidades de conservação (SNUC) e mapas temáticos."
+          },
+          {
+            "unidade": "Unidade 2",
+            "titulo": "População Brasileira",
+            "habilidades": [
+              "EF07GE01",
+              "EF07GE03",
+              "EF07GE04",
+              "EF07GE09",
+              "EF07GE10"
+            ],
+            "resumo": "Formação étnico-cultural da população brasileira, distribuição demográfica, indicadores socioeconômicos (renda, gênero, idade), migrações e leitura de mapas e gráficos populacionais."
+          },
+          {
+            "unidade": "Unidade 3",
+            "titulo": "Brasil: Industrialização, Urbanização e Espaço Rural",
+            "habilidades": [
+              "EF07GE02",
+              "EF07GE05",
+              "EF07GE06",
+              "EF07GE07",
+              "EF07GE08",
+              "EF07GE09"
+            ],
+            "resumo": "Do mercantilismo ao capitalismo industrial no Brasil, redes de transporte e comunicação, inovação tecnológica, urbanização, produção agropecuária e impactos socioambientais do consumo."
+          },
+          {
+            "unidade": "Unidade 4",
+            "titulo": "Região Norte",
+            "habilidades": [
+              "EF07GE01",
+              "EF07GE02",
+              "EF07GE03",
+              "EF07GE04",
+              "EF07GE06",
+              "EF07GE09",
+              "EF07GE11",
+              "EF07GE12"
+            ],
+            "resumo": "Amazônia, biodiversidade e bacia hidrográfica, povos indígenas, ribeirinhos e comunidades tradicionais, ocupação econômica, Zona Franca de Manaus e unidades de conservação."
+          },
+          {
+            "unidade": "Unidade 5",
+            "titulo": "Região Centro-Oeste",
+            "habilidades": [
+              "EF07GE01",
+              "EF07GE02",
+              "EF07GE06",
+              "EF07GE07",
+              "EF07GE09",
+              "EF07GE10",
+              "EF07GE11"
+            ],
+            "resumo": "Cerrado e Pantanal, ocupação histórica e construção de Brasília, expansão da fronteira agrícola e do agronegócio, redes de escoamento e impactos ambientais."
+          },
+          {
+            "unidade": "Unidade 6",
+            "titulo": "Região Sul",
+            "habilidades": [
+              "EF07GE01",
+              "EF07GE02",
+              "EF07GE04",
+              "EF07GE07",
+              "EF07GE08",
+              "EF07GE09",
+              "EF07GE10",
+              "EF07GE11"
+            ],
+            "resumo": "Campos Sulinos e Mata de Araucária, imigração e diversidade cultural, agropecuária moderna, industrialização regional e integração de transportes."
+          },
+          {
+            "unidade": "Unidade 7",
+            "titulo": "Região Sudeste",
+            "habilidades": [
+              "EF07GE02",
+              "EF07GE04",
+              "EF07GE06",
+              "EF07GE07",
+              "EF07GE08",
+              "EF07GE09",
+              "EF07GE10",
+              "EF07GE11"
+            ],
+            "resumo": "Mata Atlântica, concentração urbano-industrial, metrópoles, redes logísticas e de comunicação, inovação tecnológica e desigualdades socioespaciais."
+          },
+          {
+            "unidade": "Unidade 8",
+            "titulo": "Região Nordeste",
+            "habilidades": [
+              "EF07GE01",
+              "EF07GE03",
+              "EF07GE04",
+              "EF07GE06",
+              "EF07GE08",
+              "EF07GE09",
+              "EF07GE11"
+            ],
+            "resumo": "Sub-regiões nordestinas (Zona da Mata, Agreste, Sertão e Meio-Norte), Caatinga, desconstrução de estereótipos regionais, diversidade cultural e dinâmicas econômicas contemporâneas."
+          }
+        ]
+      },
+      "8º Ano": {
+        "unidades": [
+          {
+            "unidade": "Unidade 1",
+            "titulo": "Espaço Geográfico e Geopolítica Mundial",
+            "habilidades": [
+              "EF08GE05",
+              "EF08GE06",
+              "EF08GE07",
+              "EF08GE08",
+              "EF08GE09",
+              "EF08GE14"
+            ],
+            "resumo": "Conceitos de Estado, nação, território, governo e país, ordem mundial do pós-guerra, organismos internacionais (ONU, FMI, OMC), ascensão de EUA e China e BRICS."
+          },
+          {
+            "unidade": "Unidade 2",
+            "titulo": "População e Regionalização do Espaço Mundial",
+            "habilidades": [
+              "EF08GE01",
+              "EF08GE02",
+              "EF08GE03",
+              "EF08GE04",
+              "EF08GE19"
+            ],
+            "resumo": "Dispersão humana e fluxos migratórios históricos e contemporâneos, dinâmica demográfica (pirâmides etárias, natalidade, expectativa de vida), regionalizações mundiais e anamorfoses cartográficas."
+          },
+          {
+            "unidade": "Unidade 3",
+            "titulo": "O Continente Americano",
+            "habilidades": [
+              "EF08GE01",
+              "EF08GE05",
+              "EF08GE12",
+              "EF08GE18",
+              "EF08GE19",
+              "EF08GE20",
+              "EF08GE23"
+            ],
+            "resumo": "Regionalização da América (histórico-cultural e geográfica), quadros naturais e paisagens, povos originários, organismos de integração americana e cartografia temática."
+          },
+          {
+            "unidade": "Unidade 4",
+            "titulo": "América do Norte",
+            "habilidades": [
+              "EF08GE04",
+              "EF08GE07",
+              "EF08GE08",
+              "EF08GE12",
+              "EF08GE13",
+              "EF08GE14",
+              "EF08GE20",
+              "EF08GE24"
+            ],
+            "resumo": "Estados Unidos, Canadá e México (USMCA/NAFTA), liderança geoeconômica estadunidense, desenvolvimento técnico-científico, desconcentração industrial, maquiladoras mexicanas e fluxos migratórios."
+          },
+          {
+            "unidade": "Unidade 5",
+            "titulo": "América Central e América do Sul",
+            "habilidades": [
+              "EF08GE04",
+              "EF08GE09",
+              "EF08GE10",
+              "EF08GE11",
+              "EF08GE12",
+              "EF08GE15",
+              "EF08GE16",
+              "EF08GE17",
+              "EF08GE22",
+              "EF08GE23",
+              "EF08GE24"
+            ],
+            "resumo": "América Latina: Mercosul e integração regional, conflitos de fronteira e movimentos sociais, urbanização e segregação socioespacial, recursos hídricos (Aquífero Guarani, bacias amazônica e platina) e cadeias produtivas."
+          },
+          {
+            "unidade": "Unidade 6",
+            "titulo": "Regiões Polares",
+            "habilidades": [
+              "EF08GE05",
+              "EF08GE18",
+              "EF08GE21"
+            ],
+            "resumo": "Ártico e Antártica: aspectos físico-naturais, mudanças climáticas, disputas geopolíticas, Tratado da Antártica e relevância ambiental e científica para a América do Sul e o Brasil."
+          },
+          {
+            "unidade": "Unidade 7",
+            "titulo": "África: Regionalização e Fronteiras",
+            "habilidades": [
+              "EF08GE05",
+              "EF08GE06",
+              "EF08GE08",
+              "EF08GE18",
+              "EF08GE19",
+              "EF08GE20"
+            ],
+            "resumo": "Aspectos naturais e regionalização do continente africano, partilha colonial, fronteiras artificiais, conflitos étnico-territoriais contemporâneos e atuação de organismos internacionais."
+          },
+          {
+            "unidade": "Unidade 8",
+            "titulo": "População e Economia da África",
+            "habilidades": [
+              "EF08GE03",
+              "EF08GE06",
+              "EF08GE09",
+              "EF08GE13",
+              "EF08GE14",
+              "EF08GE19",
+              "EF08GE20"
+            ],
+            "resumo": "Dinâmica demográfica africana, urbanização, recursos naturais e dependência econômica, atuação de capitais externos (EUA e China), África do Sul nos BRICS e desigualdades socioeconômicas."
+          }
+        ]
+      },
+      "9º Ano": {
+        "unidades": [
+          {
+            "unidade": "Unidade 1",
+            "titulo": "Organização Política e Economia Mundial",
+            "habilidades": [
+              "EF09GE01",
+              "EF09GE02",
+              "EF09GE05",
+              "EF09GE06",
+              "EF09GE14",
+              "EF09GE15"
+            ],
+            "resumo": "Hegemonia europeia e divisão Ocidente/Oriente, sistema colonial, corporações transnacionais, organizações econômicas mundiais, blocos econômicos e indicadores socioeconômicos globais."
+          },
+          {
+            "unidade": "Unidade 2",
+            "titulo": "Globalização, Sociedade e Meio Ambiente",
+            "habilidades": [
+              "EF09GE02",
+              "EF09GE03",
+              "EF09GE05",
+              "EF09GE11",
+              "EF09GE12",
+              "EF09GE13",
+              "EF09GE18"
+            ],
+            "resumo": "Globalização e mundialização, revolução técnico-científico-informacional, transformações no trabalho e desemprego estrutural, questão alimentar, matrizes energéticas e sustentabilidade."
+          },
+          {
+            "unidade": "Unidade 3",
+            "titulo": "O Continente Europeu",
+            "habilidades": [
+              "EF09GE01",
+              "EF09GE03",
+              "EF09GE04",
+              "EF09GE07",
+              "EF09GE09",
+              "EF09GE10",
+              "EF09GE14",
+              "EF09GE16",
+              "EF09GE17"
+            ],
+            "resumo": "Aspectos físico-naturais e domínios morfoclimáticos da Europa, divisão da Eurásia, demografia e imigração, União Europeia, industrialização e diversidade cultural."
+          },
+          {
+            "unidade": "Unidade 4",
+            "titulo": "Leste Europeu e CEI",
+            "habilidades": [
+              "EF09GE07",
+              "EF09GE08",
+              "EF09GE09",
+              "EF09GE10",
+              "EF09GE14",
+              "EF09GE15",
+              "EF09GE18"
+            ],
+            "resumo": "Transição pós-soviética, Rússia e Comunidade dos Estados Independentes (CEI), transformações de fronteiras, conflitos étnico-territoriais e geopolítica energética na Eurásia."
+          },
+          {
+            "unidade": "Unidade 5",
+            "titulo": "O Continente Asiático",
+            "habilidades": [
+              "EF09GE03",
+              "EF09GE04",
+              "EF09GE06",
+              "EF09GE07",
+              "EF09GE09",
+              "EF09GE14",
+              "EF09GE16",
+              "EF09GE17"
+            ],
+            "resumo": "Quadro físico-natural e domínios morfoclimáticos da Ásia, contrastes populacionais e culturais, minorias étnicas, ocupação do solo e regionalização asiática."
+          },
+          {
+            "unidade": "Unidade 6",
+            "titulo": "Ásia: China, Japão e Tigres Asiáticos",
+            "habilidades": [
+              "EF09GE02",
+              "EF09GE09",
+              "EF09GE10",
+              "EF09GE11",
+              "EF09GE12",
+              "EF09GE15",
+              "EF09GE18"
+            ],
+            "resumo": "Industrialização e inovação tecnológica no Japão, ascensão econômica e geopolítica da China, Tigres Asiáticos, cadeias produtivas globais e impactos socioambientais."
+          },
+          {
+            "unidade": "Unidade 7",
+            "titulo": "Ásia: Índia e Oriente Médio",
+            "habilidades": [
+              "EF09GE03",
+              "EF09GE04",
+              "EF09GE08",
+              "EF09GE09",
+              "EF09GE13",
+              "EF09GE17",
+              "EF09GE18"
+            ],
+            "resumo": "Índia (população, agricultura, tecnologia e contrastes sociais), Oriente Médio (recursos petrolíferos, escassez hídrica, diversidade religiosa e conflitos geopolíticos)."
+          },
+          {
+            "unidade": "Unidade 8",
+            "titulo": "Oceania",
+            "habilidades": [
+              "EF09GE03",
+              "EF09GE04",
+              "EF09GE09",
+              "EF09GE10",
+              "EF09GE15",
+              "EF09GE16",
+              "EF09GE17"
+            ],
+            "resumo": "Austrália, Nova Zelândia e ilhas do Pacífico (Melanésia, Micronésia e Polinésia), domínios naturais, povos originários (aborígenes e maoris), economia e recursos naturais."
+          }
+        ]
+      }
+    }
+  },
+  "Arte": {
+    "fonte": "Coleção Araribá Conecta – Arte (Editora Moderna, 1ª ed., 2022, PNLD 2024)",
+    "anos": {
+      "6º Ano": {
+        "unidades": [
+          {
+            "unidade": "Unidade 1",
+            "titulo": "Arte e espaços de expressão",
+            "habilidades": [
+              "EF69AR01",
+              "EF69AR02",
+              "EF69AR04",
+              "EF69AR05",
+              "EF69AR06",
+              "EF69AR07",
+              "EF69AR08",
+              "EF69AR31",
+              "EF69AR32",
+              "EF69AR33",
+              "EF69AR34",
+              "EF69AR35"
+            ],
+            "resumo": "Artes Visuais e Artes Integradas: Paredes e muros como espaços de expressão (pintura mural, muralismo mexicano e brasileiro), representações rupestres (Serra da Capivara), arte do grafite e arte urbana, elementos visuais e sistema das artes."
+          },
+          {
+            "unidade": "Unidade 2",
+            "titulo": "Uma linguagem, muitos elementos",
+            "habilidades": [
+              "EF69AR03",
+              "EF69AR24",
+              "EF69AR25",
+              "EF69AR26",
+              "EF69AR27",
+              "EF69AR28",
+              "EF69AR29",
+              "EF69AR30",
+              "EF69AR31",
+              "EF69AR32",
+              "EF69AR33",
+              "EF69AR34"
+            ],
+            "resumo": "Teatro e Artes Integradas: O teatro como arte convivial, elementos da linguagem teatral (figurino, cenário, iluminação, sonoplastia, espaço cênico), gêneros cênicos, funções teatrais, jogos de improvisação e dramaturgia."
+          },
+          {
+            "unidade": "Unidade 3",
+            "titulo": "Dança: expressão e cultura",
+            "habilidades": [
+              "EF69AR03",
+              "EF69AR09",
+              "EF69AR10",
+              "EF69AR11",
+              "EF69AR12",
+              "EF69AR13",
+              "EF69AR14",
+              "EF69AR15",
+              "EF69AR21",
+              "EF69AR26",
+              "EF69AR31",
+              "EF69AR32",
+              "EF69AR33",
+              "EF69AR34"
+            ],
+            "resumo": "Dança e Artes Integradas: Movimento cotidiano e movimento dançado, fatores do movimento (tempo, peso, fluência e espaço), improvisação, danças folclóricas e coletivas de diferentes matrizes culturais e combate a estereótipos."
+          },
+          {
+            "unidade": "Unidade 4",
+            "titulo": "Música: som e poesia",
+            "habilidades": [
+              "EF69AR16",
+              "EF69AR17",
+              "EF69AR18",
+              "EF69AR19",
+              "EF69AR20",
+              "EF69AR21",
+              "EF69AR22",
+              "EF69AR23",
+              "EF69AR31",
+              "EF69AR32",
+              "EF69AR33",
+              "EF69AR34",
+              "EF69AR35"
+            ],
+            "resumo": "Música e Artes Integradas: Usos e funções sociais da música, paisagem sonora, elementos constitutivos da música (altura, intensidade, timbre, melodia, ritmo), fontes sonoras, notação musical tradicional e criativa e composição."
+          }
+        ]
+      },
+      "7º Ano": {
+        "unidades": [
+          {
+            "unidade": "Unidade 1",
+            "titulo": "Dança: criação e interpretação",
+            "habilidades": [
+              "EF69AR09",
+              "EF69AR10",
+              "EF69AR11",
+              "EF69AR12",
+              "EF69AR13",
+              "EF69AR14",
+              "EF69AR15",
+              "EF69AR16",
+              "EF69AR31",
+              "EF69AR33",
+              "EF69AR34"
+            ],
+            "resumo": "Dança: Formas de expressão e encenação das danças clássica, moderna e de matrizes diversas, fatores do movimento, processos de criação coreográfica, elementos cênicos da dança e problematização de estereótipos."
+          },
+          {
+            "unidade": "Unidade 2",
+            "titulo": "O corpo é um instrumento musical",
+            "habilidades": [
+              "EF69AR01",
+              "EF69AR09",
+              "EF69AR13",
+              "EF69AR16",
+              "EF69AR17",
+              "EF69AR18",
+              "EF69AR19",
+              "EF69AR20",
+              "EF69AR21",
+              "EF69AR22",
+              "EF69AR23",
+              "EF69AR25",
+              "EF69AR26",
+              "EF69AR31",
+              "EF69AR33",
+              "EF69AR34",
+              "EF69AR35"
+            ],
+            "resumo": "Música: Voz, percussão corporal e instrumentos acústicos, gêneros musicais (música clássica, canto coral e música popular), elementos sonoros, partituras criativas, improvisação e patrimônio musical."
+          },
+          {
+            "unidade": "Unidade 3",
+            "titulo": "O corpo como expressão",
+            "habilidades": [
+              "EF69AR03",
+              "EF69AR19",
+              "EF69AR24",
+              "EF69AR25",
+              "EF69AR26",
+              "EF69AR27",
+              "EF69AR28",
+              "EF69AR29",
+              "EF69AR30",
+              "EF69AR31",
+              "EF69AR32",
+              "EF69AR35"
+            ],
+            "resumo": "Teatro: Expressividade corporal e vocal em cena, teatro de animação e poéticas cênicas, funções do trabalho teatral colaborativo, dramaturgia, composição de cenas e diálogo com recursos digitais."
+          },
+          {
+            "unidade": "Unidade 4",
+            "titulo": "Representações visuais do corpo humano",
+            "habilidades": [
+              "EF69AR01",
+              "EF69AR02",
+              "EF69AR03",
+              "EF69AR04",
+              "EF69AR05",
+              "EF69AR06",
+              "EF69AR07",
+              "EF69AR08",
+              "EF69AR31",
+              "EF69AR32",
+              "EF69AR33",
+              "EF69AR35"
+            ],
+            "resumo": "Artes Visuais: Representações do corpo humano em diferentes épocas e culturas (escultura, pintura, mosaico, muralismo, assemblage), elementos visuais, processos criativos e sistema das artes visuais."
+          }
+        ]
+      },
+      "8º Ano": {
+        "unidades": [
+          {
+            "unidade": "Unidade 1",
+            "titulo": "Um olhar sobre o Brasil",
+            "habilidades": [
+              "EF69AR01",
+              "EF69AR02",
+              "EF69AR03",
+              "EF69AR04",
+              "EF69AR05",
+              "EF69AR06",
+              "EF69AR07",
+              "EF69AR08",
+              "EF69AR31",
+              "EF69AR32",
+              "EF69AR33",
+              "EF69AR34",
+              "EF69AR35"
+            ],
+            "resumo": "Artes Visuais no Brasil: Matrizes indígenas, africanas, afro-brasileiras e europeias nas artes visuais, estilos e técnicas (desenho, pintura, escultura, fotografia, grafite), patrimônio cultural e crítica a narrativas eurocêntricas."
+          },
+          {
+            "unidade": "Unidade 2",
+            "titulo": "Teatro e sociedade",
+            "habilidades": [
+              "EF69AR02",
+              "EF69AR03",
+              "EF69AR05",
+              "EF69AR24",
+              "EF69AR25",
+              "EF69AR26",
+              "EF69AR27",
+              "EF69AR28",
+              "EF69AR29",
+              "EF69AR30",
+              "EF69AR31",
+              "EF69AR33",
+              "EF69AR34",
+              "EF69AR35"
+            ],
+            "resumo": "Teatro e Sociedade: Grupos e manifestações cênicas brasileiras, temáticas identitárias e sociais no teatro, elementos e funções teatrais colaborativas, dramaturgia contemporânea e combate a estereótipos."
+          },
+          {
+            "unidade": "Unidade 3",
+            "titulo": "Música e sociedade",
+            "habilidades": [
+              "EF69AR03",
+              "EF69AR16",
+              "EF69AR17",
+              "EF69AR18",
+              "EF69AR19",
+              "EF69AR20",
+              "EF69AR21",
+              "EF69AR22",
+              "EF69AR23",
+              "EF69AR24",
+              "EF69AR25",
+              "EF69AR31",
+              "EF69AR32",
+              "EF69AR33",
+              "EF69AR34",
+              "EF69AR35"
+            ],
+            "resumo": "Música e Sociedade: Músicas de matriz indígena, africana e afro-brasileira, música popular brasileira, meios de circulação musical, instrumentos diversos, notação, trilhas sonoras e engajamento social."
+          },
+          {
+            "unidade": "Unidade 4",
+            "titulo": "Dança: mudanças e rupturas",
+            "habilidades": [
+              "EF69AR01",
+              "EF69AR09",
+              "EF69AR10",
+              "EF69AR11",
+              "EF69AR12",
+              "EF69AR13",
+              "EF69AR14",
+              "EF69AR15",
+              "EF69AR31",
+              "EF69AR33",
+              "EF69AR34",
+              "EF69AR35"
+            ],
+            "resumo": "Dança: Transformações históricas e rupturas na dança, danças de matriz indígena, africana e afro-brasileira e dança contemporânea, fatores do movimento, criação autoral e espaços cênicos."
+          }
+        ]
+      },
+      "9º Ano": {
+        "unidades": [
+          {
+            "unidade": "Unidade 1",
+            "titulo": "Música: mudanças e transformações",
+            "habilidades": [
+              "EF69AR03",
+              "EF69AR16",
+              "EF69AR17",
+              "EF69AR18",
+              "EF69AR19",
+              "EF69AR20",
+              "EF69AR21",
+              "EF69AR22",
+              "EF69AR23",
+              "EF69AR31",
+              "EF69AR32",
+              "EF69AR33",
+              "EF69AR34",
+              "EF69AR35"
+            ],
+            "resumo": "Música Contemporânea: Gêneros da música popular brasileira e estrangeira a partir do século XX, instrumentos elétricos e eletrônicos, tecnologia digital, produção/circulação musical e criação colaborativa."
+          },
+          {
+            "unidade": "Unidade 2",
+            "titulo": "A arte hoje",
+            "habilidades": [
+              "EF69AR01",
+              "EF69AR02",
+              "EF69AR03",
+              "EF69AR04",
+              "EF69AR05",
+              "EF69AR06",
+              "EF69AR07",
+              "EF69AR08",
+              "EF69AR31",
+              "EF69AR32",
+              "EF69AR34",
+              "EF69AR35"
+            ],
+            "resumo": "Arte Contemporânea: Arte pública, fotografia, grafite, instalação, intervenção urbana, design digital e jogos eletrônicos, processos conceituais de criação e agentes do sistema das artes visuais."
+          },
+          {
+            "unidade": "Unidade 3",
+            "titulo": "Teatro além das fronteiras",
+            "habilidades": [
+              "EF69AR09",
+              "EF69AR24",
+              "EF69AR25",
+              "EF69AR26",
+              "EF69AR27",
+              "EF69AR28",
+              "EF69AR29",
+              "EF69AR30",
+              "EF69AR31",
+              "EF69AR32",
+              "EF69AR33",
+              "EF69AR34",
+              "EF69AR35"
+            ],
+            "resumo": "Teatro Contemporâneo: Drama, diálogo entre teatro, cinema e tecnologias digitais, coletivos cênicos contemporâneos, dramaturgias atuais, problematização de temas sociais e trabalho colaborativo."
+          },
+          {
+            "unidade": "Unidade 4",
+            "titulo": "A dança na atualidade",
+            "habilidades": [
+              "EF69AR09",
+              "EF69AR10",
+              "EF69AR11",
+              "EF69AR12",
+              "EF69AR13",
+              "EF69AR14",
+              "EF69AR15",
+              "EF69AR16",
+              "EF69AR31",
+              "EF69AR32",
+              "EF69AR33",
+              "EF69AR34",
+              "EF69AR35"
+            ],
+            "resumo": "Dança na Atualidade: Dança contemporânea e tecnologias digitais (videodança), pesquisa de movimento, criação coreográfica autoral a partir de temas atuais, espaços convencionais e não convencionais."
+          }
+        ]
+      }
+    }
+  }
+}

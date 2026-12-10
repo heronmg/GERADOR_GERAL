@@ -1,0 +1,813 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gerador de Provas Multidisciplinar — BNCC (6º ao 9º Ano)</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-50 text-slate-800 min-h-screen">
+  <header class="bg-indigo-900 text-white shadow-md">
+    <div class="max-w-5xl mx-auto px-4 py-5 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+      <div>
+        <h1 class="text-2xl font-bold tracking-tight">Gerador de Provas Multidisciplinar — BNCC</h1>
+        <p class="text-indigo-200 text-sm">Todas as disciplinas (6º ao 9º ano) • Textos de apoio, esquemas visuais e estilos adaptados à matéria</p>
+      </div>
+      <div id="serverKeyBadge" class="text-xs px-3 py-1.5 rounded-full bg-indigo-800 text-indigo-100 self-start sm:self-auto">
+        Verificando servidor...
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-5xl mx-auto px-4 py-8 space-y-8">
+    <!-- Passo 1: Disciplina, Cabeçalho e Logo -->
+    <section class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6">
+      <div class="flex items-center gap-3 mb-5">
+        <span class="w-8 h-8 rounded-full bg-indigo-600 text-white font-bold flex items-center justify-center text-sm">1</span>
+        <div>
+          <h2 class="text-lg font-semibold text-slate-900">Disciplina, Escola e Estilo da Prova</h2>
+          <p class="text-xs text-slate-500">Ao escolher a disciplina, o layout, os textos de apoio e as linhas de resposta se adaptam automaticamente.</p>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-5 items-start">
+        <div class="md:col-span-3 flex flex-col items-center justify-center bg-slate-50 border border-slate-200 rounded-xl p-4">
+          <img id="logoPreview" src="/assets/HELO.png" alt="Logo da Escola" class="w-24 h-24 object-contain mb-2" />
+          <span id="logoCaption" class="text-[11px] text-slate-500 text-center">Logo embutido (HELO.png)</span>
+        </div>
+
+        <div class="md:col-span-9 grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label class="block text-sm font-medium text-slate-700 mb-1">Disciplina</label>
+            <select id="disciplinaSelect" class="w-full rounded-lg border border-indigo-300 bg-indigo-50/40 font-semibold text-indigo-950 px-3 py-2 text-sm focus:ring-2 focus:ring-indigo-500">
+              <option value="Matemática">Matemática</option>
+              <option value="Língua Portuguesa">Língua Portuguesa</option>
+              <option value="Ciências">Ciências</option>
+              <option value="História">História</option>
+              <option value="Geografia">Geografia</option>
+              <option value="Língua Inglesa">Língua Inglesa</option>
+              <option value="Arte">Arte</option>
+              <option value="Educação Física">Educação Física</option>
+            </select>
+          </div>
+
+          <div>
+            <label class="block text-sm font-medium text-slate-700 mb-1">Ano / Série</label>
+            <select id="anoSerie" class="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:ring-2 focus:ring-indigo-500">
+              <option value="6º Ano" selected>6º Ano</option>
+              <option value="7º Ano">7º Ano</option>
+              <option value="8º Ano">8º Ano</option>
+              <option value="9º Ano">9º Ano</option>
+            </select>
+          </div>
+
+          <div>
+            <label class="block text-sm font-medium text-slate-700 mb-1">Escola</label>
+            <select id="escolaSelect" class="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:ring-2 focus:ring-indigo-500">
+              <option value="HELO" selected>EMEF Profª Heloisa de Castro Encarnação Pinto Barboza (HELO)</option>
+              <option value="FPS">EMEF Prof. Francisco de Paula Santos (FPS)</option>
+              <option value="JOAQUIM">EMEF Prof. Joaquim de Campos (JOAQUIM)</option>
+              <option value="ANA">EMEIEF Profª Ana de Barros Sernigói (ANA)</option>
+              <option value="CUSTOM">Outra escola (digitar nome)...</option>
+            </select>
+          </div>
+
+          <div id="escolaCustomWrap" class="hidden">
+            <label class="block text-sm font-medium text-slate-700 mb-1">Nome da Escola</label>
+            <input id="escolaCustom" type="text" placeholder="Ex.: E.E. Prof. João da Silva"
+                   class="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:ring-2 focus:ring-indigo-500" />
+          </div>
+
+          <div>
+            <label class="block text-sm font-medium text-slate-700 mb-1">Professor(a)</label>
+            <input id="professorNome" type="text" value="Prof. Heron Gonzalez"
+                   class="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:ring-2 focus:ring-indigo-500" />
+          </div>
+
+          <div>
+            <label class="block text-sm font-medium text-slate-700 mb-1">Layout da Página</label>
+            <select id="layoutSelect" class="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:ring-2 focus:ring-indigo-500">
+              <option value="2col">2 Colunas (ideal para Matemática)</option>
+              <option value="1col">1 Coluna (ideal para textos e leitura)</option>
+            </select>
+          </div>
+
+          <div>
+            <label class="block text-sm font-medium text-slate-700 mb-1">Espaço nas Dissertativas</label>
+            <select id="estiloDissSelect" class="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:ring-2 focus:ring-indigo-500">
+              <option value="espaco_calculo">Espaço em branco (para cálculos)</option>
+              <option value="linhas">Linhas pautadas (para respostas escritas)</option>
+            </select>
+          </div>
+
+          <div class="sm:col-span-2">
+            <label class="block text-sm font-medium text-slate-700 mb-1">Título da Prova</label>
+            <input id="tituloProva" type="text" value="Prova Bimestral de Matemática - 4º Bimestre"
+                   class="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:ring-2 focus:ring-indigo-500" />
+          </div>
+
+          <div class="sm:col-span-2">
+            <label class="block text-sm font-medium text-slate-700 mb-1">Instruções no Cabeçalho</label>
+            <input id="instrucoes" type="text" value="Leia cada questão com atenção. Deixe todos os cálculos registrados na prova. Boa prova!"
+                   class="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:ring-2 focus:ring-indigo-500" />
+          </div>
+
+          <div class="sm:col-span-2">
+            <label class="block text-sm font-medium text-slate-700 mb-1">Substituir por outro Logo (PNG ou JPG — opcional)</label>
+            <input id="logoFile" type="file" accept="image/png,image/jpeg"
+                   class="block w-full text-sm text-slate-600 file:mr-4 file:py-2 file:px-4 file:rounded-lg file:border-0 file:text-sm file:font-semibold file:bg-indigo-50 file:text-indigo-700 hover:file:bg-indigo-100" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Passo 2: Habilidades BNCC, Textos e Questões -->
+    <section class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6">
+      <div class="flex items-center gap-3 mb-5">
+        <span class="w-8 h-8 rounded-full bg-indigo-600 text-white font-bold flex items-center justify-center text-sm">2</span>
+        <div>
+          <h2 class="text-lg font-semibold text-slate-900">Habilidades BNCC, Textos de Apoio e Questões</h2>
+          <p class="text-xs text-slate-500">Selecione as habilidades ou digite qualquer assunto da matéria.</p>
+        </div>
+      </div>
+
+      <div class="space-y-5">
+        <div>
+          <label class="block text-sm font-medium text-slate-700 mb-1">
+            Chave da Gemini API (Google AI Studio)
+            <span id="apiKeyHint" class="text-xs font-normal text-slate-500 ml-1">(nível gratuito sem cartão)</span>
+          </label>
+          <input id="apiKey" type="password" placeholder="AIza..."
+                 class="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:ring-2 focus:ring-indigo-500" />
+        </div>
+
+        <div class="bg-slate-50 rounded-xl border border-slate-200 p-4 space-y-3">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+            <span id="bnccHeader" class="text-sm font-semibold text-slate-800">Habilidades BNCC</span>
+            <input id="bnccSearch" type="text" placeholder="Filtrar habilidades por tema..."
+                   class="w-full sm:w-72 rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-xs focus:ring-2 focus:ring-indigo-500" />
+          </div>
+          <div id="bnccChipsContainer" class="space-y-3 max-h-64 overflow-y-auto pr-1 text-xs"></div>
+        </div>
+
+        <div>
+          <label class="block text-sm font-medium text-slate-700 mb-1">Habilidades / Temas Selecionados</label>
+          <input id="habilidadesInput" type="text" value="EF06MA11"
+                 placeholder="Clique nos botões acima ou digite temas livres..."
+                 class="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:ring-2 focus:ring-indigo-500" />
+        </div>
+
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+          <div class="bg-purple-50/70 border border-purple-100 rounded-xl p-3">
+            <label class="block text-xs font-semibold text-purple-900 mb-1">Textos de Apoio</label>
+            <input id="qtdTextosBase" type="number" min="0" max="4" value="0"
+                   class="w-full rounded-lg border border-slate-300 bg-white px-2.5 py-1.5 text-sm" />
+            <p class="text-[11px] text-slate-500 mt-1">Textos/fontes p/ leitura</p>
+          </div>
+          <div class="bg-indigo-50/70 border border-indigo-100 rounded-xl p-3">
+            <label class="block text-xs font-semibold text-indigo-900 mb-1">Objetivas (a–d)</label>
+            <input id="qtdObjetivas" type="number" min="0" max="20" value="4"
+                   class="w-full rounded-lg border border-slate-300 bg-white px-2.5 py-1.5 text-sm" />
+            <p class="text-[11px] text-slate-500 mt-1">Múltipla escolha</p>
+          </div>
+          <div class="bg-emerald-50/70 border border-emerald-100 rounded-xl p-3">
+            <label class="block text-xs font-semibold text-emerald-900 mb-1">Dissert. c/ Itens</label>
+            <input id="qtdDissItens" type="number" min="0" max="15" value="2"
+                   class="w-full rounded-lg border border-slate-300 bg-white px-2.5 py-1.5 text-sm" />
+            <p class="text-[11px] text-slate-500 mt-1">Subitens a), b), c)</p>
+          </div>
+          <div class="bg-amber-50/70 border border-amber-100 rounded-xl p-3">
+            <label class="block text-xs font-semibold text-amber-900 mb-1">Dissert. Abertas</label>
+            <input id="qtdDissUnicas" type="number" min="0" max="15" value="2"
+                   class="w-full rounded-lg border border-slate-300 bg-white px-2.5 py-1.5 text-sm" />
+            <p class="text-[11px] text-slate-500 mt-1">Resposta única</p>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 items-center">
+          <div>
+            <label class="block text-sm font-medium text-slate-700 mb-1">Perfil de Dificuldade</label>
+            <select id="dificuldade" class="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm">
+              <option value="Equilibrada (Fácil, Média e Difícil)">Equilibrada (Fácil, Média e Difícil)</option>
+              <option value="Acessível (Predominância Fácil e Média)">Acessível (Predominância Fácil e Média)</option>
+              <option value="Desafiadora (Média e Difícil)">Desafiadora (Média e Difícil)</option>
+            </select>
+          </div>
+          <div class="pt-2 sm:pt-5">
+            <label class="flex items-center gap-2 text-sm text-slate-700">
+              <input id="incluirVisuais" type="checkbox" checked class="h-4 w-4 text-indigo-600 rounded border-slate-300" />
+              Gerar esquemas, tabelas, linhas do tempo ou figuras quando útil
+            </label>
+          </div>
+        </div>
+
+        <details class="bg-slate-50 rounded-xl border border-slate-200 p-3">
+          <summary class="text-sm font-medium text-slate-700 cursor-pointer">Orientações extras ou textos/exemplos do professor (opcional)</summary>
+          <textarea id="observacoes" rows="3" placeholder="Ex.: 'Inclua uma crônica curta sobre tecnologia e 1 linha do tempo da Revolução Industrial...'"
+                    class="w-full mt-2 rounded-lg border border-slate-300 px-3 py-2 text-xs"></textarea>
+        </details>
+
+        <div id="genError" class="hidden bg-red-50 border border-red-200 text-red-700 text-sm rounded-xl p-3"></div>
+
+        <button id="btnGerar" type="button"
+                class="w-full sm:w-auto px-6 py-3 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-semibold text-sm shadow-sm transition">
+          ✨ Gerar Prova com Gemini IA
+        </button>
+      </div>
+    </section>
+
+    <!-- Passo 3: Baixar PDFs e Menu Opcional de Edição -->
+    <section id="step3" class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6 hidden space-y-5">
+      <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+        <div class="flex items-center gap-3">
+          <span class="w-8 h-8 rounded-full bg-emerald-600 text-white font-bold flex items-center justify-center text-sm">3</span>
+          <div>
+            <h2 class="text-lg font-semibold text-slate-900">Prova Pronta — Baixar PDFs</h2>
+            <p id="examSummary" class="text-xs text-slate-500">Você já pode baixar a Prova e o Gabarito em PDF, ou abrir o editor abaixo se quiser ajustar alguma questão.</p>
+          </div>
+        </div>
+        <button id="btnToggleEditor" type="button"
+                class="px-4 py-2 rounded-xl border border-indigo-300 bg-indigo-50 hover:bg-indigo-100 text-indigo-800 text-xs font-semibold transition self-start sm:self-auto">
+          ✏️ Revisar / Editar Questões
+        </button>
+      </div>
+
+      <!-- Opções e Botão de Download Imediato -->
+      <div class="bg-emerald-50/50 border border-emerald-200 rounded-xl p-4 flex flex-col md:flex-row md:items-center justify-between gap-4">
+        <div class="space-y-2 text-sm text-slate-700">
+          <p class="text-xs font-semibold text-emerald-900">Incluídos por padrão: <strong>Prova.pdf</strong> e <strong>Gabarito_Resolucao.pdf</strong> (arquivos separados, sem ZIP)</p>
+          <label class="flex items-center gap-2">
+            <input id="mostrarBncc" type="checkbox" class="h-4 w-4 text-indigo-600 rounded border-slate-300" />
+            Mostrar código da habilidade BNCC no enunciado da prova
+          </label>
+          <label class="flex items-center gap-2">
+            <input id="incluirSlides" type="checkbox" class="h-4 w-4 text-indigo-600 rounded border-slate-300" />
+            Gerar também <strong>Slides_Correcao.pdf</strong>
+          </label>
+          <label class="flex items-center gap-2">
+            <input id="incluirLatex" type="checkbox" class="h-4 w-4 text-indigo-600 rounded border-slate-300" />
+            Baixar também os arquivos-fonte LaTeX (<code>.tex</code>)
+          </label>
+        </div>
+        <button id="btnCompilar" type="button"
+                class="w-full md:w-auto px-6 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-sm shadow-sm transition shrink-0">
+          📄 Compilar PDFs
+        </button>
+      </div>
+
+      <div id="compileError" class="hidden bg-red-50 border border-red-200 text-red-700 text-sm rounded-xl p-3 whitespace-pre-wrap"></div>
+
+      <!-- Botões individuais para baixar cada elemento gerado -->
+      <div id="downloadsBox" class="hidden bg-emerald-50/60 border border-emerald-200 rounded-xl p-4 space-y-3">
+        <p class="text-sm font-semibold text-emerald-900">✅ Arquivos prontos! Clique nos botões abaixo para baixar cada elemento individualmente:</p>
+        <div id="downloadLinks" class="flex flex-wrap gap-2.5"></div>
+      </div>
+
+      <!-- Painel Retrátil de Edição -->
+      <div id="editorPanel" class="hidden pt-4 border-t border-slate-200 space-y-5">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <span class="text-sm font-semibold text-slate-800">Editor de Textos e Questões</span>
+          <div class="flex flex-wrap gap-2">
+            <button id="btnAddTexto" type="button" class="px-3 py-1.5 rounded-lg border border-purple-300 text-purple-800 hover:bg-purple-50 text-xs font-medium">+ Texto de Apoio</button>
+            <button id="btnAddObj" type="button" class="px-3 py-1.5 rounded-lg border border-slate-300 hover:bg-slate-50 text-xs font-medium">+ Objetiva</button>
+            <button id="btnAddDiss" type="button" class="px-3 py-1.5 rounded-lg border border-slate-300 hover:bg-slate-50 text-xs font-medium">+ Dissertativa</button>
+          </div>
+        </div>
+
+        <div id="textosWrap" class="space-y-4 hidden">
+          <h3 class="text-sm font-bold text-purple-900">Textos de Referência (aparecem em caixas destacadas na prova)</h3>
+          <div id="textosContainer" class="space-y-4"></div>
+        </div>
+
+        <div id="questionsContainer" class="space-y-5"></div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    const PRESET_MAP = {
+      HELO: { nome: "EMEF Profª Heloisa de Castro Encarnação Pinto Barboza", logoUrl: "/assets/HELO.png", label: "Logo embutido (HELO.png)" },
+      FPS: { nome: "EMEF Prof. Francisco de Paula Santos", logoUrl: "/assets/FPS.png", label: "Logo embutido (FPS.png)" },
+      JOAQUIM: { nome: "EMEF Prof. Joaquim de Campos", logoUrl: "/assets/JOAQUIM.png", label: "Logo embutido (JOAQUIM.png)" },
+      ANA: { nome: "EMEIEF Profª Ana de Barros Sernigói", logoUrl: "/assets/ANA.png", label: "Logo embutido (ANA.png)" },
+    };
+
+    let profiles = {};
+    let bnccCatalog = {};
+    let textosState = [];
+    let questoesState = [];
+
+    const disciplinaSelect = document.getElementById("disciplinaSelect");
+    const anoSerieSelect = document.getElementById("anoSerie");
+    const escolaSelect = document.getElementById("escolaSelect");
+    const escolaCustomWrap = document.getElementById("escolaCustomWrap");
+    const logoFileInput = document.getElementById("logoFile");
+    const logoPreview = document.getElementById("logoPreview");
+    const logoCaption = document.getElementById("logoCaption");
+    const layoutSelect = document.getElementById("layoutSelect");
+    const estiloDissSelect = document.getElementById("estiloDissSelect");
+    const tituloProvaInput = document.getElementById("tituloProva");
+    const instrucoesInput = document.getElementById("instrucoes");
+    const qtdTextosInput = document.getElementById("qtdTextosBase");
+    const habInput = document.getElementById("habilidadesInput");
+    const bnccSearch = document.getElementById("bnccSearch");
+
+    function updateLogoPreview() {
+      if (logoFileInput.files && logoFileInput.files[0]) {
+        const reader = new FileReader();
+        reader.onload = e => {
+          logoPreview.src = e.target.result;
+          logoCaption.textContent = "Logo enviado: " + logoFileInput.files[0].name;
+        };
+        reader.readAsDataURL(logoFileInput.files[0]);
+        return;
+      }
+      const val = escolaSelect.value;
+      if (PRESET_MAP[val]) {
+        logoPreview.src = PRESET_MAP[val].logoUrl;
+        logoPreview.classList.remove("opacity-30");
+        logoCaption.textContent = PRESET_MAP[val].label;
+      } else {
+        logoPreview.src = "";
+        logoPreview.classList.add("opacity-30");
+        logoCaption.textContent = "Envie um logo PNG/JPG ou deixe padrão";
+      }
+    }
+
+    function applyDisciplineProfile() {
+      const disc = disciplinaSelect.value;
+      const prof = profiles[disc];
+      if (!prof) return;
+      layoutSelect.value = prof.layout_padrao;
+      estiloDissSelect.value = prof.estilo_dissertativa;
+      qtdTextosInput.value = prof.textos_base_padrao;
+      instrucoesInput.value = prof.instrucoes_padrao;
+      tituloProvaInput.value = `Prova Bimestral de ${disc} - 4º Bimestre`;
+      pickFirstSkill();
+      renderBnccChips();
+    }
+
+    function pickFirstSkill() {
+      const disc = disciplinaSelect.value;
+      const ano = anoSerieSelect.value;
+      const units = (bnccCatalog[disc] || {})[ano] || {};
+      const firstUnit = Object.values(units)[0];
+      if (firstUnit && firstUnit[0]) {
+        habInput.value = firstUnit[0][0];
+      }
+    }
+
+    function getSelectedHabs() {
+      return habInput.value.split(",").map(s => s.trim()).filter(Boolean);
+    }
+
+    function renderBnccChips() {
+      const disc = disciplinaSelect.value;
+      const ano = anoSerieSelect.value;
+      document.getElementById("bnccHeader").textContent = `Habilidades BNCC — ${disc} (${ano})`;
+      const root = document.getElementById("bnccChipsContainer");
+      root.innerHTML = "";
+      const units = (bnccCatalog[disc] || {})[ano] || {};
+      const selected = new Set(getSelectedHabs());
+      const query = bnccSearch.value.trim().toLowerCase();
+
+      Object.entries(units).forEach(([unitName, items]) => {
+        const filtered = items.filter(([code, desc]) =>
+          !query || code.toLowerCase().includes(query) || desc.toLowerCase().includes(query)
+        );
+        if (!filtered.length) return;
+
+        const block = document.createElement("div");
+        block.className = "space-y-1.5";
+        const title = document.createElement("div");
+        title.className = "font-semibold text-slate-700";
+        title.textContent = unitName;
+        block.appendChild(title);
+
+        const wrap = document.createElement("div");
+        wrap.className = "flex flex-wrap gap-1.5";
+        filtered.forEach(([code, desc]) => {
+          const active = selected.has(code);
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = active
+            ? "px-2.5 py-1 rounded-lg bg-indigo-600 text-white font-medium text-left"
+            : "px-2.5 py-1 rounded-lg bg-white border border-slate-200 hover:border-indigo-400 text-slate-700 text-left";
+          btn.innerHTML = `<span class="font-bold">${code}</span> <span class="${active ? 'text-indigo-100' : 'text-slate-500'}">— ${desc}</span>`;
+          btn.onclick = () => {
+            const list = getSelectedHabs();
+            const idx = list.indexOf(code);
+            if (idx >= 0) list.splice(idx, 1);
+            else list.push(code);
+            habInput.value = list.join(", ");
+            renderBnccChips();
+          };
+          wrap.appendChild(btn);
+        });
+        block.appendChild(wrap);
+        root.appendChild(block);
+      });
+    }
+
+    disciplinaSelect.addEventListener("change", applyDisciplineProfile);
+    anoSerieSelect.addEventListener("change", () => { pickFirstSkill(); renderBnccChips(); });
+    escolaSelect.addEventListener("change", () => {
+      escolaCustomWrap.classList.toggle("hidden", escolaSelect.value !== "CUSTOM");
+      updateLogoPreview();
+    });
+    logoFileInput.addEventListener("change", updateLogoPreview);
+    habInput.addEventListener("input", renderBnccChips);
+    bnccSearch.addEventListener("input", renderBnccChips);
+
+    fetch("/api/bncc/catalogo")
+      .then(r => r.json())
+      .then(data => {
+        profiles = data.profiles || {};
+        bnccCatalog = data.bncc || {};
+        applyDisciplineProfile();
+      });
+
+    fetch("/api/health")
+      .then(r => r.json())
+      .then(data => {
+        const badge = document.getElementById("serverKeyBadge");
+        const hint = document.getElementById("apiKeyHint");
+        if (data.has_server_key) {
+          badge.textContent = "Chave Gemini configurada no servidor";
+          badge.className = "text-xs px-3 py-1.5 rounded-full bg-emerald-600 text-white self-start sm:self-auto";
+          hint.textContent = "(opcional — servidor já configurado)";
+        } else {
+          badge.textContent = "Informe sua chave Gemini abaixo";
+          badge.className = "text-xs px-3 py-1.5 rounded-full bg-amber-500 text-white self-start sm:self-auto";
+        }
+      })
+      .catch(() => {});
+
+    function escapeHtml(str) {
+      return (str || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+    }
+
+    function renderTextos() {
+      const wrap = document.getElementById("textosWrap");
+      const container = document.getElementById("textosContainer");
+      wrap.classList.toggle("hidden", textosState.length === 0);
+      container.innerHTML = "";
+      textosState.forEach((t, idx) => {
+        const card = document.createElement("div");
+        card.className = "border border-purple-200 rounded-xl p-4 bg-purple-50/40 space-y-2.5";
+        card.innerHTML = `
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div class="flex flex-wrap gap-2 items-center">
+              <input data-tidx="${idx}" data-tfield="id" value="${escapeHtml(t.id)}" class="w-24 rounded-md border border-purple-300 bg-white px-2 py-1 text-xs font-bold text-purple-900" />
+              <input data-tidx="${idx}" data-tfield="titulo" value="${escapeHtml(t.titulo)}" placeholder="Título do texto" class="w-56 rounded-md border border-slate-300 bg-white px-2 py-1 text-xs font-medium" />
+              <input data-tidx="${idx}" data-tfield="genero" value="${escapeHtml(t.genero)}" placeholder="Gênero" class="w-36 rounded-md border border-slate-300 bg-white px-2 py-1 text-xs" />
+            </div>
+            <button type="button" data-tremove="${idx}" class="text-xs text-red-600 hover:underline">Remover</button>
+          </div>
+          <textarea data-tidx="${idx}" data-tfield="conteudo" rows="4" class="w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-xs">${escapeHtml(t.conteudo)}</textarea>
+          <input data-tidx="${idx}" data-tfield="fonte" value="${escapeHtml(t.fonte)}" placeholder="Fonte / crédito" class="w-full rounded-md border border-slate-300 bg-white px-2.5 py-1 text-xs" />
+        `;
+        container.appendChild(card);
+      });
+      container.querySelectorAll("[data-tfield]").forEach(el => {
+        el.addEventListener("input", e => {
+          textosState[Number(e.target.dataset.tidx)][e.target.dataset.tfield] = e.target.value;
+        });
+      });
+      container.querySelectorAll("[data-tremove]").forEach(btn => {
+        btn.addEventListener("click", e => {
+          textosState.splice(Number(e.target.dataset.tremove), 1);
+          renderTextos();
+        });
+      });
+    }
+
+    function renderQuestions() {
+      const container = document.getElementById("questionsContainer");
+      container.innerHTML = "";
+      const refIds = textosState.map(t => t.id).filter(Boolean);
+
+      questoesState.forEach((q, idx) => {
+        const card = document.createElement("div");
+        card.className = "border border-slate-200 rounded-xl p-4 bg-slate-50/70 space-y-3";
+        const hasVisual = (q.visual_latex || "").trim().length > 0;
+        const tipo = q.tipo || "objetiva";
+        const alts = q.alternativas || ["", "", "", ""];
+        const subs = q.subitens || ["", ""];
+
+        let bodyFields = "";
+        if (tipo === "objetiva") {
+          bodyFields = `
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+              ${["a","b","c","d"].map((l, i) => `
+                <div class="flex items-center gap-2">
+                  <span class="text-xs font-bold text-slate-600 w-5">${l})</span>
+                  <input data-idx="${idx}" data-alt="${i}" value="${escapeHtml(alts[i] || "")}"
+                         class="flex-1 rounded-lg border border-slate-300 bg-white px-2.5 py-1.5 text-sm" />
+                </div>
+              `).join("")}
+            </div>`;
+        } else if (tipo === "dissertativa_itens") {
+          bodyFields = `
+            <div class="space-y-2">
+              <div class="flex items-center justify-between">
+                <label class="text-xs font-medium text-slate-600">Subitens (a, b, c...)</label>
+                <button type="button" data-add-sub="${idx}" class="text-xs text-indigo-600 hover:underline">+ Subitem</button>
+              </div>
+              ${subs.map((s, i) => `
+                <div class="flex items-center gap-2">
+                  <span class="text-xs font-bold text-slate-600 w-5">${String.fromCharCode(97 + i)})</span>
+                  <input data-idx="${idx}" data-sub="${i}" value="${escapeHtml(s)}"
+                         class="flex-1 rounded-lg border border-slate-300 bg-white px-2.5 py-1.5 text-sm" />
+                </div>
+              `).join("")}
+            </div>`;
+        } else {
+          bodyFields = `<p class="text-xs text-slate-500">Questão dissertativa aberta (linhas pautadas ou espaço em branco conforme o estilo da disciplina).</p>`;
+        }
+
+        card.innerHTML = `
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="font-bold text-indigo-700 text-sm">Questão ${idx + 1}</span>
+              <input data-idx="${idx}" data-field="habilidade" value="${escapeHtml(q.habilidade)}" placeholder="BNCC"
+                     class="w-24 rounded-md border border-slate-300 bg-white px-2 py-1 text-xs font-medium" />
+              <select data-idx="${idx}" data-field="tipo" class="rounded-md border border-slate-300 bg-white px-2 py-1 text-xs font-medium">
+                <option value="objetiva" ${tipo === "objetiva" ? "selected" : ""}>Objetiva (a–d)</option>
+                <option value="dissertativa_itens" ${tipo === "dissertativa_itens" ? "selected" : ""}>Dissertativa c/ Itens</option>
+                <option value="dissertativa_unica" ${tipo === "dissertativa_unica" ? "selected" : ""}>Dissertativa Aberta</option>
+              </select>
+              ${refIds.length ? `
+                <select data-idx="${idx}" data-field="texto_ref_id" class="rounded-md border border-purple-300 bg-purple-50 text-purple-900 px-2 py-1 text-xs">
+                  <option value="">Sem texto vinculado</option>
+                  ${refIds.map(rid => `<option value="${escapeHtml(rid)}" ${q.texto_ref_id === rid ? "selected" : ""}>Ref: ${escapeHtml(rid)}</option>`).join("")}
+                </select>` : ""}
+              ${hasVisual ? '<span class="text-xs px-2 py-0.5 rounded-full bg-indigo-100 text-indigo-700 font-medium">Inclui esquema/tabela</span>' : ""}
+            </div>
+            <button type="button" data-remove="${idx}" class="text-xs text-red-600 hover:underline">Remover</button>
+          </div>
+
+          <div>
+            <label class="block text-xs font-medium text-slate-600 mb-1">Enunciado</label>
+            <textarea data-idx="${idx}" data-field="enunciado" rows="2"
+                      class="w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm">${escapeHtml(q.enunciado)}</textarea>
+          </div>
+
+          ${bodyFields}
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
+            <div>
+              <label class="block text-xs font-medium text-emerald-700 mb-1">Gabarito / Resposta Esperada</label>
+              <input data-idx="${idx}" data-field="gabarito" value="${escapeHtml(q.gabarito)}"
+                     class="w-full rounded-lg border border-emerald-300 bg-emerald-50/40 px-2.5 py-1.5 text-xs font-medium" />
+            </div>
+            <div>
+              <label class="block text-xs font-medium text-slate-600 mb-1">Comentário / Resolução</label>
+              <input data-idx="${idx}" data-field="resolucao" value="${escapeHtml(q.resolucao)}"
+                     class="w-full rounded-lg border border-slate-300 bg-white px-2.5 py-1.5 text-xs" />
+            </div>
+          </div>
+        `;
+        container.appendChild(card);
+      });
+
+      container.querySelectorAll("[data-field]").forEach(el => {
+        el.addEventListener("input", e => {
+          const i = Number(e.target.dataset.idx);
+          const f = e.target.dataset.field;
+          questoesState[i][f] = e.target.value;
+          if (f === "tipo") {
+            if (e.target.value === "objetiva" && (!questoesState[i].alternativas || questoesState[i].alternativas.length < 4)) {
+              questoesState[i].alternativas = ["", "", "", ""];
+            }
+            if (e.target.value === "dissertativa_itens" && (!questoesState[i].subitens || !questoesState[i].subitens.length)) {
+              questoesState[i].subitens = ["", ""];
+            }
+            renderQuestions();
+          }
+        });
+      });
+      container.querySelectorAll("[data-alt]").forEach(el => {
+        el.addEventListener("input", e => {
+          const i = Number(e.target.dataset.idx);
+          const a = Number(e.target.dataset.alt);
+          if (!questoesState[i].alternativas) questoesState[i].alternativas = ["", "", "", ""];
+          questoesState[i].alternativas[a] = e.target.value;
+        });
+      });
+      container.querySelectorAll("[data-sub]").forEach(el => {
+        el.addEventListener("input", e => {
+          const i = Number(e.target.dataset.idx);
+          const s = Number(e.target.dataset.sub);
+          if (!questoesState[i].subitens) questoesState[i].subitens = [];
+          questoesState[i].subitens[s] = e.target.value;
+        });
+      });
+      container.querySelectorAll("[data-add-sub]").forEach(btn => {
+        btn.addEventListener("click", e => {
+          const i = Number(e.target.dataset.addSub);
+          if (!questoesState[i].subitens) questoesState[i].subitens = [];
+          questoesState[i].subitens.push("");
+          renderQuestions();
+        });
+      });
+      container.querySelectorAll("[data-remove]").forEach(btn => {
+        btn.addEventListener("click", e => {
+          questoesState.splice(Number(e.target.dataset.remove), 1);
+          renderQuestions();
+        });
+      });
+    }
+
+    document.getElementById("btnAddTexto").addEventListener("click", () => {
+      textosState.push({
+        id: `Texto ${textosState.length + 1}`,
+        titulo: "Novo Texto de Apoio",
+        genero: "Texto Informativo",
+        conteudo: "",
+        fonte: "Elaborado para fins didáticos."
+      });
+      renderTextos();
+      renderQuestions();
+    });
+
+    document.getElementById("btnAddObj").addEventListener("click", () => {
+      questoesState.push({
+        habilidade: getSelectedHabs()[0] || "BNCC",
+        tipo: "objetiva",
+        nivel: "Média",
+        titulo_slide: "Nova Questão",
+        texto_ref_id: "",
+        enunciado: "",
+        visual_latex: "",
+        alternativas: ["", "", "", ""],
+        subitens: [],
+        espaco_cm: 0.2,
+        linhas_resposta: 4,
+        gabarito: "",
+        resolucao: ""
+      });
+      renderQuestions();
+    });
+
+    document.getElementById("btnAddDiss").addEventListener("click", () => {
+      questoesState.push({
+        habilidade: getSelectedHabs()[0] || "BNCC",
+        tipo: "dissertativa_unica",
+        nivel: "Média",
+        titulo_slide: "Nova Questão Dissertativa",
+        texto_ref_id: "",
+        enunciado: "",
+        visual_latex: "",
+        alternativas: [],
+        subitens: [],
+        espaco_cm: 1.8,
+        linhas_resposta: 4,
+        gabarito: "",
+        resolucao: ""
+      });
+      renderQuestions();
+    });
+
+    document.getElementById("btnGerar").addEventListener("click", async () => {
+      const btn = document.getElementById("btnGerar");
+      const errBox = document.getElementById("genError");
+      errBox.classList.add("hidden");
+
+      const fd = new FormData();
+      fd.append("disciplina", disciplinaSelect.value);
+      fd.append("ano_serie", anoSerieSelect.value);
+      fd.append("habilidades", habInput.value || disciplinaSelect.value);
+      fd.append("qtd_objetivas", document.getElementById("qtdObjetivas").value);
+      fd.append("qtd_dissertativas_itens", document.getElementById("qtdDissItens").value);
+      fd.append("qtd_dissertativas_unicas", document.getElementById("qtdDissUnicas").value);
+      fd.append("qtd_textos_base", qtdTextosInput.value);
+      fd.append("dificuldade", document.getElementById("dificuldade").value);
+      fd.append("observacoes", document.getElementById("observacoes").value);
+      fd.append("incluir_visuais", document.getElementById("incluirVisuais").checked ? "true" : "false");
+      const apiKey = document.getElementById("apiKey").value.trim();
+      if (apiKey) fd.append("api_key", apiKey);
+
+      btn.disabled = true;
+      btn.textContent = "⏳ Gerando textos e questões com o Gemini...";
+
+      try {
+        const res = await fetch("/api/bncc/generate-exam", { method: "POST", body: fd });
+        const data = await res.json();
+        if (!res.ok) throw new Error(data.detail || "Erro ao gerar prova.");
+        textosState = data.textos_base || [];
+        questoesState = data.questoes || [];
+        renderTextos();
+        renderQuestions();
+        document.getElementById("examSummary").textContent =
+          `Gerado com sucesso: ${questoesState.length} questão(ões)` +
+          (textosState.length ? ` e ${textosState.length} texto(s) de apoio.` : ".") +
+          " Você já pode baixar os PDFs ou clicar em Revisar / Editar Questões.";
+        document.getElementById("editorPanel").classList.add("hidden");
+        document.getElementById("btnToggleEditor").textContent = `✏️ Revisar / Editar Questões (${questoesState.length})`;
+        document.getElementById("downloadsBox").classList.add("hidden");
+        document.getElementById("step3").classList.remove("hidden");
+        document.getElementById("step3").scrollIntoView({ behavior: "smooth" });
+      } catch (err) {
+        errBox.textContent = err.message;
+        errBox.classList.remove("hidden");
+      } finally {
+        btn.disabled = false;
+        btn.textContent = "✨ Gerar Prova com Gemini IA";
+      }
+    });
+
+    document.getElementById("btnToggleEditor").addEventListener("click", () => {
+      const panel = document.getElementById("editorPanel");
+      const btn = document.getElementById("btnToggleEditor");
+      const isHidden = panel.classList.toggle("hidden");
+      btn.textContent = isHidden
+        ? `✏️ Revisar / Editar Questões (${questoesState.length})`
+        : "🔽 Ocultar Editor de Questões";
+    });
+
+    function b64ToBlob(b64, mime) {
+      const bin = atob(b64);
+      const bytes = new Uint8Array(bin.length);
+      for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+      return new Blob([bytes], { type: mime });
+    }
+
+    document.getElementById("btnCompilar").addEventListener("click", async () => {
+      const btn = document.getElementById("btnCompilar");
+      const errBox = document.getElementById("compileError");
+      const dlBox = document.getElementById("downloadsBox");
+      const dlLinks = document.getElementById("downloadLinks");
+      errBox.classList.add("hidden");
+      dlBox.classList.add("hidden");
+      dlLinks.innerHTML = "";
+
+      if (!questoesState.length) {
+        errBox.textContent = "Adicione pelo menos uma questão antes de baixar.";
+        errBox.classList.remove("hidden");
+        return;
+      }
+
+      const preset = escolaSelect.value;
+      const escolaNome = preset === "CUSTOM"
+        ? (document.getElementById("escolaCustom").value.trim() || "ESCOLA")
+        : PRESET_MAP[preset].nome;
+
+      const fd = new FormData();
+      fd.append("escola_preset", preset);
+      fd.append("escola_nome", escolaNome);
+      fd.append("professor_nome", document.getElementById("professorNome").value);
+      fd.append("disciplina", disciplinaSelect.value);
+      fd.append("ano_serie", anoSerieSelect.value);
+      fd.append("titulo_prova", tituloProvaInput.value);
+      fd.append("instrucoes", instrucoesInput.value);
+      fd.append("layout", layoutSelect.value);
+      fd.append("estilo_dissertativa", estiloDissSelect.value);
+      fd.append("mostrar_bncc", document.getElementById("mostrarBncc").checked ? "true" : "false");
+      fd.append("incluir_slides", document.getElementById("incluirSlides").checked ? "true" : "false");
+      fd.append("incluir_latex", document.getElementById("incluirLatex").checked ? "true" : "false");
+      fd.append("textos_json", JSON.stringify(textosState));
+      fd.append("questoes_json", JSON.stringify(questoesState));
+
+      if (logoFileInput.files.length > 0) {
+        fd.append("logo_file", logoFileInput.files[0]);
+      }
+
+      btn.disabled = true;
+      btn.textContent = "⏳ Compilando PDFs...";
+
+      try {
+        const res = await fetch("/api/bncc/compile-pdfs", { method: "POST", body: fd });
+        const data = await res.json().catch(() => ({}));
+        if (!res.ok) {
+          throw new Error(data.detail || "Erro ao compilar PDFs.");
+        }
+
+        const files = data.files || [];
+        dlBox.classList.remove("hidden");
+
+        files.forEach((f) => {
+          const blob = b64ToBlob(f.b64, f.mime);
+          const url = URL.createObjectURL(blob);
+
+          const linkBtn = document.createElement("a");
+          linkBtn.href = url;
+          linkBtn.download = f.filename;
+          const isPdf = f.filename.toLowerCase().endsWith(".pdf");
+          linkBtn.className = isPdf
+            ? "inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-semibold shadow-sm transition"
+            : "inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-white border border-slate-300 hover:bg-slate-100 text-slate-700 text-xs font-semibold shadow-sm transition";
+          linkBtn.textContent = "⬇ Baixar " + f.filename;
+          dlLinks.appendChild(linkBtn);
+        });
+      } catch (err) {
+        errBox.textContent = err.message;
+        errBox.classList.remove("hidden");
+      } finally {
+        btn.disabled = false;
+        btn.textContent = "📄 Compilar PDFs";
+      }
+    });
+  </script>
+</body>
+</html>

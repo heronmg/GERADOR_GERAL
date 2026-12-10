@@ -1,0 +1,4632 @@
+{
+  "Matemática": {
+    "6º Ano": {
+      "Números": [
+        [
+          "EF06MA01",
+          "Comparar, ordenar, ler e escrever números naturais e racionais na reta numérica"
+        ],
+        [
+          "EF06MA02",
+          "Reconhecer o sistema de numeração decimal (base 10 e valor posicional)"
+        ],
+        [
+          "EF06MA03",
+          "Resolver e elaborar problemas com operações fundamentais e potenciação de naturais"
+        ],
+        [
+          "EF06MA04",
+          "Construir algoritmo/fluxograma para identificar se um número natural é par ou ímpar"
+        ],
+        [
+          "EF06MA05",
+          "Classificar números naturais em primos e compostos e critérios de divisibilidade"
+        ],
+        [
+          "EF06MA06",
+          "Resolver e elaborar problemas envolvendo múltiplos e divisores"
+        ],
+        [
+          "EF06MA07",
+          "Compreender, comparar e ordenar frações e frações equivalentes"
+        ],
+        [
+          "EF06MA08",
+          "Reconhecer relação entre frações e decimais e representá-los na reta numérica"
+        ],
+        [
+          "EF06MA09",
+          "Resolver e elaborar problemas que envolvam cálculo da fração de uma quantidade"
+        ],
+        [
+          "EF06MA10",
+          "Resolver e elaborar problemas de adição e subtração com frações"
+        ],
+        [
+          "EF06MA11",
+          "Resolver e elaborar problemas com adição, subtração, multiplicação, divisão e potenciação de decimais"
+        ],
+        [
+          "EF06MA12",
+          "Fazer estimativas e aproximações de números para múltiplos de potências de 10"
+        ],
+        [
+          "EF06MA13",
+          "Resolver e elaborar problemas que envolvam porcentagens (10%, 25%, 50%, 75%, 100%)"
+        ]
+      ],
+      "Álgebra": [
+        [
+          "EF06MA14",
+          "Reconhecer propriedades da igualdade matemática ao operar em ambos os membros"
+        ],
+        [
+          "EF06MA15",
+          "Resolver e elaborar problemas envolvendo partilha de uma quantidade em partes desiguais"
+        ]
+      ],
+      "Geometria": [
+        [
+          "EF06MA16",
+          "Associar pares ordenados de números a pontos do plano cartesiano (1º quadrante)"
+        ],
+        [
+          "EF06MA17",
+          "Quantificar e estabelecer relações entre vértices, faces e arestas de prismas e pirâmides"
+        ],
+        [
+          "EF06MA18",
+          "Reconhecer, nomear e comparar polígonos considerando lados, vértices e ângulos"
+        ],
+        [
+          "EF06MA19",
+          "Identificar características dos triângulos e classificá-los quanto a lados e ângulos"
+        ],
+        [
+          "EF06MA20",
+          "Identificar características dos quadriláteros, classificá-los e reconhecer inclusão de classes"
+        ],
+        [
+          "EF06MA21",
+          "Construir figuras planas semelhantes em situações de ampliação e redução em malhas"
+        ],
+        [
+          "EF06MA22",
+          "Utilizar instrumentos para construção de retas paralelas e perpendiculares"
+        ],
+        [
+          "EF06MA23",
+          "Construir algoritmo para resolução de situações passo a passo (retas e polígonos)"
+        ]
+      ],
+      "Grandezas e Medidas": [
+        [
+          "EF06MA24",
+          "Resolver e elaborar problemas envolvendo comprimento, massa, tempo, temperatura, área, capacidade e volume"
+        ],
+        [
+          "EF06MA25",
+          "Reconhecer abertura do ângulo como grandeza associada às figuras geométricas"
+        ],
+        [
+          "EF06MA26",
+          "Resolver problemas que envolvam a noção de ângulo em diferentes contextos"
+        ],
+        [
+          "EF06MA27",
+          "Determinar medidas de abertura de ângulos por meio de transferidor"
+        ],
+        [
+          "EF06MA28",
+          "Interpretar, descrever e desenhar plantas baixas simples e vistas aéreas"
+        ],
+        [
+          "EF06MA29",
+          "Analisar e descrever mudanças no perímetro e área de quadrados ao ampliar/reduzir lados"
+        ]
+      ],
+      "Probabilidade e Estatística": [
+        [
+          "EF06MA30",
+          "Calcular probabilidade de evento aleatório como razão entre casos favoráveis e possíveis"
+        ],
+        [
+          "EF06MA31",
+          "Identificar variáveis e frequências em tabelas e gráficos de colunas, barras ou linhas"
+        ],
+        [
+          "EF06MA32",
+          "Interpretar e resolver situações que envolvam dados em tabelas e gráficos"
+        ],
+        [
+          "EF06MA33",
+          "Planejar e coletar dados de pesquisa e construir tabelas e gráficos"
+        ],
+        [
+          "EF06MA34",
+          "Interpretar e desenvolver fluxogramas simples para representar algoritmos"
+        ]
+      ]
+    },
+    "7º Ano": {
+      "Números": [
+        [
+          "EF07MA01",
+          "Resolver e elaborar problemas com múltiplos e divisores (MMC e MDC)"
+        ],
+        [
+          "EF07MA02",
+          "Resolver e elaborar problemas envolvendo porcentagens (acréscimos e decréscimos simples)"
+        ],
+        [
+          "EF07MA03",
+          "Comparar e ordenar números inteiros e associá-los a pontos da reta numérica"
+        ],
+        [
+          "EF07MA04",
+          "Resolver e elaborar problemas envolvendo operações com números inteiros"
+        ],
+        [
+          "EF07MA05",
+          "Resolver um mesmo problema utilizando diferentes algoritmos"
+        ],
+        [
+          "EF07MA06",
+          "Reconhecer que resoluções de problemas têm a mesma estrutura e generalizar algoritmos"
+        ],
+        [
+          "EF07MA07",
+          "Representar por fluxograma os passos utilizados para resolver problemas"
+        ],
+        [
+          "EF07MA08",
+          "Comparar e ordenar frações associadas às ideias de partes de inteiros, razão e operador"
+        ],
+        [
+          "EF07MA09",
+          "Utilizar na resolução de problemas a associação entre razão e fração"
+        ],
+        [
+          "EF07MA10",
+          "Comparar e ordenar números racionais e associá-los a pontos da reta numérica"
+        ],
+        [
+          "EF07MA11",
+          "Compreender e utilizar multiplicação e divisão de números racionais"
+        ],
+        [
+          "EF07MA12",
+          "Resolver e elaborar problemas envolvendo operações com números racionais"
+        ]
+      ],
+      "Álgebra": [
+        [
+          "EF07MA13",
+          "Compreender a ideia de variável representada por letra ou símbolo"
+        ],
+        [
+          "EF07MA14",
+          "Classificar sequências em recursivas e não recursivas"
+        ],
+        [
+          "EF07MA15",
+          "Utilizar simbologia algébrica para expressar regularidades de sequências numéricas"
+        ],
+        [
+          "EF07MA16",
+          "Reconhecer se duas expressões algébricas são equivalentes"
+        ],
+        [
+          "EF07MA17",
+          "Resolver e elaborar problemas com variação de proporcionalidade direta e inversa"
+        ],
+        [
+          "EF07MA18",
+          "Resolver e elaborar problemas representáveis por equações polinomiais do 1º grau (ax + b = c)"
+        ]
+      ],
+      "Geometria": [
+        [
+          "EF07MA19",
+          "Realizar transformações de polígonos no plano cartesiano (multiplicação por inteiro)"
+        ],
+        [
+          "EF07MA20",
+          "Reconhecer e representar no plano cartesiano o simétrico de figuras em relação aos eixos e origem"
+        ],
+        [
+          "EF07MA21",
+          "Reconhecer e construir figuras obtidas por simetrias de translação, rotação e reflexão"
+        ],
+        [
+          "EF07MA22",
+          "Construir circunferências utilizando compasso e reconhecer como lugar geométrico"
+        ],
+        [
+          "EF07MA23",
+          "Verificar relações entre ângulos formados por retas paralelas cortadas por transversal"
+        ],
+        [
+          "EF07MA24",
+          "Construir triângulos, reconhecer condição de existência e soma dos ângulos internos (180°)"
+        ],
+        [
+          "EF07MA25",
+          "Reconhecer a rigidez geométrica dos triângulos e suas aplicações"
+        ],
+        [
+          "EF07MA26",
+          "Descrever por escrito e por fluxograma algoritmo para construção de triângulos"
+        ],
+        [
+          "EF07MA27",
+          "Calcular medidas de ângulos internos e externos de polígonos regulares"
+        ],
+        [
+          "EF07MA28",
+          "Descrever algoritmo para construção de polígonos regulares"
+        ]
+      ],
+      "Grandezas e Medidas": [
+        [
+          "EF07MA29",
+          "Resolver e elaborar problemas com medidas de grandezas e transformações de unidades"
+        ],
+        [
+          "EF07MA30",
+          "Resolver e elaborar problemas de cálculo de volume de blocos retangulares"
+        ],
+        [
+          "EF07MA31",
+          "Estabelecer expressões de cálculo de área de triângulos e quadriláteros"
+        ],
+        [
+          "EF07MA32",
+          "Resolver e elaborar problemas de cálculo de área de figuras planas por decomposição"
+        ],
+        [
+          "EF07MA33",
+          "Estabelecer o número Pi como razão entre comprimento e diâmetro da circunferência"
+        ]
+      ],
+      "Probabilidade e Estatística": [
+        [
+          "EF07MA34",
+          "Planejar e realizar experimentos aleatórios e estimar probabilidades"
+        ],
+        [
+          "EF07MA35",
+          "Compreender o significado de média estatística e calcular média e amplitude"
+        ],
+        [
+          "EF07MA36",
+          "Planejar e realizar pesquisa envolvendo tema da realidade social (amostra/censo)"
+        ],
+        [
+          "EF07MA37",
+          "Interpretar e analisar dados apresentados em gráfico de setores (pizza)"
+        ]
+      ]
+    },
+    "8º Ano": {
+      "Números": [
+        [
+          "EF08MA01",
+          "Efetuar cálculos com potências de expoentes inteiros e notação científica"
+        ],
+        [
+          "EF08MA02",
+          "Resolver e elaborar problemas usando relação entre potenciação e radiciação"
+        ],
+        [
+          "EF08MA03",
+          "Resolver e elaborar problemas de contagem usando o princípio multiplicativo"
+        ],
+        [
+          "EF08MA04",
+          "Resolver e elaborar problemas envolvendo cálculo de porcentagens (sucessivas)"
+        ],
+        [
+          "EF08MA05",
+          "Reconhecer e utilizar procedimentos para obtenção de fração geratriz de dízima periódica"
+        ]
+      ],
+      "Álgebra": [
+        [
+          "EF08MA06",
+          "Resolver e elaborar problemas envolvendo cálculo do valor numérico de expressões algébricas"
+        ],
+        [
+          "EF08MA07",
+          "Associar equação linear de 1º grau com duas incógnitas a uma reta no plano cartesiano"
+        ],
+        [
+          "EF08MA08",
+          "Resolver e elaborar problemas relacionados a sistemas de equações do 1º grau"
+        ],
+        [
+          "EF08MA09",
+          "Resolver e elaborar problemas representáveis por equações polinomiais do 2º grau (ax² = b)"
+        ],
+        [
+          "EF08MA10",
+          "Identificar regularidade de sequência numérica ou figural não recursiva"
+        ],
+        [
+          "EF08MA11",
+          "Identificar regularidade de sequência numérica recursiva e construir algoritmo"
+        ],
+        [
+          "EF08MA12",
+          "Identificar natureza da variação de duas grandezas (direta, inversa ou não proporcional)"
+        ],
+        [
+          "EF08MA13",
+          "Resolver e elaborar problemas envolvendo grandezas direta ou inversamente proporcionais"
+        ]
+      ],
+      "Geometria": [
+        [
+          "EF08MA14",
+          "Demonstrar propriedades de quadriláteros por meio da congruência de triângulos"
+        ],
+        [
+          "EF08MA15",
+          "Construir bissetriz, mediatriz, ângulos de 90°, 60°, 45° e 30° e polígonos regulares"
+        ],
+        [
+          "EF08MA16",
+          "Descrever algoritmo para construção de polígono regular conhecido o lado"
+        ],
+        [
+          "EF08MA17",
+          "Aplicar os conceitos de mediatriz e bissetriz como lugares geométricos"
+        ],
+        [
+          "EF08MA18",
+          "Reconhecer e construir figuras obtidas por composições de transformações geométricas"
+        ]
+      ],
+      "Grandezas e Medidas": [
+        [
+          "EF08MA19",
+          "Resolver e elaborar problemas envolvendo área de triângulos, quadriláteros e círculos"
+        ],
+        [
+          "EF08MA20",
+          "Reconhecer relação entre litro, decímetro cúbico e metro cúbico"
+        ],
+        [
+          "EF08MA21",
+          "Resolver e elaborar problemas envolvendo cálculo de volume de bloco retangular"
+        ]
+      ],
+      "Probabilidade e Estatística": [
+        [
+          "EF08MA22",
+          "Calcular probabilidade de eventos com base na construção do espaço amostral"
+        ],
+        [
+          "EF08MA23",
+          "Avaliar a adequação de diferentes tipos de gráficos para representar dados"
+        ],
+        [
+          "EF08MA24",
+          "Classificar frequências de variável contínua em classes"
+        ],
+        [
+          "EF08MA25",
+          "Obter valores de medidas de tendência central (média, moda e mediana) e amplitude"
+        ],
+        [
+          "EF08MA26",
+          "Selecionar razões para pesquisa amostral ou censitária"
+        ],
+        [
+          "EF08MA27",
+          "Planejar e executar pesquisa amostral e comunicar resultados em relatório"
+        ]
+      ]
+    },
+    "9º Ano": {
+      "Números": [
+        [
+          "EF09MA01",
+          "Reconhecer necessidade de números irracionais (segmentos incomensuráveis)"
+        ],
+        [
+          "EF09MA02",
+          "Reconhecer número irracional como real de representação decimal infinita não periódica"
+        ],
+        [
+          "EF09MA03",
+          "Efetuar cálculos com números reais, inclusive potências com expoentes fracionários"
+        ],
+        [
+          "EF09MA04",
+          "Resolver e elaborar problemas com números reais e notação científica"
+        ],
+        [
+          "EF09MA05",
+          "Resolver e elaborar problemas envolvendo porcentagens sucessivas, juros simples e compostos"
+        ]
+      ],
+      "Álgebra": [
+        [
+          "EF09MA06",
+          "Compreender funções como relações de dependência unívoca entre variáveis (gráficos/tabelas)"
+        ],
+        [
+          "EF09MA07",
+          "Resolver problemas envolvendo razão entre grandezas de espécies diferentes (velocidade, escala, densidade)"
+        ],
+        [
+          "EF09MA08",
+          "Resolver e elaborar problemas com relações de proporcionalidade direta e inversa"
+        ],
+        [
+          "EF09MA09",
+          "Compreender fatoração, produtos notáveis e resolução de equações polinomiais do 2º grau"
+        ]
+      ],
+      "Geometria": [
+        [
+          "EF09MA10",
+          "Demonstrar relações simples entre ângulos formados por retas paralelas e transversais"
+        ],
+        [
+          "EF09MA11",
+          "Resolver problemas estabelecendo relações entre arcos, ângulos centrais e inscritos"
+        ],
+        [
+          "EF09MA12",
+          "Reconhecer condições para semelhança de triângulos e Teorema de Tales"
+        ],
+        [
+          "EF09MA13",
+          "Demonstrar relações métricas do triângulo retângulo, inclusive o Teorema de Pitágoras"
+        ],
+        [
+          "EF09MA14",
+          "Resolver e elaborar problemas de aplicação do Teorema de Pitágoras e proporcionalidade"
+        ],
+        [
+          "EF09MA15",
+          "Descrever algoritmo para construção de polígono regular inscrito na circunferência"
+        ],
+        [
+          "EF09MA16",
+          "Determinar ponto médio e distância entre dois pontos no plano cartesiano"
+        ],
+        [
+          "EF09MA17",
+          "Reconhecer vistas ortogonais de figuras espaciais"
+        ]
+      ],
+      "Grandezas e Medidas": [
+        [
+          "EF09MA18",
+          "Reconhecer e empregar unidades para medidas muito grandes ou muito pequenas (informática, astronomia)"
+        ],
+        [
+          "EF09MA19",
+          "Resolver e elaborar problemas envolvendo volume de prismas e cilindros retos"
+        ]
+      ],
+      "Probabilidade e Estatística": [
+        [
+          "EF09MA20",
+          "Reconhecer em experimentos aleatórios eventos independentes e dependentes e calcular probabilidades"
+        ],
+        [
+          "EF09MA21",
+          "Analisar e identificar em gráficos elementos que podem induzir a erros de leitura"
+        ],
+        [
+          "EF09MA22",
+          "Escolher e construir gráfico mais adequado destacando média, moda e mediana"
+        ],
+        [
+          "EF09MA23",
+          "Planejar e executar pesquisa amostral envolvendo tema da realidade social"
+        ]
+      ]
+    }
+  },
+  "Ciências": {
+    "6º Ano": {
+      "Matéria e Energia": [
+        [
+          "EF06CI01",
+          "Classificar como homogênea ou heterogênea a mistura de dois ou mais materiais"
+        ],
+        [
+          "EF06CI02",
+          "Identificar evidências de transformações químicas a partir do resultado de misturas"
+        ],
+        [
+          "EF06CI03",
+          "Selecionar métodos mais adequados para a separação de diferentes sistemas heterogêneos"
+        ],
+        [
+          "EF06CI04",
+          "Associar a produção de medicamentos e materiais sintéticos ao desenvolvimento científico"
+        ]
+      ],
+      "Vida e Evolução": [
+        [
+          "EF06CI05",
+          "Explicar a organização básica das células e seu papel como unidade estrutural e funcional"
+        ],
+        [
+          "EF06CI06",
+          "Concluir que os seres vivos apresentam diferentes níveis de organização celular"
+        ],
+        [
+          "EF06CI07",
+          "Justificar o papel do sistema nervoso na coordenação das ações motoras e sensoriais"
+        ],
+        [
+          "EF06CI08",
+          "Explicar a importância da visão (captação e interpretação de imagens) e uso de lentes corretivas"
+        ],
+        [
+          "EF06CI09",
+          "Deduzir que a estrutura, sustentação e movimentação resultam da interação muscular, óssea e nervosa"
+        ],
+        [
+          "EF06CI10",
+          "Explicar como o funcionamento do sistema nervoso pode ser afetado por substâncias psicoativas"
+        ]
+      ],
+      "Terra e Universo": [
+        [
+          "EF06CI11",
+          "Identificar as diferentes camadas da Terra e suas principais características"
+        ],
+        [
+          "EF06CI12",
+          "Identificar diferentes tipos de rocha relacionando a formação de fósseis às rochas sedimentares"
+        ],
+        [
+          "EF06CI13",
+          "Selecionar argumentos e evidências que demonstrem a esfericidade da Terra"
+        ],
+        [
+          "EF06CI14",
+          "Inferir que mudanças na sombra ao longo do dia/ano evidenciam rotação e translação"
+        ]
+      ]
+    },
+    "7º Ano": {
+      "Matéria e Energia": [
+        [
+          "EF07CI01",
+          "Discutir aplicação de máquinas simples e propor soluções para tarefas cotidianas"
+        ],
+        [
+          "EF07CI02",
+          "Diferenciar temperatura, calor e sensação térmica em situações de equilíbrio termodinâmico"
+        ],
+        [
+          "EF07CI03",
+          "Utilizar o conhecimento das formas de propagação do calor para justificar materiais isolantes/condutores"
+        ],
+        [
+          "EF07CI04",
+          "Avaliar o papel do equilíbrio termodinâmico para manutenção da vida e máquinas térmicas"
+        ],
+        [
+          "EF07CI05",
+          "Discutir o uso de diferentes combustíveis e máquinas térmicas ao longo do tempo"
+        ],
+        [
+          "EF07CI06",
+          "Discutir e avaliar mudanças econômicas, culturais e sociais decorrentes de novas tecnologias"
+        ]
+      ],
+      "Vida e Evolução": [
+        [
+          "EF07CI07",
+          "Caracterizar os principais ecossistemas brasileiros (paisagem, clima, solo, flora, fauna)"
+        ],
+        [
+          "EF07CI08",
+          "Avaliar como impactos provocados por catástrofes naturais ou ação humana afetam populações"
+        ],
+        [
+          "EF07CI09",
+          "Interpretar condições de saúde da comunidade com base em indicadores e saneamento"
+        ],
+        [
+          "EF07CI10",
+          "Argumentar sobre a importância da vacinação para a saúde pública e erradicação de doenças"
+        ],
+        [
+          "EF07CI11",
+          "Analisar historicamente o uso da tecnologia, incluindo a digital, na área da saúde"
+        ]
+      ],
+      "Terra e Universo": [
+        [
+          "EF07CI12",
+          "Demonstrar que o ar é uma mistura de gases e identificar sua composição"
+        ],
+        [
+          "EF07CI13",
+          "Descrever o mecanismo natural do efeito estufa e seu papel fundamental para a vida na Terra"
+        ],
+        [
+          "EF07CI14",
+          "Justificar a importância da camada de ozônio para a vida na Terra"
+        ],
+        [
+          "EF07CI15",
+          "Interpretar fenômenos naturais (vulcões, terremotos, tsunamis) pela tectônica de placas"
+        ],
+        [
+          "EF07CI16",
+          "Justificar o formato das costas brasileira e africana com base na deriva dos continentes"
+        ]
+      ]
+    },
+    "8º Ano": {
+      "Matéria e Energia": [
+        [
+          "EF08CI01",
+          "Identificar e classificar diferentes fontes (renováveis e não renováveis) e tipos de energia"
+        ],
+        [
+          "EF08CI02",
+          "Construir circuitos elétricos com pilha, fios e lâmpada e compará-los a circuitos residenciais"
+        ],
+        [
+          "EF08CI03",
+          "Classificar equipamentos elétricos residenciais segundo o tipo de transformação de energia"
+        ],
+        [
+          "EF08CI04",
+          "Calcular o consumo de eletrodomésticos a partir da potência e tempo de uso (kWh)"
+        ],
+        [
+          "EF08CI05",
+          "Propor ações coletivas para otimizar o uso de energia elétrica e sustentabilidade"
+        ],
+        [
+          "EF08CI06",
+          "Discutir e avaliar usinas de geração de energia elétrica e impactos socioambientais"
+        ]
+      ],
+      "Vida e Evolução": [
+        [
+          "EF08CI07",
+          "Comparar diferentes processos reprodutivos em plantas e animais (sexuada e assexuada)"
+        ],
+        [
+          "EF08CI08",
+          "Analisar e explicar as transformações que ocorrem na puberdade (hormônios e sistema nervoso)"
+        ],
+        [
+          "EF08CI09",
+          "Comparar o modo de ação e a eficácia dos diversos métodos contraceptivos"
+        ],
+        [
+          "EF08CI10",
+          "Identificar sintomas, transmissão e prevenção das principais ISTs"
+        ],
+        [
+          "EF08CI11",
+          "Selecionar argumentos sobre múltiplas dimensões da sexualidade humana"
+        ]
+      ],
+      "Terra e Universo": [
+        [
+          "EF08CI12",
+          "Justificar a ocorrência das fases da Lua e dos eclipses por modelos Sol-Terra-Lua"
+        ],
+        [
+          "EF08CI13",
+          "Representar os movimentos de rotação e translação e a inclinação do eixo terrestre"
+        ],
+        [
+          "EF08CI14",
+          "Relacionar climas regionais aos padrões de circulação atmosférica e oceânica"
+        ],
+        [
+          "EF08CI15",
+          "Identificar as principais variáveis envolvidas na previsão do tempo"
+        ],
+        [
+          "EF08CI16",
+          "Discutir iniciativas que contribuam para restabelecer o equilíbrio ambiental e climático"
+        ]
+      ]
+    },
+    "9º Ano": {
+      "Matéria e Energia": [
+        [
+          "EF09CI01",
+          "Investigar mudanças de estado físico da matéria pelo modelo de constituição submicroscópica"
+        ],
+        [
+          "EF09CI02",
+          "Comparar quantidades de reagentes e produtos em transformações químicas (conservação de massa)"
+        ],
+        [
+          "EF09CI03",
+          "Identificar modelos que descrevem a estrutura da matéria (átomo) e sua evolução histórica"
+        ],
+        [
+          "EF09CI04",
+          "Planejar e executar experimentos evidenciando que cores de luz formam-se por cores primárias"
+        ],
+        [
+          "EF09CI05",
+          "Investigar mecanismos de transmissão e recepção de imagem e som (ondas eletromagnéticas)"
+        ],
+        [
+          "EF09CI06",
+          "Classificar radiações eletromagnéticas por frequência, fontes e aplicações"
+        ],
+        [
+          "EF09CI07",
+          "Discutir o papel do avanço tecnológico na aplicação das radiações na medicina diagnóstica"
+        ]
+      ],
+      "Vida e Evolução": [
+        [
+          "EF09CI08",
+          "Associar os gametas à transmissão das características hereditárias (genética)"
+        ],
+        [
+          "EF09CI09",
+          "Discutir as ideias de Mendel sobre hereditariedade e resolver problemas de cruzamentos"
+        ],
+        [
+          "EF09CI10",
+          "Comparar as ideias evolucionistas de Lamarck e Darwin sobre diversidade biológica"
+        ],
+        [
+          "EF09CI11",
+          "Discutir a evolução e a diversidade das espécies com base na seleção natural"
+        ],
+        [
+          "EF09CI12",
+          "Justificar a importância das unidades de conservação para a preservação da biodiversidade"
+        ],
+        [
+          "EF09CI13",
+          "Propor iniciativas individuais e coletivas para solução de problemas ambientais"
+        ]
+      ],
+      "Terra e Universo": [
+        [
+          "EF09CI14",
+          "Descrever a composição e a estrutura do Sistema Solar e sua localização na Via Láctea"
+        ],
+        [
+          "EF09CI15",
+          "Relacionar diferentes leituras do céu e explicações sobre a origem da Terra e do Sol"
+        ],
+        [
+          "EF09CI16",
+          "Selecionar argumentos sobre a viabilidade da sobrevivência humana fora da Terra"
+        ],
+        [
+          "EF09CI17",
+          "Analisar o ciclo evolutivo do Sol e de outras estrelas"
+        ]
+      ]
+    }
+  },
+  "História": {
+    "6º Ano": {
+      "História, Tempo e Fontes": [
+        [
+          "EF06HI01",
+          "Identificar diferentes formas de compreensão da noção de tempo e periodização histórica"
+        ],
+        [
+          "EF06HI02",
+          "Identificar a gênese da produção do saber histórico e o significado das fontes históricas"
+        ]
+      ],
+      "Pré-História e Povos Antigos": [
+        [
+          "EF06HI03",
+          "Identificar hipóteses científicas sobre o surgimento da espécie humana e dispersão"
+        ],
+        [
+          "EF06HI04",
+          "Conhecer as teorias sobre a origem do homem americano"
+        ],
+        [
+          "EF06HI05",
+          "Descrever modificações da natureza e da paisagem realizadas por diferentes povos"
+        ],
+        [
+          "EF06HI06",
+          "Identificar rotas de povoamento no território americano"
+        ],
+        [
+          "EF06HI07",
+          "Identificar aspectos e formas de registro das sociedades antigas na África, Oriente Médio e Américas"
+        ],
+        [
+          "EF06HI08",
+          "Identificar os espaços territoriais ocupados e aportes culturais de povos indígenas originários"
+        ]
+      ],
+      "Antiguidade Clássica e Idade Média": [
+        [
+          "EF06HI09",
+          "Discutir o conceito de Antiguidade Clássica e o alcance na cultura ocidental"
+        ],
+        [
+          "EF06HI10",
+          "Explicar a formação da Grécia Antiga (pólis, democracia e transformações políticas)"
+        ],
+        [
+          "EF06HI11",
+          "Caracterizar o processo de formação da Roma Antiga (Monarquia, República e Império)"
+        ],
+        [
+          "EF06HI12",
+          "Associar o conceito de cidadania a dinâmicas de inclusão e exclusão na Grécia e Roma"
+        ],
+        [
+          "EF06HI13",
+          "Conceituar 'império' no mundo antigo analisando equilíbrio e desequilíbrio entre partes"
+        ],
+        [
+          "EF06HI14",
+          "Identificar e analisar diferentes formas de contato e adaptação entre povos no período medieval"
+        ],
+        [
+          "EF06HI15",
+          "Descrever as dinâmicas de circulação de pessoas, produtos e culturas no Mediterrâneo"
+        ],
+        [
+          "EF06HI16",
+          "Caracterizar e comparar as dinâmicas de abastecimento e trabalho no mundo antigo e medieval"
+        ],
+        [
+          "EF06HI17",
+          "Diferenciar escravidão, servidão e trabalho livre no mundo antigo"
+        ],
+        [
+          "EF06HI18",
+          "Analisar o papel da religião cristã na cultura e organização social da Idade Média"
+        ],
+        [
+          "EF06HI19",
+          "Descrever e analisar os diferentes papéis sociais das mulheres no mundo antigo e medieval"
+        ]
+      ]
+    },
+    "7º Ano": {
+      "Mundo Moderno e Navegações": [
+        [
+          "EF07HI01",
+          "Explicar o significado de 'modernidade' e suas lógicas de inclusão e exclusão"
+        ],
+        [
+          "EF07HI02",
+          "Identificar conexões e interações entre sociedades do Novo Mundo, Europa, África e Ásia"
+        ],
+        [
+          "EF07HI03",
+          "Identificar aspectos e processos específicos das sociedades africanas e americanas antes dos europeus"
+        ],
+        [
+          "EF07HI04",
+          "Identificar principais características dos Humanismos e dos Renascimentos"
+        ],
+        [
+          "EF07HI05",
+          "Identificar e relacionar as vinculações entre reformas religiosas e processos culturais/políticos"
+        ],
+        [
+          "EF07HI06",
+          "Comparar as navegações no Atlântico e no Pacífico entre os séculos XIV e XVI"
+        ],
+        [
+          "EF07HI07",
+          "Descrever os processos de formação e consolidação das monarquias absolutistas"
+        ]
+      ],
+      "América e Brasil Colonial": [
+        [
+          "EF07HI08",
+          "Descrever as formas de organização das sociedades americanas no tempo da conquista"
+        ],
+        [
+          "EF07HI09",
+          "Analisar os diferentes impactos da conquista europeia sobre populações ameríndias"
+        ],
+        [
+          "EF07HI10",
+          "Analisar a organização histórica da sociedade colonial (engenhos, administração, mineração)"
+        ],
+        [
+          "EF07HI11",
+          "Analisar a formação histórico-geográfica do território da América portuguesa"
+        ],
+        [
+          "EF07HI12",
+          "Identificar a distribuição territorial da população brasileira em diferentes épocas"
+        ],
+        [
+          "EF07HI13",
+          "Caracterizar a ação dos europeus e suas lógicas mercantis visando o domínio mundial"
+        ],
+        [
+          "EF07HI14",
+          "Descrever as dinâmicas comerciais das sociedades americanas e africanas"
+        ],
+        [
+          "EF07HI15",
+          "Discutir o conceito de escravidão moderna e suas distinções em relação ao escravismo antigo"
+        ],
+        [
+          "EF07HI16",
+          "Analisar os mecanismos e dinâmicas de comércio de escravizados no Atlântico"
+        ],
+        [
+          "EF07HI17",
+          "Discutir as razões da passagem do mercantilismo para o capitalismo"
+        ]
+      ]
+    },
+    "8º Ano": {
+      "Iluminismo e Revoluções": [
+        [
+          "EF08HI01",
+          "Identificar os principais aspectos conceituais do Iluminismo e do liberalismo"
+        ],
+        [
+          "EF08HI02",
+          "Identificar as particularidades político-sociais da Inglaterra do século XVII (Revoluções Inglesas)"
+        ],
+        [
+          "EF08HI03",
+          "Analisar os impactos da Revolução Industrial na produção e circulação de povos e mercadorias"
+        ],
+        [
+          "EF08HI04",
+          "Identificar e relacionar os processos da Revolução Francesa e seus desdobramentos"
+        ],
+        [
+          "EF08HI05",
+          "Explicar os movimentos e rebeliões da América portuguesa (Inconfidência Mineira, Conjuração Baiana)"
+        ]
+      ],
+      "Independências nas Américas e Brasil Império": [
+        [
+          "EF08HI06",
+          "Aplicar conceitos de Estado, nação, território, governo e país nas Américas"
+        ],
+        [
+          "EF08HI07",
+          "Identificar e contextualizar as especificidades dos processos de independência nas Américas"
+        ],
+        [
+          "EF08HI08",
+          "Conhecer o ideário dos líderes dos movimentos independentistas (Bolívar, San Martín, etc.)"
+        ],
+        [
+          "EF08HI09",
+          "Conhecer características e principais pensadores do Pan-americanismo"
+        ],
+        [
+          "EF08HI10",
+          "Identificar a Revolução de São Domingo (Haiti) como evento singular"
+        ],
+        [
+          "EF08HI11",
+          "Identificar e explicar protagonismos de diferentes grupos nas independências americanas"
+        ],
+        [
+          "EF08HI12",
+          "Caracterizar a organização política e social no Brasil desde a chegada da Corte Portuguesa (1808)"
+        ],
+        [
+          "EF08HI13",
+          "Analisar o processo de independência em diferentes países latino-americanos"
+        ],
+        [
+          "EF08HI14",
+          "Discutir a noção da tutela dos grupos indígenas e a participação dos negros na sociedade imperial"
+        ],
+        [
+          "EF08HI15",
+          "Identificar e analisar o equilíbrio das forças no Brasil Império (Primeiro Reinado e Regências)"
+        ],
+        [
+          "EF08HI16",
+          "Identificar, comparar e analisar a diversidade política, social e regional nas rebeliões regenciais"
+        ],
+        [
+          "EF08HI17",
+          "Relacionar as transformações territoriais em razão de questões de fronteiras no Brasil"
+        ],
+        [
+          "EF08HI18",
+          "Identificar as questões internas e externas sobre a atuação do Brasil na Guerra do Paraguai"
+        ],
+        [
+          "EF08HI19",
+          "Formular questionamentos sobre o legado da escravidão nas Américas"
+        ],
+        [
+          "EF08HI20",
+          "Identificar e relacionar aspectos das estruturas sociais do Brasil com legados da escravidão"
+        ],
+        [
+          "EF08HI21",
+          "Identificar e analisar as políticas oficiais com relação ao indígena durante o Império"
+        ],
+        [
+          "EF08HI22",
+          "Discutir o papel das culturas letradas e não letradas no Brasil do século XIX"
+        ]
+      ],
+      "Imperialismo e Século XIX": [
+        [
+          "EF08HI23",
+          "Estabelecer relações causais entre ideologias raciais e o determinismo no século XIX"
+        ],
+        [
+          "EF08HI24",
+          "Reconhecer os principais produtos utilizados pelos europeus procedentes do continente africano"
+        ],
+        [
+          "EF08HI25",
+          "Caracterizar e contextualizar aspectos das relações entre os EUA e a América Latina"
+        ],
+        [
+          "EF08HI26",
+          "Identificar e contextualizar o protagonismo das populações locais na resistência ao imperialismo"
+        ],
+        [
+          "EF08HI27",
+          "Identificar as tensões e significados dos discursos civilizatórios na América Latina"
+        ]
+      ]
+    },
+    "9º Ano": {
+      "Brasil República (1889–1945)": [
+        [
+          "EF09HI01",
+          "Descrever e contextualizar os principais aspectos sociais, culturais, econômicos e políticos da República"
+        ],
+        [
+          "EF09HI02",
+          "Caracterizar e compreender os ciclos da história republicana (até 1954)"
+        ],
+        [
+          "EF09HI03",
+          "Identificar mecanismos de inserção dos negros na sociedade brasileira pós-abolição"
+        ],
+        [
+          "EF09HI04",
+          "Discutir a importância da participação da população negra na formação do Brasil"
+        ],
+        [
+          "EF09HI05",
+          "Identificar processos de urbanização, modernização e suas contradições na Primeira República"
+        ],
+        [
+          "EF09HI06",
+          "Identificar e discutir o papel do trabalhismo na Era Vargas e conquistas trabalhistas"
+        ],
+        [
+          "EF09HI07",
+          "Identificar e explicar demandas dos povos indígenas e afrodescendentes na República"
+        ],
+        [
+          "EF09HI08",
+          "Identificar transformações nas relações de trabalho, movimentos sociais e voto feminino"
+        ],
+        [
+          "EF09HI09",
+          "Relacionar as conquistas de direitos políticos, sociais e civis à atuação de movimentos sociais"
+        ]
+      ],
+      "Guerras Mundiais e Totalitarismos": [
+        [
+          "EF09HI10",
+          "Identificar e relacionar as dinâmicas do capitalismo e crises com a Primeira Guerra Mundial"
+        ],
+        [
+          "EF09HI11",
+          "Identificar as especificidades e desdobramentos mundiais da Revolução Russa"
+        ],
+        [
+          "EF09HI12",
+          "Analisar a crise capitalista de 1929 e seus desdobramentos globais"
+        ],
+        [
+          "EF09HI13",
+          "Descrever e contextualizar a emergência do fascismo e do nazismo e a Segunda Guerra Mundial"
+        ],
+        [
+          "EF09HI14",
+          "Caracterizar e discutir as dinâmicas do colonialismo no continente africano e asiático"
+        ],
+        [
+          "EF09HI15",
+          "Discutir as motivações que levaram à criação da ONU no pós-guerra"
+        ],
+        [
+          "EF09HI16",
+          "Relacionar a Carta dos Direitos Humanos ao processo de afirmação dos direitos fundamentais"
+        ]
+      ],
+      "Ditadura Militar, Redemocratização e Guerra Fria": [
+        [
+          "EF09HI17",
+          "Identificar e analisar processos sociais, econômicos e políticos do Brasil a partir de 1946"
+        ],
+        [
+          "EF09HI18",
+          "Descrever e analisar relações entre transformações urbanas e culturais (1946–1964)"
+        ],
+        [
+          "EF09HI19",
+          "Identificar e compreender o golpe de 1964 e a instauração da ditadura civil-militar"
+        ],
+        [
+          "EF09HI20",
+          "Discutir os processos de resistência e propostas de reorganização durante a ditadura"
+        ],
+        [
+          "EF09HI21",
+          "Identificar e relacionar as demandas indígenas e quilombolas na Constituição de 1988"
+        ],
+        [
+          "EF09HI22",
+          "Discutir o papel da mobilização da sociedade brasileira até a Constituição de 1988"
+        ],
+        [
+          "EF09HI23",
+          "Identificar direitos civis, políticos e sociais expressos na Constituição de 1988"
+        ],
+        [
+          "EF09HI24",
+          "Analisar as transformações políticas, econômicas e sociais no Brasil de 1989 aos dias atuais"
+        ],
+        [
+          "EF09HI25",
+          "Relacionar as transformações da sociedade brasileira aos protagonismos juvenis e digitais"
+        ],
+        [
+          "EF09HI26",
+          "Discutir e analisar as causas da violência contra populações marginalizadas"
+        ],
+        [
+          "EF09HI27",
+          "Relacionar aspectos das mudanças econômicas, culturais e sociais no Brasil pós-1950"
+        ],
+        [
+          "EF09HI28",
+          "Identificar e analisar aspectos da Guerra Fria, seus principais conflitos e tensões"
+        ],
+        [
+          "EF09HI29",
+          "Descrever e analisar experiências ditatoriais na América Latina"
+        ],
+        [
+          "EF09HI30",
+          "Comparar características dos regimes ditatoriais latino-americanos (censura, oposição)"
+        ],
+        [
+          "EF09HI31",
+          "Descrever e avaliar os processos de descolonização na África e na Ásia"
+        ],
+        [
+          "EF09HI32",
+          "Analisar mudanças e permanências associadas ao processo de globalização"
+        ],
+        [
+          "EF09HI33",
+          "Analisar as transformações nas relações políticas locais e globais geradas pelas tecnologias digitais"
+        ],
+        [
+          "EF09HI34",
+          "Discutir as motivações da adoção de diferentes políticas econômicas na América Latina"
+        ],
+        [
+          "EF09HI35",
+          "Analisar os aspectos relacionados ao fenômeno do terrorismo na contemporaneidade"
+        ],
+        [
+          "EF09HI36",
+          "Identificar e discutir diversidades identitárias e desafios contemporâneos"
+        ]
+      ]
+    }
+  },
+  "Geografia": {
+    "6º Ano": {
+      "Espaço, Natureza e Cartografia": [
+        [
+          "EF06GE01",
+          "Comparar modificações das paisagens nos lugares de vivência e usos sociais"
+        ],
+        [
+          "EF06GE02",
+          "Analisar modificações de paisagens por diferentes tipos de sociedade"
+        ],
+        [
+          "EF06GE03",
+          "Descrever os movimentos do planeta e sua relação com circulação atmosférica, clima e zonas térmicas"
+        ],
+        [
+          "EF06GE04",
+          "Descrever o ciclo da água comparando escoamento superficial urbano e rural"
+        ],
+        [
+          "EF06GE05",
+          "Relacionar padrões climáticos, tipos de solo, relevo e formações vegetais"
+        ],
+        [
+          "EF06GE06",
+          "Identificar características das paisagens transformadas pelo trabalho humano (agropecuária/indústria)"
+        ],
+        [
+          "EF06GE07",
+          "Explicar as mudanças na interação humana com a natureza a partir do surgimento das cidades"
+        ],
+        [
+          "EF06GE08",
+          "Medir distâncias na superfície pelas escalas gráficas e numéricas dos mapas"
+        ],
+        [
+          "EF06GE09",
+          "Elaborar modelos tridimensionais, blocos-diagramas e perfis topográficos"
+        ],
+        [
+          "EF06GE10",
+          "Explicar diferentes formas de uso do solo e apropriação dos recursos hídricos"
+        ],
+        [
+          "EF06GE11",
+          "Analisar distintas interações das sociedades com a natureza na distribuição da biodiversidade"
+        ],
+        [
+          "EF06GE12",
+          "Identificar o consumo dos recursos hídricos e o uso das principais bacias hidrográficas"
+        ],
+        [
+          "EF06GE13",
+          "Analisar consequências, vantagens e desvantagens das práticas humanas na dinâmica climática"
+        ]
+      ]
+    },
+    "7º Ano": {
+      "Território e Sociedade Brasileira": [
+        [
+          "EF07GE01",
+          "Avaliar ideias e estereótipos acerca das paisagens e formação territorial do Brasil"
+        ],
+        [
+          "EF07GE02",
+          "Analisar a influência dos fluxos econômicos e populacionais na formação socioeconômica brasileira"
+        ],
+        [
+          "EF07GE03",
+          "Selecionar argumentos sobre territorialidades dos povos indígenas e comunidades quilombolas"
+        ],
+        [
+          "EF07GE04",
+          "Analisar a distribuição territorial da população brasileira (diversidade étnico-cultural e renda)"
+        ],
+        [
+          "EF07GE05",
+          "Analisar fatos e situações representativas das alterações ocorridas no capitalismo e produção"
+        ],
+        [
+          "EF07GE06",
+          "Discutir em que medida a produção, circulação e consumo impactam o espaço brasileiro"
+        ],
+        [
+          "EF07GE07",
+          "Analisar a influência e o papel das redes de transporte e comunicação no Brasil"
+        ],
+        [
+          "EF07GE08",
+          "Estabelecer relações entre processos de industrialização e inovação tecnológica no Brasil"
+        ],
+        [
+          "EF07GE09",
+          "Interpretar e elaborar mapas temáticos e históricos (IBGE e dados socioeconômicos)"
+        ],
+        [
+          "EF07GE10",
+          "Elaborar e interpretar gráficos de barras, setores e histogramas sobre o Brasil"
+        ],
+        [
+          "EF07GE11",
+          "Caracterizar dinâmicas dos componentes físico-naturais e biodiversidade no território nacional"
+        ],
+        [
+          "EF07GE12",
+          "Comparar unidades de conservação existentes no município e em outras regiões brasileiras"
+        ]
+      ]
+    },
+    "8º Ano": {
+      "População, Geopolítica, América e África": [
+        [
+          "EF08GE01",
+          "Descrever rotas de dispersão da população humana e principais fluxos migratórios"
+        ],
+        [
+          "EF08GE02",
+          "Relacionar fatos e situações representativas da história das famílias com fluxos migratórios"
+        ],
+        [
+          "EF08GE03",
+          "Analisar aspectos representativos da dinâmica demográfica (pirâmide etária, natalidade, expectativa)"
+        ],
+        [
+          "EF08GE04",
+          "Compreender os fluxos de migração na América Latina (voluntários e forçados)"
+        ],
+        [
+          "EF08GE05",
+          "Aplicar conceitos de Estado, nação, território, governo e país na análise de conflitos"
+        ],
+        [
+          "EF08GE06",
+          "Analisar a atuação das organizações mundiais (ONU, OMC, FMI) nos processos de integração"
+        ],
+        [
+          "EF08GE07",
+          "Analisar impactos geoeconômicos, geoestratégicos e geopolíticos da ascensão dos EUA e China"
+        ],
+        [
+          "EF08GE08",
+          "Analisar a situação do Brasil e de outros países da América Latina e África na ordem pós-guerra"
+        ],
+        [
+          "EF08GE09",
+          "Analisar padrões econômicos mundiais de produção, distribuição e intercâmbio na América Latina"
+        ],
+        [
+          "EF08GE10",
+          "Distinguir e analisar conflitos e ações dos movimentos sociais brasileiros e latino-americanos"
+        ],
+        [
+          "EF08GE11",
+          "Analisar áreas de conflito e tensões nas regiões de fronteira da América Latina"
+        ],
+        [
+          "EF08GE12",
+          "Compreender objetivos e papel dos organismos de integração americana (Mercosul, OEA, etc.)"
+        ],
+        [
+          "EF08GE13",
+          "Analisar a influência do desenvolvimento científico e tecnológico na economia urbana e rural"
+        ],
+        [
+          "EF08GE14",
+          "Analisar os processos de desconcentração, descentralização e recentralização das atividades econômicas"
+        ],
+        [
+          "EF08GE15",
+          "Analisar a importância dos principais recursos hídricos da América Latina (Aquífero Guarani, etc.)"
+        ],
+        [
+          "EF08GE16",
+          "Analisar as principais problemáticas comuns às grandes cidades latino-americanas"
+        ],
+        [
+          "EF08GE17",
+          "Analisar a segregação socioespacial em ambientes urbanos da América Latina"
+        ],
+        [
+          "EF08GE18",
+          "Elaborar mapas ou representações cartográficas sobre América e África"
+        ],
+        [
+          "EF08GE19",
+          "Interpretar cartogramas, mapas esquemáticos e anamorfoses geográficas"
+        ],
+        [
+          "EF08GE20",
+          "Analisar características de países e grupos de países da América e da África (economia/população)"
+        ],
+        [
+          "EF08GE21",
+          "Analisar o papel ambiental e territorial da Antártica no contexto geopolítico"
+        ],
+        [
+          "EF08GE22",
+          "Identificar os principais recursos naturais dos países da América Latina"
+        ],
+        [
+          "EF08GE23",
+          "Identificar paisagens da América Latina e associá-las aos povos e culturas"
+        ],
+        [
+          "EF08GE24",
+          "Analisar principais características produtivas dos países latino-americanos"
+        ]
+      ]
+    },
+    "9º Ano": {
+      "Globalização, Europa, Ásia e Oceania": [
+        [
+          "EF09GE01",
+          "Analisar criticamente de que forma a hegemonia europeia foi exercida em várias regiões do planeta"
+        ],
+        [
+          "EF09GE02",
+          "Analisar a atuação das corporações internacionais e organizações econômicas mundiais"
+        ],
+        [
+          "EF09GE03",
+          "Identificar diferentes manifestações culturais de minorias étnicas como forma de compreender o mundo"
+        ],
+        [
+          "EF09GE04",
+          "Relacionar diferenças de paisagens aos modos de viver de diferentes povos na Europa, Ásia e Oceania"
+        ],
+        [
+          "EF09GE05",
+          "Analisar fatos e situações para compreender a integração mundial (globalização e mundialização)"
+        ],
+        [
+          "EF09GE06",
+          "Associar o critério de divisão do mundo em Ocidente e Oriente com o Sistema Colonial"
+        ],
+        [
+          "EF09GE07",
+          "Analisar os componentes físico-naturais da Eurásia e os determinantes histórico-geográficos"
+        ],
+        [
+          "EF09GE08",
+          "Analisar transformações territoriais considerando conflitos étnico-culturais, religiosos e geopolíticos"
+        ],
+        [
+          "EF09GE09",
+          "Analisar características de países e grupos de países europeus, asiáticos e da Oceania"
+        ],
+        [
+          "EF09GE10",
+          "Analisar impactos do processo de industrialização na produção e circulação na Europa, Ásia e Oceania"
+        ],
+        [
+          "EF09GE11",
+          "Relacionar mudanças técnicas e científicas decorrentes da industrialização e trabalho contemporâneo"
+        ],
+        [
+          "EF09GE12",
+          "Relacionar o processo de urbanização às transformações da produção agropecuária e desemprego"
+        ],
+        [
+          "EF09GE13",
+          "Analisar a importância da produção agropecuária na sociedade urbano-industrial"
+        ],
+        [
+          "EF09GE14",
+          "Elaborar e interpretar gráficos, tabelas e mapas temáticos sobre Europa, Ásia e Oceania"
+        ],
+        [
+          "EF09GE15",
+          "Comparar e classificar diferentes regiões do mundo com base em dados socioeconômicos"
+        ],
+        [
+          "EF09GE16",
+          "Identificar e comparar diferentes domínios morfoclimáticos da Europa, Ásia e Oceania"
+        ],
+        [
+          "EF09GE17",
+          "Explicar características físico-naturais e forma de ocupação na Europa, Ásia e Oceania"
+        ],
+        [
+          "EF09GE18",
+          "Identificar e analisar cadeias industriais e inovação no uso de recursos naturais e fontes de energia"
+        ]
+      ]
+    }
+  },
+  "Língua Inglesa": {
+    "6º Ano": {
+      "Oralidade e Leitura": [
+        [
+          "EF06LI01",
+          "Interagir em situações de intercâmbio oral demonstrando iniciativa para utilizar a língua inglesa"
+        ],
+        [
+          "EF06LI02",
+          "Coletar informações do grupo perguntando e respondendo sobre família, amigos, escola e comunidade"
+        ],
+        [
+          "EF06LI03",
+          "Solicitar esclarecimentos em língua inglesa sobre o que não entendeu e significado de palavras"
+        ],
+        [
+          "EF06LI04",
+          "Reconhecer, com apoio de palavras cognatas e pistas do contexto, o assunto de textos orais"
+        ],
+        [
+          "EF06LI05",
+          "Aplicar conhecimentos da língua inglesa para falar de si e de outras pessoas (interesses, rotina)"
+        ],
+        [
+          "EF06LI06",
+          "Planejar apresentação sobre família, comunidade e escola compartilhando oralmente"
+        ],
+        [
+          "EF06LI07",
+          "Formular hipóteses sobre a finalidade de um texto em língua inglesa com base em estrutura e contexto"
+        ],
+        [
+          "EF06LI08",
+          "Identificar o assunto de um texto reconhecendo organização textual e palavras cognatas"
+        ],
+        [
+          "EF06LI09",
+          "Localizar informações específicas em texto"
+        ],
+        [
+          "EF06LI10",
+          "Conhecer a organização de um dicionário bilíngue para construir repertório lexical"
+        ],
+        [
+          "EF06LI11",
+          "Explorar ambientes virtuais e aplicativos para construir repertório lexical em inglês"
+        ],
+        [
+          "EF06LI12",
+          "Interessar-se pelo texto lido compartilhando ideias sobre o que o texto informa/comunica"
+        ]
+      ],
+      "Escrita, Gramática e Dimensão Intercultural": [
+        [
+          "EF06LI13",
+          "Listar ideias para produção de textos considerando tema e assunto"
+        ],
+        [
+          "EF06LI14",
+          "Organizar ideias selecionando-as em função da estrutura e objetivo do texto"
+        ],
+        [
+          "EF06LI15",
+          "Produzir textos escritos em inglês (histórias em quadrinhos, cartazes, chats, blogs, agendas)"
+        ],
+        [
+          "EF06LI16",
+          "Construir repertório relativo às expressões usadas para convívio social e sala de aula"
+        ],
+        [
+          "EF06LI17",
+          "Construir repertório lexical relativo a temas familiares (escola, família, rotina, lazer, esportes)"
+        ],
+        [
+          "EF06LI18",
+          "Reconhecer semelhanças e diferenças na pronúncia de palavras da língua inglesa e portuguesa"
+        ],
+        [
+          "EF06LI19",
+          "Utilizar o presente do indicativo (Simple Present) para identificar pessoas (verb to be) e rotinas"
+        ],
+        [
+          "EF06LI20",
+          "Utilizar o presente contínuo (Present Continuous) para descrever ações em progresso"
+        ],
+        [
+          "EF06LI21",
+          "Reconhecer o uso do imperativo em enunciados de atividades, comandos e instruções"
+        ],
+        [
+          "EF06LI22",
+          "Descrever relações por meio do uso de apóstrofo (') + s (caso genitivo)"
+        ],
+        [
+          "EF06LI23",
+          "Empregar de forma inteligível os adjetivos possessivos (my, your, his, her, etc.)"
+        ],
+        [
+          "EF06LI24",
+          "Investigar o alcance da língua inglesa no mundo como língua materna e/ou oficial"
+        ],
+        [
+          "EF06LI25",
+          "Identificar a presença da língua inglesa na sociedade brasileira e seu significado"
+        ],
+        [
+          "EF06LI26",
+          "Avaliar, problematizando elementos/produtos culturais de países de língua inglesa"
+        ]
+      ]
+    },
+    "7º Ano": {
+      "Oralidade e Leitura": [
+        [
+          "EF07LI01",
+          "Interagir em situações de intercâmbio oral para realizar atividades em sala de aula"
+        ],
+        [
+          "EF07LI02",
+          "Entrevistar colegas para conhecer histórias de vida"
+        ],
+        [
+          "EF07LI03",
+          "Mobilizar conhecimentos prévios para compreender texto oral"
+        ],
+        [
+          "EF07LI04",
+          "Identificar contexto, finalidade, assunto e interlocutores em textos orais"
+        ],
+        [
+          "EF07LI05",
+          "Compor em língua inglesa narrativas orais sobre fatos, acontecimentos e personalidades do passado"
+        ],
+        [
+          "EF07LI06",
+          "Antecipar o sentido global de textos em língua inglesa por inferências (leitura rápida)"
+        ],
+        [
+          "EF07LI07",
+          "Identificar a(s) informação(ões)-chave de partes de um texto em língua inglesa (parágrafos)"
+        ],
+        [
+          "EF07LI08",
+          "Relacionar as partes de um texto (parágrafos) para construir seu sentido global"
+        ],
+        [
+          "EF07LI09",
+          "Selecionar em um texto a informação desejada como objetivo de leitura"
+        ],
+        [
+          "EF07LI10",
+          "Escolher em ambientes virtuais textos em inglês de fontes confiáveis para estudos/pesquisas"
+        ],
+        [
+          "EF07LI11",
+          "Participar de troca de opiniões e informações sobre textos lidos"
+        ]
+      ],
+      "Escrita, Gramática e Dimensão Intercultural": [
+        [
+          "EF07LI12",
+          "Planejar a escrita de textos em função do contexto (público, finalidade, layout e suporte)"
+        ],
+        [
+          "EF07LI13",
+          "Organizar texto em unidades de sentido dividindo-o em parágrafos ou tópicos"
+        ],
+        [
+          "EF07LI14",
+          "Produzir textos diversos sobre fatos, acontecimentos e personalidades do passado (biografias, timelines)"
+        ],
+        [
+          "EF07LI15",
+          "Construir repertório lexical relativo a verbos regulares e irregulares (passado), preposições e conectores"
+        ],
+        [
+          "EF07LI16",
+          "Reconhecer a pronúncia de verbos regulares no passado (-ed)"
+        ],
+        [
+          "EF07LI17",
+          "Explorar o caráter polissêmico de palavras de acordo com o contexto de uso"
+        ],
+        [
+          "EF07LI18",
+          "Utilizar o passado simples e o passado contínuo para produzir textos orais e escritos"
+        ],
+        [
+          "EF07LI19",
+          "Discriminar sujeito de objeto utilizando pronomes a eles relacionados (subject/object pronouns)"
+        ],
+        [
+          "EF07LI20",
+          "Empregar de forma inteligível o verbo modal can para descrever habilidades no presente e passado"
+        ],
+        [
+          "EF07LI21",
+          "Analisar o alcance da língua inglesa e seus contextos de uso no mundo globalizado"
+        ],
+        [
+          "EF07LI22",
+          "Explorar modos de falar em língua inglesa refutando preconceitos e reconhecendo variação linguística"
+        ],
+        [
+          "EF07LI23",
+          "Reconhecer a variação linguística como manifestação de formas de pensar e expressar o mundo"
+        ]
+      ]
+    },
+    "8º Ano": {
+      "Oralidade e Leitura": [
+        [
+          "EF08LI01",
+          "Fazer uso da língua inglesa para resolver mal-entendidos, emitir opiniões e esclarecer informações"
+        ],
+        [
+          "EF08LI02",
+          "Explorar o uso de recursos linguísticos (frases incompletas, hesitações) e paralinguísticos"
+        ],
+        [
+          "EF08LI03",
+          "Construir o sentido global de textos orais relacionando partes, assunto principal e informações"
+        ],
+        [
+          "EF08LI04",
+          "Utilizar recursos e repertório linguísticos apropriados para informar/comunicar/falar do futuro"
+        ],
+        [
+          "EF08LI05",
+          "Inferir informações e relações que não aparecem de modo explícito no texto"
+        ],
+        [
+          "EF08LI06",
+          "Apreciar textos narrativos em língua inglesa (contos, romances, entre outros)"
+        ],
+        [
+          "EF08LI07",
+          "Explorar ambientes virtuais e/ou aplicativos para acessar e usufruir do patrimônio artístico literário"
+        ],
+        [
+          "EF08LI08",
+          "Analisar criticamente o conteúdo de textos comparando diferentes perspectivas"
+        ]
+      ],
+      "Escrita, Gramática e Dimensão Intercultural": [
+        [
+          "EF08LI09",
+          "Avaliar a própria produção escrita e a de colegas com base no contexto de comunicação"
+        ],
+        [
+          "EF08LI10",
+          "Reconstruir o texto com cortes, acréscimos, reformulações e correções"
+        ],
+        [
+          "EF08LI11",
+          "Produzir textos (comentários, relatos pessoais, mensagens, infográficos, blogs) sobre sonhos e projetos"
+        ],
+        [
+          "EF08LI12",
+          "Construir repertório lexical relativo a planos, previsões e expectativas para o futuro"
+        ],
+        [
+          "EF08LI13",
+          "Reconhecer sufixos e prefixos comuns utilizados na formação de palavras em inglês"
+        ],
+        [
+          "EF08LI14",
+          "Utilizar formas verbais do futuro (will e going to) para descrever planos, expectativas e previsões"
+        ],
+        [
+          "EF08LI15",
+          "Utilizar de modo inteligível as formas comparativas e superlativas de adjetivos"
+        ],
+        [
+          "EF08LI16",
+          "Utilizar corretamente some, any, many, much (quantificadores)"
+        ],
+        [
+          "EF08LI17",
+          "Empregar de modo inteligível os pronomes relativos (who, which, that, whose)"
+        ],
+        [
+          "EF08LI18",
+          "Construir repertório cultural por meio do contato com manifestações artístico-culturais em inglês"
+        ],
+        [
+          "EF08LI19",
+          "Investigar de que forma expressões, gestos e comportamentos são interpretados em diferentes culturas"
+        ],
+        [
+          "EF08LI20",
+          "Examinar fatores que podem impedir o entendimento entre pessoas de culturas diferentes"
+        ]
+      ]
+    },
+    "9º Ano": {
+      "Oralidade e Leitura": [
+        [
+          "EF09LI01",
+          "Fazer uso da língua inglesa para expor pontos de vista, argumentos e contra-argumentos"
+        ],
+        [
+          "EF09LI02",
+          "Compilar as ideias-chave de textos por meio de tomada de notas"
+        ],
+        [
+          "EF09LI03",
+          "Analisar posicionamentos defendidos e refutados em textos orais sobre temas de interesse social"
+        ],
+        [
+          "EF09LI04",
+          "Expor resultados de pesquisa ou estudo com apoio de recursos (notas, gráficos, tabelas)"
+        ],
+        [
+          "EF09LI05",
+          "Identificar recursos de persuasão (escolha de palavras, cores, imagens) em textos publicitários"
+        ],
+        [
+          "EF09LI06",
+          "Distinguir fatos de opiniões em textos argumentativos da esfera jornalística"
+        ],
+        [
+          "EF09LI07",
+          "Identificar argumentos principais e evidências/exemplos que os sustentam"
+        ],
+        [
+          "EF09LI08",
+          "Explorar ambientes virtuais de informação e socialização analisando qualidade e validade"
+        ],
+        [
+          "EF09LI09",
+          "Compartilhar com os colegas a leitura dos textos escritos pelo grupo valorizando diferentes opiniões"
+        ]
+      ],
+      "Escrita, Gramática e Dimensão Intercultural": [
+        [
+          "EF09LI10",
+          "Propor potenciais argumentos para expor e defender ponto de vista em texto escrito"
+        ],
+        [
+          "EF09LI11",
+          "Utilizar recursos verbais e não verbais para construção da persuasão em textos publicitários"
+        ],
+        [
+          "EF09LI12",
+          "Produzir textos (infográficos, fóruns de discussão, fotorreportagens, campanhas, sinopses)"
+        ],
+        [
+          "EF09LI13",
+          "Reconhecer nos novos gêneros digitais novas formas de escrita (abreviações, emoticons)"
+        ],
+        [
+          "EF09LI14",
+          "Utilizar conectores indicadores de adição, condição, oposição, contraste, conclusão e síntese"
+        ],
+        [
+          "EF09LI15",
+          "Empregar de modo inteligível as formas verbais em orações condicionais dos tipos 1 e 2 (If-clauses)"
+        ],
+        [
+          "EF09LI16",
+          "Empregar os verbos should, must, have to, may e might para indicar recomendação/obrigação/probabilidade"
+        ],
+        [
+          "EF09LI17",
+          "Debater sobre a expansão da língua inglesa pelo mundo em função do processo de colonização"
+        ],
+        [
+          "EF09LI18",
+          "Analisar a importância da língua inglesa para o desenvolvimento das ciências, economia e política"
+        ],
+        [
+          "EF09LI19",
+          "Discutir a comunicação intercultural por meio da língua inglesa como mecanismo de valorização pessoal"
+        ]
+      ]
+    }
+  },
+  "Arte": {
+    "6º Ano": {
+      "Artes Visuais": [
+        [
+          "EF69AR01",
+          "Pesquisar, apreciar e analisar formas distintas das artes visuais tradicionais e contemporâneas"
+        ],
+        [
+          "EF69AR02",
+          "Pesquisar e analisar diferentes estilos visuais contextualizando-os no tempo e espaço"
+        ],
+        [
+          "EF69AR03",
+          "Analisar situações nas quais as linguagens das artes visuais se integram às linguagens audiovisuais e gráficas"
+        ],
+        [
+          "EF69AR04",
+          "Analisar os elementos constitutivos das artes visuais (ponto, linha, forma, direção, cor, tom, escala, dimensão)"
+        ],
+        [
+          "EF69AR05",
+          "Experimentar e analisar diferentes formas de expressão artística (desenho, pintura, colagem, quadrinhos, fotografia)"
+        ],
+        [
+          "EF69AR06",
+          "Desenvolver processos de criação em artes visuais com base em temas ou interesses artísticos"
+        ],
+        [
+          "EF69AR07",
+          "Dialogar com princípios conceituais, proposições temáticas e repertórios imagéticos"
+        ],
+        [
+          "EF69AR08",
+          "Diferenciar as categorias de artista, artesão, produtor cultural, curador e designer"
+        ]
+      ],
+      "Dança": [
+        [
+          "EF69AR09",
+          "Pesquisar e analisar diferentes formas de expressão, representação e encenação da dança"
+        ],
+        [
+          "EF69AR10",
+          "Explorar elementos constitutivos do movimento cotidiano e do movimento dançado"
+        ],
+        [
+          "EF69AR11",
+          "Experimentar e analisar os fatores de movimento (tempo, peso, fluência e espaço)"
+        ],
+        [
+          "EF69AR12",
+          "Investigar e experimentar procedimentos de improvisação e criação do movimento"
+        ],
+        [
+          "EF69AR13",
+          "Investigar brincadeiras, jogos, danças coletivas e outras práticas de dança de diferentes matrizes"
+        ],
+        [
+          "EF69AR14",
+          "Analisar e experimentar diferentes elementos (figurino, iluminação, cenário, trilha) na dança"
+        ],
+        [
+          "EF69AR15",
+          "Discutir as experiências pessoais e coletivas em dança vivenciadas na escola e em outros contextos"
+        ]
+      ],
+      "Música": [
+        [
+          "EF69AR16",
+          "Analisar criticamente usos e funções da música em seus contextos de produção e circulação"
+        ],
+        [
+          "EF69AR17",
+          "Explorar e analisar meios e equipamentos culturais de circulação da música e conhecimento musical"
+        ],
+        [
+          "EF69AR18",
+          "Reconhecer e apreciar o papel de músicos e grupos brasileiros e estrangeiros na música"
+        ],
+        [
+          "EF69AR19",
+          "Identificar e analisar diferentes estilos musicais contextualizando-os no tempo e espaço"
+        ],
+        [
+          "EF69AR20",
+          "Explorar e analisar elementos constitutivos da música (altura, intensidade, timbre, melodia, ritmo)"
+        ],
+        [
+          "EF69AR21",
+          "Explorar e analisar fontes e materiais sonoros em práticas de composição e execução musical"
+        ],
+        [
+          "EF69AR22",
+          "Explorar e identificar diferentes formas de registro musical (notação tradicional, partituras criativas)"
+        ],
+        [
+          "EF69AR23",
+          "Explorar e criar improvisações, composições, arranjos, jingles e trilhas sonoras"
+        ]
+      ],
+      "Teatro": [
+        [
+          "EF69AR24",
+          "Reconhecer e apreciar artistas e grupos de teatro brasileiros e estrangeiros de diferentes épocas"
+        ],
+        [
+          "EF69AR25",
+          "Identificar e analisar diferentes estilos cênicos contextualizando-os no tempo e espaço"
+        ],
+        [
+          "EF69AR26",
+          "Explorar diferentes elementos envolvidos na composição dos acontecimentos cênicos"
+        ],
+        [
+          "EF69AR27",
+          "Pesquisar e criar formas de dramaturgias e espaços cênicos para o acontecimento teatral"
+        ],
+        [
+          "EF69AR28",
+          "Investigar e experimentar diferentes funções teatrais e discutir limites e desafios do trabalho coletivo"
+        ],
+        [
+          "EF69AR29",
+          "Experimentar a gestualidade e construções corporais e vocais de maneira imaginativa"
+        ],
+        [
+          "EF69AR30",
+          "Compor improvisações e acontecimentos cênicos com base em textos dramáticos ou estímulos"
+        ]
+      ],
+      "Artes Integradas": [
+        [
+          "EF69AR31",
+          "Relacionar as práticas artísticas às diferentes dimensões da vida social, cultural, política e histórica"
+        ],
+        [
+          "EF69AR32",
+          "Analisar e explorar em projetos temáticos as relações processuais entre diversas linguagens artísticas"
+        ],
+        [
+          "EF69AR33",
+          "Analisar aspectos históricos, sociais e políticos da produção artística problematizando narrativas"
+        ],
+        [
+          "EF69AR34",
+          "Analisar e valorizar o patrimônio cultural, material e imaterial, de culturas diversas"
+        ],
+        [
+          "EF69AR35",
+          "Identificar e manipular diferentes tecnologias e recursos digitais para acessar, apreciar e produzir arte"
+        ]
+      ]
+    },
+    "7º Ano": {
+      "Artes Visuais": [
+        [
+          "EF69AR01",
+          "Pesquisar, apreciar e analisar formas distintas das artes visuais tradicionais e contemporâneas"
+        ],
+        [
+          "EF69AR02",
+          "Pesquisar e analisar diferentes estilos visuais contextualizando-os no tempo e espaço"
+        ],
+        [
+          "EF69AR03",
+          "Analisar situações nas quais as linguagens das artes visuais se integram às linguagens audiovisuais e gráficas"
+        ],
+        [
+          "EF69AR04",
+          "Analisar os elementos constitutivos das artes visuais (ponto, linha, forma, direção, cor, tom, escala, dimensão)"
+        ],
+        [
+          "EF69AR05",
+          "Experimentar e analisar diferentes formas de expressão artística (desenho, pintura, colagem, quadrinhos, fotografia)"
+        ],
+        [
+          "EF69AR06",
+          "Desenvolver processos de criação em artes visuais com base em temas ou interesses artísticos"
+        ],
+        [
+          "EF69AR07",
+          "Dialogar com princípios conceituais, proposições temáticas e repertórios imagéticos"
+        ],
+        [
+          "EF69AR08",
+          "Diferenciar as categorias de artista, artesão, produtor cultural, curador e designer"
+        ]
+      ],
+      "Dança": [
+        [
+          "EF69AR09",
+          "Pesquisar e analisar diferentes formas de expressão, representação e encenação da dança"
+        ],
+        [
+          "EF69AR10",
+          "Explorar elementos constitutivos do movimento cotidiano e do movimento dançado"
+        ],
+        [
+          "EF69AR11",
+          "Experimentar e analisar os fatores de movimento (tempo, peso, fluência e espaço)"
+        ],
+        [
+          "EF69AR12",
+          "Investigar e experimentar procedimentos de improvisação e criação do movimento"
+        ],
+        [
+          "EF69AR13",
+          "Investigar brincadeiras, jogos, danças coletivas e outras práticas de dança de diferentes matrizes"
+        ],
+        [
+          "EF69AR14",
+          "Analisar e experimentar diferentes elementos (figurino, iluminação, cenário, trilha) na dança"
+        ],
+        [
+          "EF69AR15",
+          "Discutir as experiências pessoais e coletivas em dança vivenciadas na escola e em outros contextos"
+        ]
+      ],
+      "Música": [
+        [
+          "EF69AR16",
+          "Analisar criticamente usos e funções da música em seus contextos de produção e circulação"
+        ],
+        [
+          "EF69AR17",
+          "Explorar e analisar meios e equipamentos culturais de circulação da música e conhecimento musical"
+        ],
+        [
+          "EF69AR18",
+          "Reconhecer e apreciar o papel de músicos e grupos brasileiros e estrangeiros na música"
+        ],
+        [
+          "EF69AR19",
+          "Identificar e analisar diferentes estilos musicais contextualizando-os no tempo e espaço"
+        ],
+        [
+          "EF69AR20",
+          "Explorar e analisar elementos constitutivos da música (altura, intensidade, timbre, melodia, ritmo)"
+        ],
+        [
+          "EF69AR21",
+          "Explorar e analisar fontes e materiais sonoros em práticas de composição e execução musical"
+        ],
+        [
+          "EF69AR22",
+          "Explorar e identificar diferentes formas de registro musical (notação tradicional, partituras criativas)"
+        ],
+        [
+          "EF69AR23",
+          "Explorar e criar improvisações, composições, arranjos, jingles e trilhas sonoras"
+        ]
+      ],
+      "Teatro": [
+        [
+          "EF69AR24",
+          "Reconhecer e apreciar artistas e grupos de teatro brasileiros e estrangeiros de diferentes épocas"
+        ],
+        [
+          "EF69AR25",
+          "Identificar e analisar diferentes estilos cênicos contextualizando-os no tempo e espaço"
+        ],
+        [
+          "EF69AR26",
+          "Explorar diferentes elementos envolvidos na composição dos acontecimentos cênicos"
+        ],
+        [
+          "EF69AR27",
+          "Pesquisar e criar formas de dramaturgias e espaços cênicos para o acontecimento teatral"
+        ],
+        [
+          "EF69AR28",
+          "Investigar e experimentar diferentes funções teatrais e discutir limites e desafios do trabalho coletivo"
+        ],
+        [
+          "EF69AR29",
+          "Experimentar a gestualidade e construções corporais e vocais de maneira imaginativa"
+        ],
+        [
+          "EF69AR30",
+          "Compor improvisações e acontecimentos cênicos com base em textos dramáticos ou estímulos"
+        ]
+      ],
+      "Artes Integradas": [
+        [
+          "EF69AR31",
+          "Relacionar as práticas artísticas às diferentes dimensões da vida social, cultural, política e histórica"
+        ],
+        [
+          "EF69AR32",
+          "Analisar e explorar em projetos temáticos as relações processuais entre diversas linguagens artísticas"
+        ],
+        [
+          "EF69AR33",
+          "Analisar aspectos históricos, sociais e políticos da produção artística problematizando narrativas"
+        ],
+        [
+          "EF69AR34",
+          "Analisar e valorizar o patrimônio cultural, material e imaterial, de culturas diversas"
+        ],
+        [
+          "EF69AR35",
+          "Identificar e manipular diferentes tecnologias e recursos digitais para acessar, apreciar e produzir arte"
+        ]
+      ]
+    },
+    "8º Ano": {
+      "Artes Visuais": [
+        [
+          "EF69AR01",
+          "Pesquisar, apreciar e analisar formas distintas das artes visuais tradicionais e contemporâneas"
+        ],
+        [
+          "EF69AR02",
+          "Pesquisar e analisar diferentes estilos visuais contextualizando-os no tempo e espaço"
+        ],
+        [
+          "EF69AR03",
+          "Analisar situações nas quais as linguagens das artes visuais se integram às linguagens audiovisuais e gráficas"
+        ],
+        [
+          "EF69AR04",
+          "Analisar os elementos constitutivos das artes visuais (ponto, linha, forma, direção, cor, tom, escala, dimensão)"
+        ],
+        [
+          "EF69AR05",
+          "Experimentar e analisar diferentes formas de expressão artística (desenho, pintura, colagem, quadrinhos, fotografia)"
+        ],
+        [
+          "EF69AR06",
+          "Desenvolver processos de criação em artes visuais com base em temas ou interesses artísticos"
+        ],
+        [
+          "EF69AR07",
+          "Dialogar com princípios conceituais, proposições temáticas e repertórios imagéticos"
+        ],
+        [
+          "EF69AR08",
+          "Diferenciar as categorias de artista, artesão, produtor cultural, curador e designer"
+        ]
+      ],
+      "Dança": [
+        [
+          "EF69AR09",
+          "Pesquisar e analisar diferentes formas de expressão, representação e encenação da dança"
+        ],
+        [
+          "EF69AR10",
+          "Explorar elementos constitutivos do movimento cotidiano e do movimento dançado"
+        ],
+        [
+          "EF69AR11",
+          "Experimentar e analisar os fatores de movimento (tempo, peso, fluência e espaço)"
+        ],
+        [
+          "EF69AR12",
+          "Investigar e experimentar procedimentos de improvisação e criação do movimento"
+        ],
+        [
+          "EF69AR13",
+          "Investigar brincadeiras, jogos, danças coletivas e outras práticas de dança de diferentes matrizes"
+        ],
+        [
+          "EF69AR14",
+          "Analisar e experimentar diferentes elementos (figurino, iluminação, cenário, trilha) na dança"
+        ],
+        [
+          "EF69AR15",
+          "Discutir as experiências pessoais e coletivas em dança vivenciadas na escola e em outros contextos"
+        ]
+      ],
+      "Música": [
+        [
+          "EF69AR16",
+          "Analisar criticamente usos e funções da música em seus contextos de produção e circulação"
+        ],
+        [
+          "EF69AR17",
+          "Explorar e analisar meios e equipamentos culturais de circulação da música e conhecimento musical"
+        ],
+        [
+          "EF69AR18",
+          "Reconhecer e apreciar o papel de músicos e grupos brasileiros e estrangeiros na música"
+        ],
+        [
+          "EF69AR19",
+          "Identificar e analisar diferentes estilos musicais contextualizando-os no tempo e espaço"
+        ],
+        [
+          "EF69AR20",
+          "Explorar e analisar elementos constitutivos da música (altura, intensidade, timbre, melodia, ritmo)"
+        ],
+        [
+          "EF69AR21",
+          "Explorar e analisar fontes e materiais sonoros em práticas de composição e execução musical"
+        ],
+        [
+          "EF69AR22",
+          "Explorar e identificar diferentes formas de registro musical (notação tradicional, partituras criativas)"
+        ],
+        [
+          "EF69AR23",
+          "Explorar e criar improvisações, composições, arranjos, jingles e trilhas sonoras"
+        ]
+      ],
+      "Teatro": [
+        [
+          "EF69AR24",
+          "Reconhecer e apreciar artistas e grupos de teatro brasileiros e estrangeiros de diferentes épocas"
+        ],
+        [
+          "EF69AR25",
+          "Identificar e analisar diferentes estilos cênicos contextualizando-os no tempo e espaço"
+        ],
+        [
+          "EF69AR26",
+          "Explorar diferentes elementos envolvidos na composição dos acontecimentos cênicos"
+        ],
+        [
+          "EF69AR27",
+          "Pesquisar e criar formas de dramaturgias e espaços cênicos para o acontecimento teatral"
+        ],
+        [
+          "EF69AR28",
+          "Investigar e experimentar diferentes funções teatrais e discutir limites e desafios do trabalho coletivo"
+        ],
+        [
+          "EF69AR29",
+          "Experimentar a gestualidade e construções corporais e vocais de maneira imaginativa"
+        ],
+        [
+          "EF69AR30",
+          "Compor improvisações e acontecimentos cênicos com base em textos dramáticos ou estímulos"
+        ]
+      ],
+      "Artes Integradas": [
+        [
+          "EF69AR31",
+          "Relacionar as práticas artísticas às diferentes dimensões da vida social, cultural, política e histórica"
+        ],
+        [
+          "EF69AR32",
+          "Analisar e explorar em projetos temáticos as relações processuais entre diversas linguagens artísticas"
+        ],
+        [
+          "EF69AR33",
+          "Analisar aspectos históricos, sociais e políticos da produção artística problematizando narrativas"
+        ],
+        [
+          "EF69AR34",
+          "Analisar e valorizar o patrimônio cultural, material e imaterial, de culturas diversas"
+        ],
+        [
+          "EF69AR35",
+          "Identificar e manipular diferentes tecnologias e recursos digitais para acessar, apreciar e produzir arte"
+        ]
+      ]
+    },
+    "9º Ano": {
+      "Artes Visuais": [
+        [
+          "EF69AR01",
+          "Pesquisar, apreciar e analisar formas distintas das artes visuais tradicionais e contemporâneas"
+        ],
+        [
+          "EF69AR02",
+          "Pesquisar e analisar diferentes estilos visuais contextualizando-os no tempo e espaço"
+        ],
+        [
+          "EF69AR03",
+          "Analisar situações nas quais as linguagens das artes visuais se integram às linguagens audiovisuais e gráficas"
+        ],
+        [
+          "EF69AR04",
+          "Analisar os elementos constitutivos das artes visuais (ponto, linha, forma, direção, cor, tom, escala, dimensão)"
+        ],
+        [
+          "EF69AR05",
+          "Experimentar e analisar diferentes formas de expressão artística (desenho, pintura, colagem, quadrinhos, fotografia)"
+        ],
+        [
+          "EF69AR06",
+          "Desenvolver processos de criação em artes visuais com base em temas ou interesses artísticos"
+        ],
+        [
+          "EF69AR07",
+          "Dialogar com princípios conceituais, proposições temáticas e repertórios imagéticos"
+        ],
+        [
+          "EF69AR08",
+          "Diferenciar as categorias de artista, artesão, produtor cultural, curador e designer"
+        ]
+      ],
+      "Dança": [
+        [
+          "EF69AR09",
+          "Pesquisar e analisar diferentes formas de expressão, representação e encenação da dança"
+        ],
+        [
+          "EF69AR10",
+          "Explorar elementos constitutivos do movimento cotidiano e do movimento dançado"
+        ],
+        [
+          "EF69AR11",
+          "Experimentar e analisar os fatores de movimento (tempo, peso, fluência e espaço)"
+        ],
+        [
+          "EF69AR12",
+          "Investigar e experimentar procedimentos de improvisação e criação do movimento"
+        ],
+        [
+          "EF69AR13",
+          "Investigar brincadeiras, jogos, danças coletivas e outras práticas de dança de diferentes matrizes"
+        ],
+        [
+          "EF69AR14",
+          "Analisar e experimentar diferentes elementos (figurino, iluminação, cenário, trilha) na dança"
+        ],
+        [
+          "EF69AR15",
+          "Discutir as experiências pessoais e coletivas em dança vivenciadas na escola e em outros contextos"
+        ]
+      ],
+      "Música": [
+        [
+          "EF69AR16",
+          "Analisar criticamente usos e funções da música em seus contextos de produção e circulação"
+        ],
+        [
+          "EF69AR17",
+          "Explorar e analisar meios e equipamentos culturais de circulação da música e conhecimento musical"
+        ],
+        [
+          "EF69AR18",
+          "Reconhecer e apreciar o papel de músicos e grupos brasileiros e estrangeiros na música"
+        ],
+        [
+          "EF69AR19",
+          "Identificar e analisar diferentes estilos musicais contextualizando-os no tempo e espaço"
+        ],
+        [
+          "EF69AR20",
+          "Explorar e analisar elementos constitutivos da música (altura, intensidade, timbre, melodia, ritmo)"
+        ],
+        [
+          "EF69AR21",
+          "Explorar e analisar fontes e materiais sonoros em práticas de composição e execução musical"
+        ],
+        [
+          "EF69AR22",
+          "Explorar e identificar diferentes formas de registro musical (notação tradicional, partituras criativas)"
+        ],
+        [
+          "EF69AR23",
+          "Explorar e criar improvisações, composições, arranjos, jingles e trilhas sonoras"
+        ]
+      ],
+      "Teatro": [
+        [
+          "EF69AR24",
+          "Reconhecer e apreciar artistas e grupos de teatro brasileiros e estrangeiros de diferentes épocas"
+        ],
+        [
+          "EF69AR25",
+          "Identificar e analisar diferentes estilos cênicos contextualizando-os no tempo e espaço"
+        ],
+        [
+          "EF69AR26",
+          "Explorar diferentes elementos envolvidos na composição dos acontecimentos cênicos"
+        ],
+        [
+          "EF69AR27",
+          "Pesquisar e criar formas de dramaturgias e espaços cênicos para o acontecimento teatral"
+        ],
+        [
+          "EF69AR28",
+          "Investigar e experimentar diferentes funções teatrais e discutir limites e desafios do trabalho coletivo"
+        ],
+        [
+          "EF69AR29",
+          "Experimentar a gestualidade e construções corporais e vocais de maneira imaginativa"
+        ],
+        [
+          "EF69AR30",
+          "Compor improvisações e acontecimentos cênicos com base em textos dramáticos ou estímulos"
+        ]
+      ],
+      "Artes Integradas": [
+        [
+          "EF69AR31",
+          "Relacionar as práticas artísticas às diferentes dimensões da vida social, cultural, política e histórica"
+        ],
+        [
+          "EF69AR32",
+          "Analisar e explorar em projetos temáticos as relações processuais entre diversas linguagens artísticas"
+        ],
+        [
+          "EF69AR33",
+          "Analisar aspectos históricos, sociais e políticos da produção artística problematizando narrativas"
+        ],
+        [
+          "EF69AR34",
+          "Analisar e valorizar o patrimônio cultural, material e imaterial, de culturas diversas"
+        ],
+        [
+          "EF69AR35",
+          "Identificar e manipular diferentes tecnologias e recursos digitais para acessar, apreciar e produzir arte"
+        ]
+      ]
+    }
+  },
+  "Educação Física": {
+    "6º Ano": {
+      "Brincadeiras, Jogos e Esportes": [
+        [
+          "EF67EF01",
+          "Experimentar e fruir jogos eletrônicos diversos valorizando os sentidos e significados"
+        ],
+        [
+          "EF67EF02",
+          "Identificar as transformações nas características dos jogos eletrônicos em função dos avanços tecnológicos"
+        ],
+        [
+          "EF67EF03",
+          "Experimentar e fruir esportes de marca, precisão, invasão e técnico-combinatórios"
+        ],
+        [
+          "EF67EF04",
+          "Praticar um ou mais esportes de marca, precisão, invasão e técnico-combinatórios com trabalho coletivo"
+        ],
+        [
+          "EF67EF05",
+          "Planejar e utilizar estratégias para solucionar desafios técnicos e táticos nos esportes"
+        ],
+        [
+          "EF67EF06",
+          "Analisar transformações na organização e prática dos esportes em suas diferentes manifestações"
+        ],
+        [
+          "EF67EF07",
+          "Propor e produzir alternativas para experimentação dos esportes não disponíveis na comunidade"
+        ]
+      ],
+      "Ginásticas, Danças, Lutas e Aventura": [
+        [
+          "EF67EF08",
+          "Experimentar e fruir exercícios físicos que solicitem diferentes capacidades físicas"
+        ],
+        [
+          "EF67EF09",
+          "Construir coletivamente procedimentos e normas de convívio na ginástica de condicionamento"
+        ],
+        [
+          "EF67EF10",
+          "Diferenciar exercício físico de atividade física e propor alternativas para prática dentro e fora da escola"
+        ],
+        [
+          "EF67EF11",
+          "Experimentar, fruir e recriar danças urbanas identificando seus elementos constitutivos"
+        ],
+        [
+          "EF67EF12",
+          "Planejar e utilizar estratégias para aprender elementos constitutivos das danças urbanas"
+        ],
+        [
+          "EF67EF13",
+          "Diferenciar as danças urbanas das demais manifestações da dança valorizando o respeito"
+        ],
+        [
+          "EF67EF14",
+          "Experimentar, fruir e recriar diferentes lutas do Brasil valorizando a segurança e integridade"
+        ],
+        [
+          "EF67EF15",
+          "Planejar e utilizar estratégias básicas das lutas do Brasil respeitando o colega como oponente"
+        ],
+        [
+          "EF67EF16",
+          "Identificar características (códigos, rituais, elementos técnico-táticos) das lutas do Brasil"
+        ],
+        [
+          "EF67EF17",
+          "Problematizar preconceitos e estereótipos relacionados ao universo das lutas e práticas corporais"
+        ],
+        [
+          "EF67EF18",
+          "Experimentar e fruir diferentes práticas corporais de aventura urbanas valorizando a segurança"
+        ],
+        [
+          "EF67EF19",
+          "Identificar os riscos durante a realização de práticas corporais de aventura urbanas"
+        ],
+        [
+          "EF67EF20",
+          "Executar práticas corporais de aventura urbanas respeitando o patrimônio público"
+        ],
+        [
+          "EF67EF21",
+          "Identificar a origem das práticas corporais de aventura e possibilidades de recriá-las"
+        ]
+      ]
+    },
+    "7º Ano": {
+      "Brincadeiras, Jogos e Esportes": [
+        [
+          "EF67EF01",
+          "Experimentar e fruir jogos eletrônicos diversos valorizando os sentidos e significados"
+        ],
+        [
+          "EF67EF02",
+          "Identificar as transformações nas características dos jogos eletrônicos em função dos avanços tecnológicos"
+        ],
+        [
+          "EF67EF03",
+          "Experimentar e fruir esportes de marca, precisão, invasão e técnico-combinatórios"
+        ],
+        [
+          "EF67EF04",
+          "Praticar um ou mais esportes de marca, precisão, invasão e técnico-combinatórios com trabalho coletivo"
+        ],
+        [
+          "EF67EF05",
+          "Planejar e utilizar estratégias para solucionar desafios técnicos e táticos nos esportes"
+        ],
+        [
+          "EF67EF06",
+          "Analisar transformações na organização e prática dos esportes em suas diferentes manifestações"
+        ],
+        [
+          "EF67EF07",
+          "Propor e produzir alternativas para experimentação dos esportes não disponíveis na comunidade"
+        ]
+      ],
+      "Ginásticas, Danças, Lutas e Aventura": [
+        [
+          "EF67EF08",
+          "Experimentar e fruir exercícios físicos que solicitem diferentes capacidades físicas"
+        ],
+        [
+          "EF67EF09",
+          "Construir coletivamente procedimentos e normas de convívio na ginástica de condicionamento"
+        ],
+        [
+          "EF67EF10",
+          "Diferenciar exercício físico de atividade física e propor alternativas para prática dentro e fora da escola"
+        ],
+        [
+          "EF67EF11",
+          "Experimentar, fruir e recriar danças urbanas identificando seus elementos constitutivos"
+        ],
+        [
+          "EF67EF12",
+          "Planejar e utilizar estratégias para aprender elementos constitutivos das danças urbanas"
+        ],
+        [
+          "EF67EF13",
+          "Diferenciar as danças urbanas das demais manifestações da dança valorizando o respeito"
+        ],
+        [
+          "EF67EF14",
+          "Experimentar, fruir e recriar diferentes lutas do Brasil valorizando a segurança e integridade"
+        ],
+        [
+          "EF67EF15",
+          "Planejar e utilizar estratégias básicas das lutas do Brasil respeitando o colega como oponente"
+        ],
+        [
+          "EF67EF16",
+          "Identificar características (códigos, rituais, elementos técnico-táticos) das lutas do Brasil"
+        ],
+        [
+          "EF67EF17",
+          "Problematizar preconceitos e estereótipos relacionados ao universo das lutas e práticas corporais"
+        ],
+        [
+          "EF67EF18",
+          "Experimentar e fruir diferentes práticas corporais de aventura urbanas valorizando a segurança"
+        ],
+        [
+          "EF67EF19",
+          "Identificar os riscos durante a realização de práticas corporais de aventura urbanas"
+        ],
+        [
+          "EF67EF20",
+          "Executar práticas corporais de aventura urbanas respeitando o patrimônio público"
+        ],
+        [
+          "EF67EF21",
+          "Identificar a origem das práticas corporais de aventura e possibilidades de recriá-las"
+        ]
+      ]
+    },
+    "8º Ano": {
+      "Esportes e Ginásticas": [
+        [
+          "EF89EF01",
+          "Experimentar diferentes papéis (jogador, árbitro e técnico) em esportes de rede/parede, campo e taco e invasão"
+        ],
+        [
+          "EF89EF02",
+          "Praticar um ou mais esportes de rede/parede, campo e taco, invasão e combate"
+        ],
+        [
+          "EF89EF03",
+          "Formular e utilizar estratégias para solucionar desafios técnicos e táticos nos esportes"
+        ],
+        [
+          "EF89EF04",
+          "Identificar os elementos técnicos ou técnico-táticos individuais, combinações e sistemas de jogo"
+        ],
+        [
+          "EF89EF05",
+          "Identificar transformações históricas do fenômeno esportivo e discutir problemas (doping, corrupção, violência)"
+        ],
+        [
+          "EF89EF06",
+          "Verificar locais disponíveis na comunidade para a prática de esportes e práticas corporais"
+        ],
+        [
+          "EF89EF07",
+          "Experimentar e fruir programas de exercícios físicos identificando exigências corporais"
+        ],
+        [
+          "EF89EF08",
+          "Discutir transformações históricas dos padrões de desempenho, saúde e beleza"
+        ],
+        [
+          "EF89EF09",
+          "Problematizar a prática excessiva de exercícios físicos e o uso de medicamentos/anabolizantes"
+        ],
+        [
+          "EF89EF10",
+          "Experimentar e fruir tipos de ginástica de conscientização corporal e identificar exigências"
+        ],
+        [
+          "EF89EF11",
+          "Identificar diferenças e semelhanças entre ginástica de conscientização corporal e condicionamento físico"
+        ]
+      ],
+      "Danças, Lutas e Aventura na Natureza": [
+        [
+          "EF89EF12",
+          "Experimentar, fruir e recriar danças de salão valorizando a diversidade cultural"
+        ],
+        [
+          "EF89EF13",
+          "Planejar e utilizar estratégias para apropriar-se dos elementos constitutivos das danças de salão"
+        ],
+        [
+          "EF89EF14",
+          "Discutir estereótipos e preconceitos relativos às danças de salão e demais práticas corporais"
+        ],
+        [
+          "EF89EF15",
+          "Analisar características (ritmos, gestos, coreografias e músicas) das danças de salão"
+        ],
+        [
+          "EF89EF16",
+          "Experimentar e fruir a execução dos movimentos pertencentes às lutas do mundo com segurança"
+        ],
+        [
+          "EF89EF17",
+          "Planejar e utilizar estratégias básicas das lutas experimentadas reconhecendo características técnico-táticas"
+        ],
+        [
+          "EF89EF18",
+          "Discutir transformações históricas, processo de esportivização e midiatização de lutas"
+        ],
+        [
+          "EF89EF19",
+          "Experimentar e fruir práticas corporais de aventura na natureza valorizando segurança e preservação"
+        ],
+        [
+          "EF89EF20",
+          "Identificar riscos, formular estratégias e observar normas de segurança em práticas de aventura na natureza"
+        ],
+        [
+          "EF89EF21",
+          "Identificar características (equipamentos, instrumentos, indumentária) das práticas de aventura na natureza"
+        ]
+      ]
+    },
+    "9º Ano": {
+      "Esportes e Ginásticas": [
+        [
+          "EF89EF01",
+          "Experimentar diferentes papéis (jogador, árbitro e técnico) em esportes de rede/parede, campo e taco e invasão"
+        ],
+        [
+          "EF89EF02",
+          "Praticar um ou mais esportes de rede/parede, campo e taco, invasão e combate"
+        ],
+        [
+          "EF89EF03",
+          "Formular e utilizar estratégias para solucionar desafios técnicos e táticos nos esportes"
+        ],
+        [
+          "EF89EF04",
+          "Identificar os elementos técnicos ou técnico-táticos individuais, combinações e sistemas de jogo"
+        ],
+        [
+          "EF89EF05",
+          "Identificar transformações históricas do fenômeno esportivo e discutir problemas (doping, corrupção, violência)"
+        ],
+        [
+          "EF89EF06",
+          "Verificar locais disponíveis na comunidade para a prática de esportes e práticas corporais"
+        ],
+        [
+          "EF89EF07",
+          "Experimentar e fruir programas de exercícios físicos identificando exigências corporais"
+        ],
+        [
+          "EF89EF08",
+          "Discutir transformações históricas dos padrões de desempenho, saúde e beleza"
+        ],
+        [
+          "EF89EF09",
+          "Problematizar a prática excessiva de exercícios físicos e o uso de medicamentos/anabolizantes"
+        ],
+        [
+          "EF89EF10",
+          "Experimentar e fruir tipos de ginástica de conscientização corporal e identificar exigências"
+        ],
+        [
+          "EF89EF11",
+          "Identificar diferenças e semelhanças entre ginástica de conscientização corporal e condicionamento físico"
+        ]
+      ],
+      "Danças, Lutas e Aventura na Natureza": [
+        [
+          "EF89EF12",
+          "Experimentar, fruir e recriar danças de salão valorizando a diversidade cultural"
+        ],
+        [
+          "EF89EF13",
+          "Planejar e utilizar estratégias para apropriar-se dos elementos constitutivos das danças de salão"
+        ],
+        [
+          "EF89EF14",
+          "Discutir estereótipos e preconceitos relativos às danças de salão e demais práticas corporais"
+        ],
+        [
+          "EF89EF15",
+          "Analisar características (ritmos, gestos, coreografias e músicas) das danças de salão"
+        ],
+        [
+          "EF89EF16",
+          "Experimentar e fruir a execução dos movimentos pertencentes às lutas do mundo com segurança"
+        ],
+        [
+          "EF89EF17",
+          "Planejar e utilizar estratégias básicas das lutas experimentadas reconhecendo características técnico-táticas"
+        ],
+        [
+          "EF89EF18",
+          "Discutir transformações históricas, processo de esportivização e midiatização de lutas"
+        ],
+        [
+          "EF89EF19",
+          "Experimentar e fruir práticas corporais de aventura na natureza valorizando segurança e preservação"
+        ],
+        [
+          "EF89EF20",
+          "Identificar riscos, formular estratégias e observar normas de segurança em práticas de aventura na natureza"
+        ],
+        [
+          "EF89EF21",
+          "Identificar características (equipamentos, instrumentos, indumentária) das práticas de aventura na natureza"
+        ]
+      ]
+    }
+  },
+  "Língua Portuguesa": {
+    "6º Ano": {
+      "Específicas do 6º Ano (EF06LP)": [
+        [
+          "EF06LP01",
+          "Reconhecer a impossibilidade de uma neutralidade absoluta no relato de fatos e identificar diferentes graus de parcialidade"
+        ],
+        [
+          "EF06LP02",
+          "Estabelecer relação entre os diferentes gêneros jornalísticos compreendendo a centralidade da notícia"
+        ],
+        [
+          "EF06LP03",
+          "Analisar diferenças de sentido entre palavras de uma série sinonímica"
+        ],
+        [
+          "EF06LP04",
+          "Analisar a função e as flexões de substantivos e adjetivos e de verbos nos modos Indicativo, Subjuntivo e Imperativo"
+        ],
+        [
+          "EF06LP05",
+          "Identificar os efeitos de sentido dos modos verbais considerando o gênero textual e intenção comunicativa"
+        ],
+        [
+          "EF06LP06",
+          "Empregar adequadamente as regras de concordância nominal e verbal"
+        ],
+        [
+          "EF06LP07",
+          "Identificar em textos períodos compostos por orações separadas por vírgula sem utilização de conectivos"
+        ],
+        [
+          "EF06LP08",
+          "Identificar em texto ou sequência textual orações como unidades constituídas em torno de um núcleo verbal"
+        ],
+        [
+          "EF06LP09",
+          "Classificar em texto ou sequência textual os períodos simples compostos"
+        ],
+        [
+          "EF06LP10",
+          "Identificar sintagmas nominais e verbais como constituintes imediatos da oração"
+        ],
+        [
+          "EF06LP11",
+          "Utilizar ao produzir texto conhecimentos linguísticos e gramaticais (tempos verbais, concordância, pontuação, ortografia)"
+        ],
+        [
+          "EF06LP12",
+          "Utilizar ao produzir texto recursos de coesão referencial (nome e pronomes) e recursos semânticos de sinonímia/antonímia"
+        ]
+      ],
+      "Ciclo 6º e 7º Ano (EF67LP)": [
+        [
+          "EF67LP01",
+          "Analisar estrutura e funcionamento dos hiperlinks em textos noticiosos digitais"
+        ],
+        [
+          "EF67LP02",
+          "Explorar o espaço reservado ao leitor nos jornais, revistas e sites noticiosos"
+        ],
+        [
+          "EF67LP03",
+          "Comparar informações sobre um mesmo fato divulgadas em diferentes veículos e mídias"
+        ],
+        [
+          "EF67LP04",
+          "Distinguir, em segmentos descontínuos de textos, fato da opinião enunciada em relação a esse fato"
+        ],
+        [
+          "EF67LP05",
+          "Identificar e avaliar teses/opiniões/posicionamentos explícitos e argumentos em textos argumentativos"
+        ],
+        [
+          "EF67LP06",
+          "Identificar os efeitos de sentido provocados pela seleção lexical, topicalização e seleção/hierarquização"
+        ],
+        [
+          "EF67LP07",
+          "Identificar o uso de recursos persuasivos em textos argumentativos diversos"
+        ],
+        [
+          "EF67LP08",
+          "Identificar os efeitos de sentido devidos à escolha de imagens estáticas, sequenciação e recursos gráficos"
+        ],
+        [
+          "EF67LP09",
+          "Planejar notícia impressa e para circulação em outras mídias"
+        ],
+        [
+          "EF67LP10",
+          "Produzir notícia impressa tendo em vista características do gênero (título, lide, corpo)"
+        ],
+        [
+          "EF67LP11",
+          "Planejar resenhas, vlogs, vídeos e podcasts variados"
+        ],
+        [
+          "EF67LP12",
+          "Produzir resenhas críticas, vlogs, vídeos e podcasts"
+        ],
+        [
+          "EF67LP13",
+          "Produzir, revisar e editar textos publicitários levando em conta o público-alvo"
+        ],
+        [
+          "EF67LP14",
+          "Definir o contexto de produção da entrevista e planejar perguntas"
+        ],
+        [
+          "EF67LP15",
+          "Identificar a proibição imposta ou o direito garantido em artigos de leis, estatutos e regimentos"
+        ],
+        [
+          "EF67LP16",
+          "Explorar e analisar espaços de reclamação de direitos e de envio de solicitações"
+        ],
+        [
+          "EF67LP17",
+          "Analisar a relação entre contexto de produção e características composicionais de cartas de solicitação/reclamação"
+        ],
+        [
+          "EF67LP18",
+          "Identificar o objeto da reclamação e/ou solicitação e sua sustentação"
+        ],
+        [
+          "EF67LP19",
+          "Realizar levantamento de questões/problemas que requeiram denúncia ou reivindicação"
+        ],
+        [
+          "EF67LP20",
+          "Realizar pesquisa a partir de recortes e questões definidos previamente"
+        ],
+        [
+          "EF67LP21",
+          "Divulgar resultados de pesquisas por meio de apresentações orais, painéis e artigos"
+        ],
+        [
+          "EF67LP22",
+          "Produzir resumos a partir das notas e/ou esquemas feitos"
+        ],
+        [
+          "EF67LP23",
+          "Respeitar os turnos de fala na participação em conversações e discussões"
+        ],
+        [
+          "EF67LP24",
+          "Tomar nota de aulas, apresentações orais e entrevistas"
+        ],
+        [
+          "EF67LP25",
+          "Reconhecer e utilizar os critérios de organização tópica e mecanismos de coesão"
+        ],
+        [
+          "EF67LP26",
+          "Reconhecer a estrutura de hipertexto em textos de divulgação científica"
+        ],
+        [
+          "EF67LP27",
+          "Analisar entre os textos literários e entre estes e outras manifestações artísticas referências/intertextualidade"
+        ],
+        [
+          "EF67LP28",
+          "Ler e compreender selecionando procedimentos e estratégias de leitura (contos, crônicas, fábulas, poemas)"
+        ],
+        [
+          "EF67LP29",
+          "Identificar em texto dramático personagem, ato, cena, fala e indicações cênicas"
+        ],
+        [
+          "EF67LP30",
+          "Criar narrativas ficcionais (contos, crônicas, narrativas de aventura e suspense)"
+        ],
+        [
+          "EF67LP31",
+          "Criar poemas compostos por versos livres e de forma fixa explorando recursos sonoros e visuais"
+        ],
+        [
+          "EF67LP32",
+          "Escrever palavras com correção ortográfica obedecendo às convenções da língua escrita"
+        ],
+        [
+          "EF67LP33",
+          "Pontuar textos adequadamente"
+        ],
+        [
+          "EF67LP34",
+          "Formar antônimos com acréscimo de prefixos que expressam noção de negação"
+        ],
+        [
+          "EF67LP35",
+          "Distinguir palavras derivadas por acréscimo de afixos e palavras compostas"
+        ],
+        [
+          "EF67LP36",
+          "Utilizar ao produzir texto recursos de coesão referencial (léxica e pronominal) e sequencial"
+        ],
+        [
+          "EF67LP37",
+          "Analisar em diferentes textos os efeitos de sentido decorrentes do uso de recursos linguístico-discursivos"
+        ],
+        [
+          "EF67LP38",
+          "Analisar os efeitos de sentido do uso de figuras de linguagem (comparação, metáfora, metonímia, personificação, hipérbole)"
+        ]
+      ],
+      "Comuns 6º ao 9º Ano (EF69LP)": [
+        [
+          "EF69LP01",
+          "Diferenciar liberdade de expressão de discursos de ódio e posicionamentos que violam direitos humanos"
+        ],
+        [
+          "EF69LP02",
+          "Analisar e comparar peças publicitárias variadas (cartazes, folhetos, anúncios, vídeos)"
+        ],
+        [
+          "EF69LP03",
+          "Identificar em notícias o fato central, principais circunstâncias e eventuais decorrências"
+        ],
+        [
+          "EF69LP04",
+          "Identificar e analisar os efeitos de sentido que fortalecem a persuasão nos textos publicitários"
+        ],
+        [
+          "EF69LP05",
+          "Inferir e justificar em textos multissemióticos (tirinhas, charges, memes) o efeito de humor, ironia ou crítica"
+        ],
+        [
+          "EF69LP06",
+          "Produzir e publicar notícias, fotodenúncias, reportagens, entrevistas e textos jornalísticos"
+        ],
+        [
+          "EF69LP07",
+          "Produzir textos em diferentes gêneros considerando contexto de produção, planejamento e revisão"
+        ],
+        [
+          "EF69LP08",
+          "Revisar/editar o texto produzido tendo em vista adequação ao contexto e correção linguística"
+        ],
+        [
+          "EF69LP09",
+          "Planejar uma campanha publicitária sobre questões/problemas relevantes"
+        ],
+        [
+          "EF69LP10",
+          "Produzir notícias para rádios, TV ou vídeos, podcasts e entrevistas"
+        ],
+        [
+          "EF69LP11",
+          "Identificar e analisar posicionamentos defendidos e refutados na escuta de interações polêmicas"
+        ],
+        [
+          "EF69LP12",
+          "Desenvolver estratégias de planejamento, elaboração, revisão e edição de textos orais"
+        ],
+        [
+          "EF69LP13",
+          "Engajar-se e contribuir com a busca de conclusões comuns relativas a problemas de interesse coletivo"
+        ],
+        [
+          "EF69LP14",
+          "Formular perguntas e decompor temas/questões polêmicas com base em fontes confiáveis"
+        ],
+        [
+          "EF69LP15",
+          "Apresentar argumentos e contra-argumentos coerentes respeitando turnos de fala em debates"
+        ],
+        [
+          "EF69LP16",
+          "Analisar e utilizar as formas de composição dos gêneros jornalísticos da ordem do relatar e argumentar"
+        ],
+        [
+          "EF69LP17",
+          "Perceber e analisar os recursos estilísticos e semióticos dos gêneros jornalísticos e publicitários"
+        ],
+        [
+          "EF69LP18",
+          "Utilizar na escrita/reescrita de textos argumentativos recursos linguísticos que marquem relações de sentido"
+        ],
+        [
+          "EF69LP19",
+          "Analisar em gêneros orais a importância da entonação, ritmo, altura e postura"
+        ],
+        [
+          "EF69LP20",
+          "Identificar características da organização e forma de textos normativos e legais (leis, estatutos, regimentos)"
+        ],
+        [
+          "EF69LP21",
+          "Posicionar-se em relação a conteúdos veiculados em práticas não institucionalizadas de participação social"
+        ],
+        [
+          "EF69LP22",
+          "Produzir, revisar e editar textos reivindicatórios ou propositivos (abaixo-assinados, cartas abertas)"
+        ],
+        [
+          "EF69LP23",
+          "Contribuir com a escrita de textos normativos (regras de convivência, regimentos)"
+        ],
+        [
+          "EF69LP24",
+          "Discutir casos reais ou simulações submetidos a juízo que envolvam direitos e deveres"
+        ],
+        [
+          "EF69LP25",
+          "Posicionar-se de forma consistente e sustentada em uma discussão, assembleia ou debate"
+        ],
+        [
+          "EF69LP26",
+          "Tomar nota em discussões, debates, palestras e apresentações"
+        ],
+        [
+          "EF69LP27",
+          "Analisar a forma composicional de textos pertencentes a gêneros normativos/jurídicos e reivindicatórios"
+        ],
+        [
+          "EF69LP28",
+          "Observar os mecanismos de modalização adequados aos textos jurídicos e reivindicatórios"
+        ],
+        [
+          "EF69LP29",
+          "Refletir sobre a relação entre os contextos de produção dos gêneros de divulgação científica e aspectos linguísticos"
+        ],
+        [
+          "EF69LP30",
+          "Comparar conteúdos, dados e informações de diferentes fontes considerando contexto de produção"
+        ],
+        [
+          "EF69LP31",
+          "Utilizar pistas linguísticas para compreender a hierarquização das proposições em textos"
+        ],
+        [
+          "EF69LP32",
+          "Selecionar informações e dados relevantes de fontes diversas elaborando sínteses"
+        ],
+        [
+          "EF69LP33",
+          "Articular o verbal com esquemas, infográficos e imagens em textos de divulgação científica"
+        ],
+        [
+          "EF69LP34",
+          "Grifar as partes essenciais do texto, elaborar roteiros, esquemas, resumos e mapas conceituais"
+        ],
+        [
+          "EF69LP35",
+          "Planejar textos de divulgação científica a partir de recorte temático e pesquisa"
+        ],
+        [
+          "EF69LP36",
+          "Produzir, revisar e editar textos voltados para a divulgação do conhecimento e de dados"
+        ],
+        [
+          "EF69LP37",
+          "Produzir roteiros para elaboração de vídeos de diferentes tipos"
+        ],
+        [
+          "EF69LP38",
+          "Organizar dados e informações pesquisados em painéis ou slides de apresentação"
+        ],
+        [
+          "EF69LP39",
+          "Definir o recorte temático da entrevista e formular roteiro de perguntas"
+        ],
+        [
+          "EF69LP40",
+          "Analisar em gravações de seminários e palestras a construção composicional dos gêneros de apresentação"
+        ],
+        [
+          "EF69LP41",
+          "Usar adequadamente ferramentas de apoio a apresentações orais"
+        ],
+        [
+          "EF69LP42",
+          "Analisar a construção composicional dos textos pertencentes a gêneros de divulgação do conhecimento"
+        ],
+        [
+          "EF69LP43",
+          "Identificar e utilizar os modos de introdução de outras vozes no texto (citações, paráfrases)"
+        ],
+        [
+          "EF69LP44",
+          "Inferir a presença de valores sociais, culturais e humanos em textos literários"
+        ],
+        [
+          "EF69LP45",
+          "Posicionar-se criticamente em relação a textos pertencentes a gêneros como quarta-capa, sinopse e resenha"
+        ],
+        [
+          "EF69LP46",
+          "Participar de práticas de compartilhamento de leitura/recepção de obras literárias"
+        ],
+        [
+          "EF69LP47",
+          "Analisar em textos narrativos ficcionais formas de composição, conflito gerador, foco narrativo, tempo e espaço"
+        ],
+        [
+          "EF69LP48",
+          "Interpretar em poemas efeitos produzidos pelo uso de recursos expressivos sonoros, semânticos e gráficos"
+        ],
+        [
+          "EF69LP49",
+          "Mostrar-se interessado e envolvido pela leitura de livros de literatura"
+        ],
+        [
+          "EF69LP50",
+          "Elaborar texto teatral a partir da adaptação de romances, contos, mitos ou narrativas"
+        ],
+        [
+          "EF69LP51",
+          "Engajar-se ativamente nos processos de planejamento, textualização e revisão de textos literários"
+        ],
+        [
+          "EF69LP52",
+          "Representar cenas ou textos dramáticos considerando entonação, ritmo e expressão corporal"
+        ],
+        [
+          "EF69LP53",
+          "Ler em voz alta textos literários diversos expressando compreensão e interpretação"
+        ],
+        [
+          "EF69LP54",
+          "Analisar os efeitos de sentido decorrentes da interação entre elementos linguísticos e figuras de linguagem"
+        ],
+        [
+          "EF69LP55",
+          "Reconhecer as variedades da língua falada, o conceito de norma-padrão e o de preconceito linguístico"
+        ],
+        [
+          "EF69LP56",
+          "Fazer uso consciente e reflexivo de regras e normas da norma-padrão em situações formais"
+        ]
+      ]
+    },
+    "7º Ano": {
+      "Específicas do 7º Ano (EF07LP)": [
+        [
+          "EF07LP01",
+          "Distinguir diferentes propostas editoriais identificando recursos usados para impactar o leitor"
+        ],
+        [
+          "EF07LP02",
+          "Comparar notícias e reportagens sobre um mesmo fato divulgadas em diferentes mídias"
+        ],
+        [
+          "EF07LP03",
+          "Formar com base em palavras primitivas palavras derivadas com prefixos e sufixos produtivos"
+        ],
+        [
+          "EF07LP04",
+          "Reconhecer em textos o verbo como o núcleo das orações"
+        ],
+        [
+          "EF07LP05",
+          "Identificar em orações de textos lidos verbos de predicação completa e incompleta (intransitivos e transitivos)"
+        ],
+        [
+          "EF07LP06",
+          "Empregar as regras básicas de concordância nominal e verbal em situações comunicativas"
+        ],
+        [
+          "EF07LP07",
+          "Identificar em textos lidos a estrutura básica da oração: sujeito, predicado, complemento"
+        ],
+        [
+          "EF07LP08",
+          "Identificar em textos lidos adjetivos que ampliam o sentido do substantivo sujeito ou complemento"
+        ],
+        [
+          "EF07LP09",
+          "Identificar em textos lidos advérbios e locuções adverbiais que ampliam o sentido do verbo"
+        ],
+        [
+          "EF07LP10",
+          "Utilizar ao produzir texto conhecimentos linguísticos e gramaticais (modos/tempos verbais, concordância, pontuação)"
+        ],
+        [
+          "EF07LP11",
+          "Identificar em textos lidos períodos compostos nos quais duas orações são conectadas por vírgula ou conjunções"
+        ],
+        [
+          "EF07LP12",
+          "Reconhecer recursos de coesão referencial: substituições lexicais ou pronominais"
+        ],
+        [
+          "EF07LP13",
+          "Estabelecer relações entre partes do texto identificando substituições lexicais ou pronominais"
+        ],
+        [
+          "EF07LP14",
+          "Identificar em textos os efeitos de sentido do uso de estratégias de modalização e argumentatividade"
+        ]
+      ],
+      "Ciclo 6º e 7º Ano (EF67LP)": [
+        [
+          "EF67LP01",
+          "Analisar estrutura e funcionamento dos hiperlinks em textos noticiosos digitais"
+        ],
+        [
+          "EF67LP02",
+          "Explorar o espaço reservado ao leitor nos jornais, revistas e sites noticiosos"
+        ],
+        [
+          "EF67LP03",
+          "Comparar informações sobre um mesmo fato divulgadas em diferentes veículos e mídias"
+        ],
+        [
+          "EF67LP04",
+          "Distinguir, em segmentos descontínuos de textos, fato da opinião enunciada em relação a esse fato"
+        ],
+        [
+          "EF67LP05",
+          "Identificar e avaliar teses/opiniões/posicionamentos explícitos e argumentos em textos argumentativos"
+        ],
+        [
+          "EF67LP06",
+          "Identificar os efeitos de sentido provocados pela seleção lexical, topicalização e seleção/hierarquização"
+        ],
+        [
+          "EF67LP07",
+          "Identificar o uso de recursos persuasivos em textos argumentativos diversos"
+        ],
+        [
+          "EF67LP08",
+          "Identificar os efeitos de sentido devidos à escolha de imagens estáticas, sequenciação e recursos gráficos"
+        ],
+        [
+          "EF67LP09",
+          "Planejar notícia impressa e para circulação em outras mídias"
+        ],
+        [
+          "EF67LP10",
+          "Produzir notícia impressa tendo em vista características do gênero (título, lide, corpo)"
+        ],
+        [
+          "EF67LP11",
+          "Planejar resenhas, vlogs, vídeos e podcasts variados"
+        ],
+        [
+          "EF67LP12",
+          "Produzir resenhas críticas, vlogs, vídeos e podcasts"
+        ],
+        [
+          "EF67LP13",
+          "Produzir, revisar e editar textos publicitários levando em conta o público-alvo"
+        ],
+        [
+          "EF67LP14",
+          "Definir o contexto de produção da entrevista e planejar perguntas"
+        ],
+        [
+          "EF67LP15",
+          "Identificar a proibição imposta ou o direito garantido em artigos de leis, estatutos e regimentos"
+        ],
+        [
+          "EF67LP16",
+          "Explorar e analisar espaços de reclamação de direitos e de envio de solicitações"
+        ],
+        [
+          "EF67LP17",
+          "Analisar a relação entre contexto de produção e características composicionais de cartas de solicitação/reclamação"
+        ],
+        [
+          "EF67LP18",
+          "Identificar o objeto da reclamação e/ou solicitação e sua sustentação"
+        ],
+        [
+          "EF67LP19",
+          "Realizar levantamento de questões/problemas que requeiram denúncia ou reivindicação"
+        ],
+        [
+          "EF67LP20",
+          "Realizar pesquisa a partir de recortes e questões definidos previamente"
+        ],
+        [
+          "EF67LP21",
+          "Divulgar resultados de pesquisas por meio de apresentações orais, painéis e artigos"
+        ],
+        [
+          "EF67LP22",
+          "Produzir resumos a partir das notas e/ou esquemas feitos"
+        ],
+        [
+          "EF67LP23",
+          "Respeitar os turnos de fala na participação em conversações e discussões"
+        ],
+        [
+          "EF67LP24",
+          "Tomar nota de aulas, apresentações orais e entrevistas"
+        ],
+        [
+          "EF67LP25",
+          "Reconhecer e utilizar os critérios de organização tópica e mecanismos de coesão"
+        ],
+        [
+          "EF67LP26",
+          "Reconhecer a estrutura de hipertexto em textos de divulgação científica"
+        ],
+        [
+          "EF67LP27",
+          "Analisar entre os textos literários e entre estes e outras manifestações artísticas referências/intertextualidade"
+        ],
+        [
+          "EF67LP28",
+          "Ler e compreender selecionando procedimentos e estratégias de leitura (contos, crônicas, fábulas, poemas)"
+        ],
+        [
+          "EF67LP29",
+          "Identificar em texto dramático personagem, ato, cena, fala e indicações cênicas"
+        ],
+        [
+          "EF67LP30",
+          "Criar narrativas ficcionais (contos, crônicas, narrativas de aventura e suspense)"
+        ],
+        [
+          "EF67LP31",
+          "Criar poemas compostos por versos livres e de forma fixa explorando recursos sonoros e visuais"
+        ],
+        [
+          "EF67LP32",
+          "Escrever palavras com correção ortográfica obedecendo às convenções da língua escrita"
+        ],
+        [
+          "EF67LP33",
+          "Pontuar textos adequadamente"
+        ],
+        [
+          "EF67LP34",
+          "Formar antônimos com acréscimo de prefixos que expressam noção de negação"
+        ],
+        [
+          "EF67LP35",
+          "Distinguir palavras derivadas por acréscimo de afixos e palavras compostas"
+        ],
+        [
+          "EF67LP36",
+          "Utilizar ao produzir texto recursos de coesão referencial (léxica e pronominal) e sequencial"
+        ],
+        [
+          "EF67LP37",
+          "Analisar em diferentes textos os efeitos de sentido decorrentes do uso de recursos linguístico-discursivos"
+        ],
+        [
+          "EF67LP38",
+          "Analisar os efeitos de sentido do uso de figuras de linguagem (comparação, metáfora, metonímia, personificação, hipérbole)"
+        ]
+      ],
+      "Comuns 6º ao 9º Ano (EF69LP)": [
+        [
+          "EF69LP01",
+          "Diferenciar liberdade de expressão de discursos de ódio e posicionamentos que violam direitos humanos"
+        ],
+        [
+          "EF69LP02",
+          "Analisar e comparar peças publicitárias variadas (cartazes, folhetos, anúncios, vídeos)"
+        ],
+        [
+          "EF69LP03",
+          "Identificar em notícias o fato central, principais circunstâncias e eventuais decorrências"
+        ],
+        [
+          "EF69LP04",
+          "Identificar e analisar os efeitos de sentido que fortalecem a persuasão nos textos publicitários"
+        ],
+        [
+          "EF69LP05",
+          "Inferir e justificar em textos multissemióticos (tirinhas, charges, memes) o efeito de humor, ironia ou crítica"
+        ],
+        [
+          "EF69LP06",
+          "Produzir e publicar notícias, fotodenúncias, reportagens, entrevistas e textos jornalísticos"
+        ],
+        [
+          "EF69LP07",
+          "Produzir textos em diferentes gêneros considerando contexto de produção, planejamento e revisão"
+        ],
+        [
+          "EF69LP08",
+          "Revisar/editar o texto produzido tendo em vista adequação ao contexto e correção linguística"
+        ],
+        [
+          "EF69LP09",
+          "Planejar uma campanha publicitária sobre questões/problemas relevantes"
+        ],
+        [
+          "EF69LP10",
+          "Produzir notícias para rádios, TV ou vídeos, podcasts e entrevistas"
+        ],
+        [
+          "EF69LP11",
+          "Identificar e analisar posicionamentos defendidos e refutados na escuta de interações polêmicas"
+        ],
+        [
+          "EF69LP12",
+          "Desenvolver estratégias de planejamento, elaboração, revisão e edição de textos orais"
+        ],
+        [
+          "EF69LP13",
+          "Engajar-se e contribuir com a busca de conclusões comuns relativas a problemas de interesse coletivo"
+        ],
+        [
+          "EF69LP14",
+          "Formular perguntas e decompor temas/questões polêmicas com base em fontes confiáveis"
+        ],
+        [
+          "EF69LP15",
+          "Apresentar argumentos e contra-argumentos coerentes respeitando turnos de fala em debates"
+        ],
+        [
+          "EF69LP16",
+          "Analisar e utilizar as formas de composição dos gêneros jornalísticos da ordem do relatar e argumentar"
+        ],
+        [
+          "EF69LP17",
+          "Perceber e analisar os recursos estilísticos e semióticos dos gêneros jornalísticos e publicitários"
+        ],
+        [
+          "EF69LP18",
+          "Utilizar na escrita/reescrita de textos argumentativos recursos linguísticos que marquem relações de sentido"
+        ],
+        [
+          "EF69LP19",
+          "Analisar em gêneros orais a importância da entonação, ritmo, altura e postura"
+        ],
+        [
+          "EF69LP20",
+          "Identificar características da organização e forma de textos normativos e legais (leis, estatutos, regimentos)"
+        ],
+        [
+          "EF69LP21",
+          "Posicionar-se em relação a conteúdos veiculados em práticas não institucionalizadas de participação social"
+        ],
+        [
+          "EF69LP22",
+          "Produzir, revisar e editar textos reivindicatórios ou propositivos (abaixo-assinados, cartas abertas)"
+        ],
+        [
+          "EF69LP23",
+          "Contribuir com a escrita de textos normativos (regras de convivência, regimentos)"
+        ],
+        [
+          "EF69LP24",
+          "Discutir casos reais ou simulações submetidos a juízo que envolvam direitos e deveres"
+        ],
+        [
+          "EF69LP25",
+          "Posicionar-se de forma consistente e sustentada em uma discussão, assembleia ou debate"
+        ],
+        [
+          "EF69LP26",
+          "Tomar nota em discussões, debates, palestras e apresentações"
+        ],
+        [
+          "EF69LP27",
+          "Analisar a forma composicional de textos pertencentes a gêneros normativos/jurídicos e reivindicatórios"
+        ],
+        [
+          "EF69LP28",
+          "Observar os mecanismos de modalização adequados aos textos jurídicos e reivindicatórios"
+        ],
+        [
+          "EF69LP29",
+          "Refletir sobre a relação entre os contextos de produção dos gêneros de divulgação científica e aspectos linguísticos"
+        ],
+        [
+          "EF69LP30",
+          "Comparar conteúdos, dados e informações de diferentes fontes considerando contexto de produção"
+        ],
+        [
+          "EF69LP31",
+          "Utilizar pistas linguísticas para compreender a hierarquização das proposições em textos"
+        ],
+        [
+          "EF69LP32",
+          "Selecionar informações e dados relevantes de fontes diversas elaborando sínteses"
+        ],
+        [
+          "EF69LP33",
+          "Articular o verbal com esquemas, infográficos e imagens em textos de divulgação científica"
+        ],
+        [
+          "EF69LP34",
+          "Grifar as partes essenciais do texto, elaborar roteiros, esquemas, resumos e mapas conceituais"
+        ],
+        [
+          "EF69LP35",
+          "Planejar textos de divulgação científica a partir de recorte temático e pesquisa"
+        ],
+        [
+          "EF69LP36",
+          "Produzir, revisar e editar textos voltados para a divulgação do conhecimento e de dados"
+        ],
+        [
+          "EF69LP37",
+          "Produzir roteiros para elaboração de vídeos de diferentes tipos"
+        ],
+        [
+          "EF69LP38",
+          "Organizar dados e informações pesquisados em painéis ou slides de apresentação"
+        ],
+        [
+          "EF69LP39",
+          "Definir o recorte temático da entrevista e formular roteiro de perguntas"
+        ],
+        [
+          "EF69LP40",
+          "Analisar em gravações de seminários e palestras a construção composicional dos gêneros de apresentação"
+        ],
+        [
+          "EF69LP41",
+          "Usar adequadamente ferramentas de apoio a apresentações orais"
+        ],
+        [
+          "EF69LP42",
+          "Analisar a construção composicional dos textos pertencentes a gêneros de divulgação do conhecimento"
+        ],
+        [
+          "EF69LP43",
+          "Identificar e utilizar os modos de introdução de outras vozes no texto (citações, paráfrases)"
+        ],
+        [
+          "EF69LP44",
+          "Inferir a presença de valores sociais, culturais e humanos em textos literários"
+        ],
+        [
+          "EF69LP45",
+          "Posicionar-se criticamente em relação a textos pertencentes a gêneros como quarta-capa, sinopse e resenha"
+        ],
+        [
+          "EF69LP46",
+          "Participar de práticas de compartilhamento de leitura/recepção de obras literárias"
+        ],
+        [
+          "EF69LP47",
+          "Analisar em textos narrativos ficcionais formas de composição, conflito gerador, foco narrativo, tempo e espaço"
+        ],
+        [
+          "EF69LP48",
+          "Interpretar em poemas efeitos produzidos pelo uso de recursos expressivos sonoros, semânticos e gráficos"
+        ],
+        [
+          "EF69LP49",
+          "Mostrar-se interessado e envolvido pela leitura de livros de literatura"
+        ],
+        [
+          "EF69LP50",
+          "Elaborar texto teatral a partir da adaptação de romances, contos, mitos ou narrativas"
+        ],
+        [
+          "EF69LP51",
+          "Engajar-se ativamente nos processos de planejamento, textualização e revisão de textos literários"
+        ],
+        [
+          "EF69LP52",
+          "Representar cenas ou textos dramáticos considerando entonação, ritmo e expressão corporal"
+        ],
+        [
+          "EF69LP53",
+          "Ler em voz alta textos literários diversos expressando compreensão e interpretação"
+        ],
+        [
+          "EF69LP54",
+          "Analisar os efeitos de sentido decorrentes da interação entre elementos linguísticos e figuras de linguagem"
+        ],
+        [
+          "EF69LP55",
+          "Reconhecer as variedades da língua falada, o conceito de norma-padrão e o de preconceito linguístico"
+        ],
+        [
+          "EF69LP56",
+          "Fazer uso consciente e reflexivo de regras e normas da norma-padrão em situações formais"
+        ]
+      ]
+    },
+    "8º Ano": {
+      "Específicas do 8º Ano (EF08LP)": [
+        [
+          "EF08LP01",
+          "Identificar e comparar as várias editorias de jornais impressos e digitais e sites noticiosos"
+        ],
+        [
+          "EF08LP02",
+          "Justificar diferenças ou semelhanças no tratamento dado a uma mesma informação veiculada em textos diferentes"
+        ],
+        [
+          "EF08LP03",
+          "Produzir artigos de opinião tendo em vista o contexto de produção e defendendo ponto de vista"
+        ],
+        [
+          "EF08LP04",
+          "Utilizar ao produzir texto conhecimentos linguísticos e gramaticais (ortografia, regências, concordâncias, pontuação)"
+        ],
+        [
+          "EF08LP05",
+          "Analisar processos de formação de palavras por composição (aglutinação e justaposição)"
+        ],
+        [
+          "EF08LP06",
+          "Identificar em textos lidos os termos constitutivos da oração (sujeito e seus modificadores, verbo e complementos)"
+        ],
+        [
+          "EF08LP07",
+          "Diferenciar em textos lidos complementos diretos e indiretos de verbos transitivos"
+        ],
+        [
+          "EF08LP08",
+          "Identificar em textos lidos verbos na voz ativa e na voz passiva interpretando efeitos de sentido"
+        ],
+        [
+          "EF08LP09",
+          "Interpretar efeitos de sentido de modificadores (adjuntos adnominais) em substantivos"
+        ],
+        [
+          "EF08LP10",
+          "Interpretar em textos lidos efeitos de sentido de modificadores do verbo (adjuntos adverbiais)"
+        ],
+        [
+          "EF08LP11",
+          "Identificar em textos lidos agrupamento de orações em períodos diferenciando coordenação de subordinação"
+        ],
+        [
+          "EF08LP12",
+          "Identificar em textos lidos orações subordinadas com conjunções de uso frequente"
+        ],
+        [
+          "EF08LP13",
+          "Inferir efeitos de sentido decorrentes do uso de recursos de coesão sequencial (conjunções e articuladores)"
+        ],
+        [
+          "EF08LP14",
+          "Utilizar ao produzir texto recursos de coesão sequencial (articuladores) e referencial (léxica e pronominal)"
+        ],
+        [
+          "EF08LP15",
+          "Estabelecer relações entre partes do texto identificando o antecedente de um pronome relativo ou referente"
+        ],
+        [
+          "EF08LP16",
+          "Explicar os efeitos de sentido do uso em textos de estratégias de modalização e argumentatividade"
+        ]
+      ],
+      "Ciclo 8º e 9º Ano (EF89LP)": [
+        [
+          "EF89LP01",
+          "Analisar os interesses que movem o campo jornalístico e desenvolver atitude crítica frente a fake news"
+        ],
+        [
+          "EF89LP02",
+          "Analisar diferentes práticas (curtir, compartilhar, comentar) e textos pertencentes a gêneros digitais"
+        ],
+        [
+          "EF89LP03",
+          "Analisar textos de opinião (artigos de opinião, editoriais, cartas de leitores, comentários, posts)"
+        ],
+        [
+          "EF89LP04",
+          "Identificar e avaliar teses/opiniões/posicionamentos explícitos e implícitos e argumentos"
+        ],
+        [
+          "EF89LP05",
+          "Analisar o efeito de sentido produzido pelo uso em textos de recurso a formas de apropriação textual (paródias, paráfrases)"
+        ],
+        [
+          "EF89LP06",
+          "Analisar o uso de recursos persuasivos em textos argumentativos diversos"
+        ],
+        [
+          "EF89LP07",
+          "Analisar em notícias, reportagens e peças publicitárias efeitos de sentido de escolhas de imagem e som"
+        ],
+        [
+          "EF89LP08",
+          "Planejar reportagem impressa e em outras mídias considerando o contexto de produção"
+        ],
+        [
+          "EF89LP09",
+          "Produzir reportagem impressa com título, linha fina, estruturação adequada e entrevistas"
+        ],
+        [
+          "EF89LP10",
+          "Planejar artigos de opinião tendo em vista as condições de produção do texto"
+        ],
+        [
+          "EF89LP11",
+          "Produzir, revisar e editar peças e campanhas publicitárias"
+        ],
+        [
+          "EF89LP12",
+          "Planejar coletivamente a realização de um debate sobre tema previamente definido"
+        ],
+        [
+          "EF89LP13",
+          "Planejar entrevistas orais com pessoas ligadas ao fato noticiado"
+        ],
+        [
+          "EF89LP14",
+          "Analisar em textos argumentativos e propositivos os movimentos argumentativos de sustentação e refutação"
+        ],
+        [
+          "EF89LP15",
+          "Utilizar nos debates operadores argumentativos que marcam a defesa de ideia e o diálogo"
+        ],
+        [
+          "EF89LP16",
+          "Analisar a modalização realizada em textos noticiosos e argumentativos"
+        ],
+        [
+          "EF89LP17",
+          "Relacionar textos e documentos legais e normativos de importância universal e nacional"
+        ],
+        [
+          "EF89LP18",
+          "Explorar e analisar instâncias e canais de participação disponíveis na escola e comunidade"
+        ],
+        [
+          "EF89LP19",
+          "Analisar em cartas abertas, abaixo-assinados e petições o contexto de produção e elementos persuasivos"
+        ],
+        [
+          "EF89LP20",
+          "Comparar propostas políticas e de solução de problemas identificando o que se pretende fazer"
+        ],
+        [
+          "EF89LP21",
+          "Realizar enquetes e pesquisas de opinião levantando prioridades e problemas"
+        ],
+        [
+          "EF89LP22",
+          "Compreender e comparar diferentes posições e interesses em jogo em uma discussão"
+        ],
+        [
+          "EF89LP23",
+          "Analisar em textos argumentativos, reivindicatórios e propositivos os movimentos argumentativos"
+        ],
+        [
+          "EF89LP24",
+          "Realizar pesquisa estabelecendo o recorte das questões e usando fontes confiáveis"
+        ],
+        [
+          "EF89LP25",
+          "Divulgar o resultado de pesquisas por meio de apresentações orais, verbetes e relatórios"
+        ],
+        [
+          "EF89LP26",
+          "Produzir resenhas a partir das notas e/ou esquemas feitos"
+        ],
+        [
+          "EF89LP27",
+          "Tecer considerações e formular problematizações pertinentes em momentos de apresentação oral"
+        ],
+        [
+          "EF89LP28",
+          "Tomar nota de videoaulas, aulas digitais, apresentações multimídias e palestras"
+        ],
+        [
+          "EF89LP29",
+          "Utilizar e perceber mecanismos de progressão temática e coesão em textos"
+        ],
+        [
+          "EF89LP30",
+          "Analisar a estrutura de hipertexto e hiperlinks em textos de divulgação científica"
+        ],
+        [
+          "EF89LP31",
+          "Analisar e utilizar modalização epistêmica (indicação de certeza/probabilidade)"
+        ],
+        [
+          "EF89LP32",
+          "Analisar os efeitos de sentido decorrentes do uso de mecanismos de intertextualidade"
+        ],
+        [
+          "EF89LP33",
+          "Ler de forma autônoma e compreender romances, contos contemporâneos, minicontos, crônicas e poemas"
+        ],
+        [
+          "EF89LP34",
+          "Analisar a organização de texto dramático apresentado em teatro, televisão ou cinema"
+        ],
+        [
+          "EF89LP35",
+          "Criar contos ou crônicas, narrativas de enigma/aventura e outros gêneros literários"
+        ],
+        [
+          "EF89LP36",
+          "Parodiar poemas conhecidos da literatura e criar textos em versos (poemas concretos, ciberpoemas, rap)"
+        ],
+        [
+          "EF89LP37",
+          "Analisar os efeitos de sentido do uso de figuras de linguagem como ironia, eufemismo, antítese, aliteração, assonância"
+        ]
+      ],
+      "Comuns 6º ao 9º Ano (EF69LP)": [
+        [
+          "EF69LP01",
+          "Diferenciar liberdade de expressão de discursos de ódio e posicionamentos que violam direitos humanos"
+        ],
+        [
+          "EF69LP02",
+          "Analisar e comparar peças publicitárias variadas (cartazes, folhetos, anúncios, vídeos)"
+        ],
+        [
+          "EF69LP03",
+          "Identificar em notícias o fato central, principais circunstâncias e eventuais decorrências"
+        ],
+        [
+          "EF69LP04",
+          "Identificar e analisar os efeitos de sentido que fortalecem a persuasão nos textos publicitários"
+        ],
+        [
+          "EF69LP05",
+          "Inferir e justificar em textos multissemióticos (tirinhas, charges, memes) o efeito de humor, ironia ou crítica"
+        ],
+        [
+          "EF69LP06",
+          "Produzir e publicar notícias, fotodenúncias, reportagens, entrevistas e textos jornalísticos"
+        ],
+        [
+          "EF69LP07",
+          "Produzir textos em diferentes gêneros considerando contexto de produção, planejamento e revisão"
+        ],
+        [
+          "EF69LP08",
+          "Revisar/editar o texto produzido tendo em vista adequação ao contexto e correção linguística"
+        ],
+        [
+          "EF69LP09",
+          "Planejar uma campanha publicitária sobre questões/problemas relevantes"
+        ],
+        [
+          "EF69LP10",
+          "Produzir notícias para rádios, TV ou vídeos, podcasts e entrevistas"
+        ],
+        [
+          "EF69LP11",
+          "Identificar e analisar posicionamentos defendidos e refutados na escuta de interações polêmicas"
+        ],
+        [
+          "EF69LP12",
+          "Desenvolver estratégias de planejamento, elaboração, revisão e edição de textos orais"
+        ],
+        [
+          "EF69LP13",
+          "Engajar-se e contribuir com a busca de conclusões comuns relativas a problemas de interesse coletivo"
+        ],
+        [
+          "EF69LP14",
+          "Formular perguntas e decompor temas/questões polêmicas com base em fontes confiáveis"
+        ],
+        [
+          "EF69LP15",
+          "Apresentar argumentos e contra-argumentos coerentes respeitando turnos de fala em debates"
+        ],
+        [
+          "EF69LP16",
+          "Analisar e utilizar as formas de composição dos gêneros jornalísticos da ordem do relatar e argumentar"
+        ],
+        [
+          "EF69LP17",
+          "Perceber e analisar os recursos estilísticos e semióticos dos gêneros jornalísticos e publicitários"
+        ],
+        [
+          "EF69LP18",
+          "Utilizar na escrita/reescrita de textos argumentativos recursos linguísticos que marquem relações de sentido"
+        ],
+        [
+          "EF69LP19",
+          "Analisar em gêneros orais a importância da entonação, ritmo, altura e postura"
+        ],
+        [
+          "EF69LP20",
+          "Identificar características da organização e forma de textos normativos e legais (leis, estatutos, regimentos)"
+        ],
+        [
+          "EF69LP21",
+          "Posicionar-se em relação a conteúdos veiculados em práticas não institucionalizadas de participação social"
+        ],
+        [
+          "EF69LP22",
+          "Produzir, revisar e editar textos reivindicatórios ou propositivos (abaixo-assinados, cartas abertas)"
+        ],
+        [
+          "EF69LP23",
+          "Contribuir com a escrita de textos normativos (regras de convivência, regimentos)"
+        ],
+        [
+          "EF69LP24",
+          "Discutir casos reais ou simulações submetidos a juízo que envolvam direitos e deveres"
+        ],
+        [
+          "EF69LP25",
+          "Posicionar-se de forma consistente e sustentada em uma discussão, assembleia ou debate"
+        ],
+        [
+          "EF69LP26",
+          "Tomar nota em discussões, debates, palestras e apresentações"
+        ],
+        [
+          "EF69LP27",
+          "Analisar a forma composicional de textos pertencentes a gêneros normativos/jurídicos e reivindicatórios"
+        ],
+        [
+          "EF69LP28",
+          "Observar os mecanismos de modalização adequados aos textos jurídicos e reivindicatórios"
+        ],
+        [
+          "EF69LP29",
+          "Refletir sobre a relação entre os contextos de produção dos gêneros de divulgação científica e aspectos linguísticos"
+        ],
+        [
+          "EF69LP30",
+          "Comparar conteúdos, dados e informações de diferentes fontes considerando contexto de produção"
+        ],
+        [
+          "EF69LP31",
+          "Utilizar pistas linguísticas para compreender a hierarquização das proposições em textos"
+        ],
+        [
+          "EF69LP32",
+          "Selecionar informações e dados relevantes de fontes diversas elaborando sínteses"
+        ],
+        [
+          "EF69LP33",
+          "Articular o verbal com esquemas, infográficos e imagens em textos de divulgação científica"
+        ],
+        [
+          "EF69LP34",
+          "Grifar as partes essenciais do texto, elaborar roteiros, esquemas, resumos e mapas conceituais"
+        ],
+        [
+          "EF69LP35",
+          "Planejar textos de divulgação científica a partir de recorte temático e pesquisa"
+        ],
+        [
+          "EF69LP36",
+          "Produzir, revisar e editar textos voltados para a divulgação do conhecimento e de dados"
+        ],
+        [
+          "EF69LP37",
+          "Produzir roteiros para elaboração de vídeos de diferentes tipos"
+        ],
+        [
+          "EF69LP38",
+          "Organizar dados e informações pesquisados em painéis ou slides de apresentação"
+        ],
+        [
+          "EF69LP39",
+          "Definir o recorte temático da entrevista e formular roteiro de perguntas"
+        ],
+        [
+          "EF69LP40",
+          "Analisar em gravações de seminários e palestras a construção composicional dos gêneros de apresentação"
+        ],
+        [
+          "EF69LP41",
+          "Usar adequadamente ferramentas de apoio a apresentações orais"
+        ],
+        [
+          "EF69LP42",
+          "Analisar a construção composicional dos textos pertencentes a gêneros de divulgação do conhecimento"
+        ],
+        [
+          "EF69LP43",
+          "Identificar e utilizar os modos de introdução de outras vozes no texto (citações, paráfrases)"
+        ],
+        [
+          "EF69LP44",
+          "Inferir a presença de valores sociais, culturais e humanos em textos literários"
+        ],
+        [
+          "EF69LP45",
+          "Posicionar-se criticamente em relação a textos pertencentes a gêneros como quarta-capa, sinopse e resenha"
+        ],
+        [
+          "EF69LP46",
+          "Participar de práticas de compartilhamento de leitura/recepção de obras literárias"
+        ],
+        [
+          "EF69LP47",
+          "Analisar em textos narrativos ficcionais formas de composição, conflito gerador, foco narrativo, tempo e espaço"
+        ],
+        [
+          "EF69LP48",
+          "Interpretar em poemas efeitos produzidos pelo uso de recursos expressivos sonoros, semânticos e gráficos"
+        ],
+        [
+          "EF69LP49",
+          "Mostrar-se interessado e envolvido pela leitura de livros de literatura"
+        ],
+        [
+          "EF69LP50",
+          "Elaborar texto teatral a partir da adaptação de romances, contos, mitos ou narrativas"
+        ],
+        [
+          "EF69LP51",
+          "Engajar-se ativamente nos processos de planejamento, textualização e revisão de textos literários"
+        ],
+        [
+          "EF69LP52",
+          "Representar cenas ou textos dramáticos considerando entonação, ritmo e expressão corporal"
+        ],
+        [
+          "EF69LP53",
+          "Ler em voz alta textos literários diversos expressando compreensão e interpretação"
+        ],
+        [
+          "EF69LP54",
+          "Analisar os efeitos de sentido decorrentes da interação entre elementos linguísticos e figuras de linguagem"
+        ],
+        [
+          "EF69LP55",
+          "Reconhecer as variedades da língua falada, o conceito de norma-padrão e o de preconceito linguístico"
+        ],
+        [
+          "EF69LP56",
+          "Fazer uso consciente e reflexivo de regras e normas da norma-padrão em situações formais"
+        ]
+      ]
+    },
+    "9º Ano": {
+      "Específicas do 9º Ano (EF09LP)": [
+        [
+          "EF09LP01",
+          "Analisar o fenômeno da disseminação de notícias falsas nas redes sociais e desenvolver estratégias de checagem"
+        ],
+        [
+          "EF09LP02",
+          "Analisar e comentar a cobertura da imprensa sobre fatos de relevância social"
+        ],
+        [
+          "EF09LP03",
+          "Produzir artigos de opinião assumindo posição diante de tema polêmico e argumentando de acordo com a estrutura"
+        ],
+        [
+          "EF09LP04",
+          "Escrever textos corretamente de acordo com a norma-padrão com estruturas sintáticas complexas"
+        ],
+        [
+          "EF09LP05",
+          "Identificar em textos lidos orações com a estrutura sujeito-verbo de ligação-predicativo"
+        ],
+        [
+          "EF09LP06",
+          "Diferenciar em textos lidos o efeito de sentido do uso dos verbos de ligação 'ser', 'estar', 'ficar', 'parecer'"
+        ],
+        [
+          "EF09LP07",
+          "Comparar o uso de regência verbal e regência nominal na norma-padrão com seu uso no português coloquial"
+        ],
+        [
+          "EF09LP08",
+          "Identificar em textos lidos a relação que conjunções e locuções conjuntivas coordenativas e subordinativas estabelecem"
+        ],
+        [
+          "EF09LP09",
+          "Identificar efeitos de sentido do uso de orações adjetivas restritivas e explicativas"
+        ],
+        [
+          "EF09LP10",
+          "Comparar as regras de colocação pronominal na norma-padrão com o seu uso no português brasileiro coloquial"
+        ],
+        [
+          "EF09LP11",
+          "Inferir efeitos de sentido decorrentes do uso de recursos de coesão sequencial (conjunções e articuladores)"
+        ],
+        [
+          "EF09LP12",
+          "Identificar estrangeirismos caracterizando-os segundo a conservação ou não de sua forma gráfica de origem"
+        ]
+      ],
+      "Ciclo 8º e 9º Ano (EF89LP)": [
+        [
+          "EF89LP01",
+          "Analisar os interesses que movem o campo jornalístico e desenvolver atitude crítica frente a fake news"
+        ],
+        [
+          "EF89LP02",
+          "Analisar diferentes práticas (curtir, compartilhar, comentar) e textos pertencentes a gêneros digitais"
+        ],
+        [
+          "EF89LP03",
+          "Analisar textos de opinião (artigos de opinião, editoriais, cartas de leitores, comentários, posts)"
+        ],
+        [
+          "EF89LP04",
+          "Identificar e avaliar teses/opiniões/posicionamentos explícitos e implícitos e argumentos"
+        ],
+        [
+          "EF89LP05",
+          "Analisar o efeito de sentido produzido pelo uso em textos de recurso a formas de apropriação textual (paródias, paráfrases)"
+        ],
+        [
+          "EF89LP06",
+          "Analisar o uso de recursos persuasivos em textos argumentativos diversos"
+        ],
+        [
+          "EF89LP07",
+          "Analisar em notícias, reportagens e peças publicitárias efeitos de sentido de escolhas de imagem e som"
+        ],
+        [
+          "EF89LP08",
+          "Planejar reportagem impressa e em outras mídias considerando o contexto de produção"
+        ],
+        [
+          "EF89LP09",
+          "Produzir reportagem impressa com título, linha fina, estruturação adequada e entrevistas"
+        ],
+        [
+          "EF89LP10",
+          "Planejar artigos de opinião tendo em vista as condições de produção do texto"
+        ],
+        [
+          "EF89LP11",
+          "Produzir, revisar e editar peças e campanhas publicitárias"
+        ],
+        [
+          "EF89LP12",
+          "Planejar coletivamente a realização de um debate sobre tema previamente definido"
+        ],
+        [
+          "EF89LP13",
+          "Planejar entrevistas orais com pessoas ligadas ao fato noticiado"
+        ],
+        [
+          "EF89LP14",
+          "Analisar em textos argumentativos e propositivos os movimentos argumentativos de sustentação e refutação"
+        ],
+        [
+          "EF89LP15",
+          "Utilizar nos debates operadores argumentativos que marcam a defesa de ideia e o diálogo"
+        ],
+        [
+          "EF89LP16",
+          "Analisar a modalização realizada em textos noticiosos e argumentativos"
+        ],
+        [
+          "EF89LP17",
+          "Relacionar textos e documentos legais e normativos de importância universal e nacional"
+        ],
+        [
+          "EF89LP18",
+          "Explorar e analisar instâncias e canais de participação disponíveis na escola e comunidade"
+        ],
+        [
+          "EF89LP19",
+          "Analisar em cartas abertas, abaixo-assinados e petições o contexto de produção e elementos persuasivos"
+        ],
+        [
+          "EF89LP20",
+          "Comparar propostas políticas e de solução de problemas identificando o que se pretende fazer"
+        ],
+        [
+          "EF89LP21",
+          "Realizar enquetes e pesquisas de opinião levantando prioridades e problemas"
+        ],
+        [
+          "EF89LP22",
+          "Compreender e comparar diferentes posições e interesses em jogo em uma discussão"
+        ],
+        [
+          "EF89LP23",
+          "Analisar em textos argumentativos, reivindicatórios e propositivos os movimentos argumentativos"
+        ],
+        [
+          "EF89LP24",
+          "Realizar pesquisa estabelecendo o recorte das questões e usando fontes confiáveis"
+        ],
+        [
+          "EF89LP25",
+          "Divulgar o resultado de pesquisas por meio de apresentações orais, verbetes e relatórios"
+        ],
+        [
+          "EF89LP26",
+          "Produzir resenhas a partir das notas e/ou esquemas feitos"
+        ],
+        [
+          "EF89LP27",
+          "Tecer considerações e formular problematizações pertinentes em momentos de apresentação oral"
+        ],
+        [
+          "EF89LP28",
+          "Tomar nota de videoaulas, aulas digitais, apresentações multimídias e palestras"
+        ],
+        [
+          "EF89LP29",
+          "Utilizar e perceber mecanismos de progressão temática e coesão em textos"
+        ],
+        [
+          "EF89LP30",
+          "Analisar a estrutura de hipertexto e hiperlinks em textos de divulgação científica"
+        ],
+        [
+          "EF89LP31",
+          "Analisar e utilizar modalização epistêmica (indicação de certeza/probabilidade)"
+        ],
+        [
+          "EF89LP32",
+          "Analisar os efeitos de sentido decorrentes do uso de mecanismos de intertextualidade"
+        ],
+        [
+          "EF89LP33",
+          "Ler de forma autônoma e compreender romances, contos contemporâneos, minicontos, crônicas e poemas"
+        ],
+        [
+          "EF89LP34",
+          "Analisar a organização de texto dramático apresentado em teatro, televisão ou cinema"
+        ],
+        [
+          "EF89LP35",
+          "Criar contos ou crônicas, narrativas de enigma/aventura e outros gêneros literários"
+        ],
+        [
+          "EF89LP36",
+          "Parodiar poemas conhecidos da literatura e criar textos em versos (poemas concretos, ciberpoemas, rap)"
+        ],
+        [
+          "EF89LP37",
+          "Analisar os efeitos de sentido do uso de figuras de linguagem como ironia, eufemismo, antítese, aliteração, assonância"
+        ]
+      ],
+      "Comuns 6º ao 9º Ano (EF69LP)": [
+        [
+          "EF69LP01",
+          "Diferenciar liberdade de expressão de discursos de ódio e posicionamentos que violam direitos humanos"
+        ],
+        [
+          "EF69LP02",
+          "Analisar e comparar peças publicitárias variadas (cartazes, folhetos, anúncios, vídeos)"
+        ],
+        [
+          "EF69LP03",
+          "Identificar em notícias o fato central, principais circunstâncias e eventuais decorrências"
+        ],
+        [
+          "EF69LP04",
+          "Identificar e analisar os efeitos de sentido que fortalecem a persuasão nos textos publicitários"
+        ],
+        [
+          "EF69LP05",
+          "Inferir e justificar em textos multissemióticos (tirinhas, charges, memes) o efeito de humor, ironia ou crítica"
+        ],
+        [
+          "EF69LP06",
+          "Produzir e publicar notícias, fotodenúncias, reportagens, entrevistas e textos jornalísticos"
+        ],
+        [
+          "EF69LP07",
+          "Produzir textos em diferentes gêneros considerando contexto de produção, planejamento e revisão"
+        ],
+        [
+          "EF69LP08",
+          "Revisar/editar o texto produzido tendo em vista adequação ao contexto e correção linguística"
+        ],
+        [
+          "EF69LP09",
+          "Planejar uma campanha publicitária sobre questões/problemas relevantes"
+        ],
+        [
+          "EF69LP10",
+          "Produzir notícias para rádios, TV ou vídeos, podcasts e entrevistas"
+        ],
+        [
+          "EF69LP11",
+          "Identificar e analisar posicionamentos defendidos e refutados na escuta de interações polêmicas"
+        ],
+        [
+          "EF69LP12",
+          "Desenvolver estratégias de planejamento, elaboração, revisão e edição de textos orais"
+        ],
+        [
+          "EF69LP13",
+          "Engajar-se e contribuir com a busca de conclusões comuns relativas a problemas de interesse coletivo"
+        ],
+        [
+          "EF69LP14",
+          "Formular perguntas e decompor temas/questões polêmicas com base em fontes confiáveis"
+        ],
+        [
+          "EF69LP15",
+          "Apresentar argumentos e contra-argumentos coerentes respeitando turnos de fala em debates"
+        ],
+        [
+          "EF69LP16",
+          "Analisar e utilizar as formas de composição dos gêneros jornalísticos da ordem do relatar e argumentar"
+        ],
+        [
+          "EF69LP17",
+          "Perceber e analisar os recursos estilísticos e semióticos dos gêneros jornalísticos e publicitários"
+        ],
+        [
+          "EF69LP18",
+          "Utilizar na escrita/reescrita de textos argumentativos recursos linguísticos que marquem relações de sentido"
+        ],
+        [
+          "EF69LP19",
+          "Analisar em gêneros orais a importância da entonação, ritmo, altura e postura"
+        ],
+        [
+          "EF69LP20",
+          "Identificar características da organização e forma de textos normativos e legais (leis, estatutos, regimentos)"
+        ],
+        [
+          "EF69LP21",
+          "Posicionar-se em relação a conteúdos veiculados em práticas não institucionalizadas de participação social"
+        ],
+        [
+          "EF69LP22",
+          "Produzir, revisar e editar textos reivindicatórios ou propositivos (abaixo-assinados, cartas abertas)"
+        ],
+        [
+          "EF69LP23",
+          "Contribuir com a escrita de textos normativos (regras de convivência, regimentos)"
+        ],
+        [
+          "EF69LP24",
+          "Discutir casos reais ou simulações submetidos a juízo que envolvam direitos e deveres"
+        ],
+        [
+          "EF69LP25",
+          "Posicionar-se de forma consistente e sustentada em uma discussão, assembleia ou debate"
+        ],
+        [
+          "EF69LP26",
+          "Tomar nota em discussões, debates, palestras e apresentações"
+        ],
+        [
+          "EF69LP27",
+          "Analisar a forma composicional de textos pertencentes a gêneros normativos/jurídicos e reivindicatórios"
+        ],
+        [
+          "EF69LP28",
+          "Observar os mecanismos de modalização adequados aos textos jurídicos e reivindicatórios"
+        ],
+        [
+          "EF69LP29",
+          "Refletir sobre a relação entre os contextos de produção dos gêneros de divulgação científica e aspectos linguísticos"
+        ],
+        [
+          "EF69LP30",
+          "Comparar conteúdos, dados e informações de diferentes fontes considerando contexto de produção"
+        ],
+        [
+          "EF69LP31",
+          "Utilizar pistas linguísticas para compreender a hierarquização das proposições em textos"
+        ],
+        [
+          "EF69LP32",
+          "Selecionar informações e dados relevantes de fontes diversas elaborando sínteses"
+        ],
+        [
+          "EF69LP33",
+          "Articular o verbal com esquemas, infográficos e imagens em textos de divulgação científica"
+        ],
+        [
+          "EF69LP34",
+          "Grifar as partes essenciais do texto, elaborar roteiros, esquemas, resumos e mapas conceituais"
+        ],
+        [
+          "EF69LP35",
+          "Planejar textos de divulgação científica a partir de recorte temático e pesquisa"
+        ],
+        [
+          "EF69LP36",
+          "Produzir, revisar e editar textos voltados para a divulgação do conhecimento e de dados"
+        ],
+        [
+          "EF69LP37",
+          "Produzir roteiros para elaboração de vídeos de diferentes tipos"
+        ],
+        [
+          "EF69LP38",
+          "Organizar dados e informações pesquisados em painéis ou slides de apresentação"
+        ],
+        [
+          "EF69LP39",
+          "Definir o recorte temático da entrevista e formular roteiro de perguntas"
+        ],
+        [
+          "EF69LP40",
+          "Analisar em gravações de seminários e palestras a construção composicional dos gêneros de apresentação"
+        ],
+        [
+          "EF69LP41",
+          "Usar adequadamente ferramentas de apoio a apresentações orais"
+        ],
+        [
+          "EF69LP42",
+          "Analisar a construção composicional dos textos pertencentes a gêneros de divulgação do conhecimento"
+        ],
+        [
+          "EF69LP43",
+          "Identificar e utilizar os modos de introdução de outras vozes no texto (citações, paráfrases)"
+        ],
+        [
+          "EF69LP44",
+          "Inferir a presença de valores sociais, culturais e humanos em textos literários"
+        ],
+        [
+          "EF69LP45",
+          "Posicionar-se criticamente em relação a textos pertencentes a gêneros como quarta-capa, sinopse e resenha"
+        ],
+        [
+          "EF69LP46",
+          "Participar de práticas de compartilhamento de leitura/recepção de obras literárias"
+        ],
+        [
+          "EF69LP47",
+          "Analisar em textos narrativos ficcionais formas de composição, conflito gerador, foco narrativo, tempo e espaço"
+        ],
+        [
+          "EF69LP48",
+          "Interpretar em poemas efeitos produzidos pelo uso de recursos expressivos sonoros, semânticos e gráficos"
+        ],
+        [
+          "EF69LP49",
+          "Mostrar-se interessado e envolvido pela leitura de livros de literatura"
+        ],
+        [
+          "EF69LP50",
+          "Elaborar texto teatral a partir da adaptação de romances, contos, mitos ou narrativas"
+        ],
+        [
+          "EF69LP51",
+          "Engajar-se ativamente nos processos de planejamento, textualização e revisão de textos literários"
+        ],
+        [
+          "EF69LP52",
+          "Representar cenas ou textos dramáticos considerando entonação, ritmo e expressão corporal"
+        ],
+        [
+          "EF69LP53",
+          "Ler em voz alta textos literários diversos expressando compreensão e interpretação"
+        ],
+        [
+          "EF69LP54",
+          "Analisar os efeitos de sentido decorrentes da interação entre elementos linguísticos e figuras de linguagem"
+        ],
+        [
+          "EF69LP55",
+          "Reconhecer as variedades da língua falada, o conceito de norma-padrão e o de preconceito linguístico"
+        ],
+        [
+          "EF69LP56",
+          "Fazer uso consciente e reflexivo de regras e normas da norma-padrão em situações formais"
+        ]
+      ]
+    }
+  }
+}
