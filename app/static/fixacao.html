@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Listas de Fixação (2 por Folha)</title>
+<style>
+  :root {
+    --primary: #0f766e;
+    --primary-dark: #115e59;
+    --primary-light: #f0fdfa;
+    --accent: #1e3a8a;
+    --bg: #f1f5f9;
+    --card: #ffffff;
+    --border: #cbd5e1;
+    --text: #0f172a;
+    --muted: #475569;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.45;
+  }
+  header.sub-hero {
+    background: linear-gradient(135deg, #0f766e, #1e3a8a);
+    color: #fff;
+    padding: 18px 20px;
+  }
+  header.sub-hero h1 { margin: 0 0 4px; font-size: 1.35rem; }
+  header.sub-hero p { margin: 0; font-size: 0.9rem; opacity: 0.92; }
+  main { max-width: 1120px; margin: 18px auto 48px; padding: 0 14px; }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 18px;
+    margin-bottom: 16px;
+    box-shadow: 0 2px 6px rgba(15, 23, 42, 0.04);
+  }
+  .card h2 {
+    margin: 0 0 12px;
+    font-size: 1.08rem;
+    color: var(--primary-dark);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .step-num {
+    background: var(--primary);
+    color: #fff;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.82rem;
+    font-weight: 700;
+  }
+  .grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  .grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+  .grid-4 { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+  @media (max-width: 780px) {
+    .grid-2, .grid-3, .grid-4 { grid-template-columns: 1fr; }
+  }
+  label { display: block; font-size: 0.83rem; font-weight: 600; color: var(--muted); margin-bottom: 4px; }
+  input[type="text"], input[type="password"], input[type="number"], select, textarea {
+    width: 100%;
+    padding: 9px 10px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    font-size: 0.93rem;
+    background: #fff;
+    color: var(--text);
+  }
+  textarea { resize: vertical; min-height: 62px; }
+  .chips-box {
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 10px;
+    background: #f8fafc;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+  }
+  .chip {
+    border: 1px solid #cbd5e1;
+    background: #fff;
+    border-radius: 999px;
+    padding: 6px 12px;
+    font-size: 0.82rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.12s;
+  }
+  .chip:hover { border-color: var(--primary); }
+  .chip.selected { background: var(--primary); color: #fff; border-color: var(--primary); }
+  .quick-qtd { display: flex; gap: 6px; margin-top: 6px; flex-wrap: wrap; }
+  .q-pill {
+    border: 1px solid var(--border);
+    background: #f8fafc;
+    border-radius: 6px;
+    padding: 4px 10px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .q-pill:hover { background: var(--primary-light); border-color: var(--primary); }
+  .btn {
+    border: none;
+    border-radius: 9px;
+    padding: 11px 18px;
+    font-size: 0.95rem;
+    font-weight: 700;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .btn-primary { background: var(--primary); color: #fff; }
+  .btn-primary:hover { background: var(--primary-dark); }
+  .btn-accent { background: var(--accent); color: #fff; }
+  .btn-outline { background: #fff; color: var(--primary-dark); border: 1.5px solid var(--primary); }
+  .btn:disabled { opacity: 0.55; cursor: not-allowed; }
+  .status-bar {
+    margin-top: 10px;
+    padding: 10px 12px;
+    border-radius: 8px;
+    font-size: 0.88rem;
+    display: none;
+  }
+  .status-bar.info { display: block; background: #eff6ff; color: #1e3a8a; border: 1px solid #bfdbfe; }
+  .status-bar.ok { display: block; background: #ecfdf5; color: #065f46; border: 1px solid #a7f3d0; }
+  .status-bar.err { display: block; background: #fef2f2; color: #991b1b; border: 1px solid #fecaca; }
+  .ex-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+    gap: 8px;
+    max-height: 380px;
+    overflow-y: auto;
+    padding: 4px;
+  }
+  .ex-item {
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 8px;
+    background: #f8fafc;
+    font-size: 0.84rem;
+  }
+  .ex-item input { margin-top: 4px; font-size: 0.82rem; padding: 5px 7px; }
+  .check-inline {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.86rem;
+    font-weight: 600;
+    cursor: pointer;
+    margin-right: 16px;
+  }
+  .dl-grid { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; }
+</style>
+</head>
+<body>
+<header class="sub-hero">
+  <h1>Listas de Fixação e Recuperação — Até 50 Exercícios (2 por Folha A4)</h1>
+  <p>Treino repetitivo condensado sobre conteúdos básicos gerais de todas as disciplinas, pronto para imprimir 2 cópias lado a lado em 1 folha A4 paisagem.</p>
+</header>
+
+<main>
+  <!-- PASSO 1: DISCIPLINA E CONTEÚDOS GERAIS -->
+  <section class="card">
+    <h2><span class="step-num">1</span> Disciplina e Conteúdos Básicos Gerais (sem prender a ano)</h2>
+    <div class="grid-2">
+      <div>
+        <label for="disciplina">Disciplina</label>
+        <select id="disciplina"></select>
+      </div>
+      <div>
+        <label for="apiKey">Chave Gemini API (opcional se configurada no Cloud Run)</label>
+        <input type="password" id="apiKey" placeholder="Usando chave do servidor, se configurada">
+      </div>
+    </div>
+    <div style="margin-top:12px;">
+      <label>Selecione um ou mais conteúdos básicos:</label>
+      <div id="topicosChips" class="chips-box">Carregando conteúdos...</div>
+    </div>
+    <div style="margin-top:10px;">
+      <label for="topicosTexto">Conteúdo(s) da Lista (edite ou escreva qualquer tema básico)</label>
+      <textarea id="topicosTexto" placeholder="Ex.: Sistemas de Equações pelo método da adição, Frações com denominadores diferentes..."></textarea>
+    </div>
+  </section>
+
+  <!-- PASSO 2: QUANTIDADE E GERAÇÃO -->
+  <section class="card">
+    <h2><span class="step-num">2</span> Quantidade (até 50) e Progressão dos Exercícios</h2>
+    <div class="grid-3">
+      <div>
+        <label for="qtdExercicios">Quantidade de Exercícios (5 a 50)</label>
+        <input type="number" id="qtdExercicios" min="5" max="50" value="30">
+        <div class="quick-qtd">
+          <button type="button" class="q-pill" onclick="setQtd(20)">20</button>
+          <button type="button" class="q-pill" onclick="setQtd(30)">30</button>
+          <button type="button" class="q-pill" onclick="setQtd(40)">40</button>
+          <button type="button" class="q-pill" onclick="setQtd(50)">50</button>
+        </div>
+      </div>
+      <div>
+        <label for="nivel">Progressão / Dificuldade</label>
+        <select id="nivel">
+          <option value="Progressivo (do mais simples ao intermediário)" selected>Progressivo (Fácil → Intermediário)</option>
+          <option value="Básico / Essencial (treino direto)">Básico / Essencial (treino direto)</option>
+          <option value="Intermediário (reforço)">Intermediário (reforço)</option>
+          <option value="Misto (básico + desafios curtos)">Misto (básico + desafios curtos)</option>
+        </select>
+      </div>
+      <div>
+        <label for="observacoes">Regras Extras (opcional)</label>
+        <input type="text" id="observacoes" placeholder="Ex.: Só método da adição, resultados inteiros positivos">
+      </div>
+    </div>
+    <div style="margin-top:14px;">
+      <button class="btn btn-primary" id="btnGerar" onclick="gerarLista()">⚡ Gerar Exercícios de Fixação com IA</button>
+    </div>
+    <div id="statusGen" class="status-bar"></div>
+  </section>
+
+  <!-- PASSO 3: REVISÃO RÁPIDA -->
+  <section class="card" id="cardReview" style="display:none;">
+    <h2><span class="step-num">3</span> Revisar Exercícios e Gabaritos (<span id="countEx">0</span> itens)</h2>
+    <div id="exEditor" class="ex-grid"></div>
+  </section>
+
+  <!-- PASSO 4: LAYOUT 2 POR FOLHA & COMPILAÇÃO -->
+  <section class="card">
+    <h2><span class="step-num">4</span> Cabeçalho, Layout Condensado e Download dos PDFs</h2>
+    <div class="grid-3">
+      <div>
+        <label for="escolaPreset">Escola (Logo Embutido)</label>
+        <select id="escolaPreset">
+          <option value="HELO">EMEF Profª Heloisa de Castro (HELO)</option>
+          <option value="FPS">EMEF Prof. Francisco de Paula Santos (FPS)</option>
+          <option value="JOAQUIM">EMEF Prof. Joaquim de Campos (JOAQUIM)</option>
+          <option value="ANA">EMEIEF Profª Ana de Barros Sernigói (ANA)</option>
+          <option value="CUSTOM">Outra Escola / Logo Próprio</option>
+        </select>
+      </div>
+      <div>
+        <label for="escolaNome">Nome da Escola</label>
+        <input type="text" id="escolaNome" value="EMEF Profª Heloisa de Castro Encarnação Pinto Barboza">
+      </div>
+      <div>
+        <label for="logoFile">Logo Personalizado (opcional)</label>
+        <input type="file" id="logoFile" accept="image/*">
+      </div>
+      <div>
+        <label for="titulo">Título da Folha</label>
+        <input type="text" id="titulo" value="Atividade de Fixação - Matemática">
+      </div>
+      <div>
+        <label for="professorNome">Professor(a)</label>
+        <input type="text" id="professorNome" value="Prof. Heron Gonzalez">
+      </div>
+      <div>
+        <label for="turma">Turma (opcional — vazio = linha em branco)</label>
+        <input type="text" id="turma" placeholder="Ex.: 8º Ano">
+      </div>
+      <div>
+        <label for="colunas">Colunas de Exercícios</label>
+        <select id="colunas">
+          <option value="2">2 Colunas (frases curtas)</option>
+          <option value="3" selected>3 Colunas (padrão compacto / contas)</option>
+          <option value="4">4 Colunas (40–50 contas curtas)</option>
+        </select>
+      </div>
+      <div>
+        <label for="espacamento">Espaço Entre Exercícios</label>
+        <select id="espacamento">
+          <option value="compacto">Compacto (ideal para 40–50 itens)</option>
+          <option value="medio" selected>Médio (ideal para 25–35 itens)</option>
+          <option value="amplo">Amplo (espaço para cálculos — ex.: sistemas)</option>
+        </select>
+      </div>
+      <div>
+        <label for="tamanhoFonte">Tamanho da Fonte</label>
+        <select id="tamanhoFonte">
+          <option value="10pt">10pt (Ultra condensado)</option>
+          <option value="11pt" selected>11pt (Padrão legível)</option>
+        </select>
+      </div>
+      <div style="grid-column: span 3;">
+        <label for="instrucoes">Instruções no Cabeçalho</label>
+        <textarea id="instrucoes" placeholder="Preenchido automaticamente ao gerar, mas você pode editar aqui...">Resolva os exercícios abaixo deixando os cálculos ou justificativas registrados. Bom trabalho!</textarea>
+      </div>
+    </div>
+    <div style="margin-top:10px;">
+      <label class="check-inline"><input type="checkbox" id="duasPorFolha" checked> 📄📄 Imprimir 2 listas idênticas por folha A4 paisagem (economiza 50% de papel)</label>
+      <label class="check-inline"><input type="checkbox" id="incluirLatex"> Incluir arquivos .tex</label>
+    </div>
+    <div style="margin-top:14px;">
+      <button class="btn btn-accent" id="btnCompilar" onclick="compilarPdfs()">📄 Gerar PDF da Lista (2 por Folha) + Gabarito</button>
+    </div>
+    <div id="statusPdf" class="status-bar"></div>
+    <div id="downloadsArea" class="dl-grid"></div>
+  </section>
+</main>
+
+<script>
+let CATALOGO = {};
+let SELECTED_TOPICS = new Set();
+let EXERCICIOS = [];
+
+const SCHOOL_NAMES = {
+  HELO: "EMEF Profª Heloisa de Castro Encarnação Pinto Barboza",
+  FPS: "EMEF Prof. Francisco de Paula Santos",
+  JOAQUIM: "EMEF Prof. Joaquim de Campos",
+  ANA: "EMEIEF Profª Ana de Barros Sernigói",
+};
+
+function setStatus(id, type, msg) {
+  const el = document.getElementById(id);
+  el.className = "status-bar " + type;
+  el.textContent = msg;
+}
+
+function setQtd(n) {
+  document.getElementById("qtdExercicios").value = n;
+  if (n >= 40) {
+    document.getElementById("espacamento").value = "compacto";
+    document.getElementById("tamanhoFonte").value = "10pt";
+  } else if (n <= 25) {
+    document.getElementById("espacamento").value = "amplo";
+  } else {
+    document.getElementById("espacamento").value = "medio";
+  }
+}
+
+async function init() {
+  try {
+    const [hRes, cRes] = await Promise.all([fetch("/api/health"), fetch("/api/fixacao/catalogo")]);
+    const health = await hRes.json();
+    CATALOGO = await cRes.json();
+    if (health.has_server_key) {
+      document.getElementById("apiKey").placeholder = "Chave Gemini configurada no servidor (opcional preencher)";
+    }
+    const sel = document.getElementById("disciplina");
+    sel.innerHTML = "";
+    Object.keys(CATALOGO).forEach(d => {
+      const opt = document.createElement("option");
+      opt.value = d;
+      opt.textContent = d;
+      sel.appendChild(opt);
+    });
+    sel.onchange = () => {
+      SELECTED_TOPICS.clear();
+      document.getElementById("titulo").value = "Atividade de Fixação - " + sel.value;
+      renderTopicos();
+    };
+    renderTopicos();
+  } catch (e) {
+    setStatus("statusGen", "err", "Erro ao carregar catálogo de fixação: " + e.message);
+  }
+}
+
+function renderTopicos() {
+  const disc = document.getElementById("disciplina").value;
+  const box = document.getElementById("topicosChips");
+  const list = CATALOGO[disc] || [];
+  box.innerHTML = "";
+  list.forEach(item => {
+    const chip = document.createElement("span");
+    chip.className = "chip" + (SELECTED_TOPICS.has(item.titulo) ? " selected" : "");
+    chip.textContent = item.titulo;
+    chip.onclick = () => {
+      if (SELECTED_TOPICS.has(item.titulo)) SELECTED_TOPICS.delete(item.titulo);
+      else SELECTED_TOPICS.add(item.titulo);
+      chip.classList.toggle("selected");
+      document.getElementById("topicosTexto").value = Array.from(SELECTED_TOPICS).join("; ");
+      if (SELECTED_TOPICS.size === 1) {
+        const chosen = list.find(x => SELECTED_TOPICS.has(x.titulo));
+        if (chosen) {
+          document.getElementById("colunas").value = String(chosen.colunas || 3);
+          document.getElementById("instrucoes").value = chosen.instrucao || "";
+        }
+      }
+    };
+    box.appendChild(chip);
+  });
+}
+
+document.getElementById("escolaPreset").onchange = (e) => {
+  if (SCHOOL_NAMES[e.target.value]) {
+    document.getElementById("escolaNome").value = SCHOOL_NAMES[e.target.value];
+  }
+};
+
+function renderEditor() {
+  const card = document.getElementById("cardReview");
+  const box = document.getElementById("exEditor");
+  document.getElementById("countEx").textContent = EXERCICIOS.length;
+  if (!EXERCICIOS.length) { card.style.display = "none"; return; }
+  card.style.display = "block";
+  box.innerHTML = "";
+  EXERCICIOS.forEach((ex, i) => {
+    const div = document.createElement("div");
+    div.className = "ex-item";
+    div.innerHTML = `
+      <div style="display:flex; justify-content:space-between; align-items:center;">
+        <strong>${i + 1})</strong>
+        <button type="button" style="border:none; background:none; color:#dc2626; cursor:pointer; font-size:0.78rem;" onclick="removerEx(${i})">✕</button>
+      </div>
+      <input type="text" value="${(ex.enunciado || "").replace(/"/g, "&quot;")}" onchange="EXERCICIOS[${i}].enunciado = this.value" placeholder="Enunciado">
+      <input type="text" value="${(ex.gabarito || "").replace(/"/g, "&quot;")}" onchange="EXERCICIOS[${i}].gabarito = this.value" placeholder="Gabarito" style="color:#0f766e; font-weight:600;">
+    `;
+    box.appendChild(div);
+  });
+}
+
+function removerEx(i) {
+  EXERCICIOS.splice(i, 1);
+  renderEditor();
+}
+
+async function gerarLista() {
+  const topicos = document.getElementById("topicosTexto").value.trim();
+  if (!topicos) {
+    setStatus("statusGen", "err", "Selecione pelo menos um conteúdo acima ou digite o tema da lista.");
+    return;
+  }
+  const btn = document.getElementById("btnGerar");
+  btn.disabled = true;
+  setStatus("statusGen", "info", "Gerando lista de fixação com Gemini...");
+
+  const fd = new FormData();
+  fd.append("disciplina", document.getElementById("disciplina").value);
+  fd.append("topicos", topicos);
+  fd.append("qtd_exercicios", document.getElementById("qtdExercicios").value);
+  fd.append("nivel", document.getElementById("nivel").value);
+  fd.append("observacoes", document.getElementById("observacoes").value);
+  fd.append("api_key", document.getElementById("apiKey").value);
+
+  try {
+    const res = await fetch("/api/fixacao/generate", { method: "POST", body: fd });
+    const data = await res.json();
+    if (!res.ok) throw new Error(data.detail || "Erro ao gerar lista.");
+    EXERCICIOS = data.exercicios || [];
+    if (data.instrucoes_sugeridas) {
+      document.getElementById("instrucoes").value = data.instrucoes_sugeridas;
+    }
+    renderEditor();
+    setStatus("statusGen", "ok", `Pronto! ${EXERCICIOS.length} exercícios gerados. Confira abaixo e clique em Gerar PDF.`);
+  } catch (e) {
+    setStatus("statusGen", "err", e.message);
+  } finally {
+    btn.disabled = false;
+  }
+}
+
+function b64ToBlob(b64, mime) {
+  const bin = atob(b64);
+  const bytes = new Uint8Array(bin.length);
+  for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+  return new Blob([bytes], { type: mime });
+}
+
+async function compilarPdfs() {
+  if (!EXERCICIOS.length) {
+    setStatus("statusPdf", "err", "Gere os exercícios no Passo 2 antes de compilar.");
+    return;
+  }
+  const btn = document.getElementById("btnCompilar");
+  btn.disabled = true;
+  document.getElementById("downloadsArea").innerHTML = "";
+  setStatus("statusPdf", "info", "Compilando PDF da Lista de Fixação e Gabarito...");
+
+  const fd = new FormData();
+  fd.append("escola_preset", document.getElementById("escolaPreset").value);
+  fd.append("escola_nome", document.getElementById("escolaNome").value);
+  fd.append("professor_nome", document.getElementById("professorNome").value);
+  fd.append("disciplina", document.getElementById("disciplina").value);
+  fd.append("turma", document.getElementById("turma").value);
+  fd.append("titulo", document.getElementById("titulo").value);
+  fd.append("instrucoes", document.getElementById("instrucoes").value);
+  fd.append("duas_por_folha", document.getElementById("duasPorFolha").checked);
+  fd.append("colunas", document.getElementById("colunas").value);
+  fd.append("espacamento", document.getElementById("espacamento").value);
+  fd.append("tamanho_fonte", document.getElementById("tamanhoFonte").value);
+  fd.append("incluir_latex", document.getElementById("incluirLatex").checked);
+  fd.append("exercicios_json", JSON.stringify(EXERCICIOS));
+
+  const logoInput = document.getElementById("logoFile");
+  if (logoInput.files && logoInput.files[0]) {
+    fd.append("logo_file", logoInput.files[0]);
+  }
+
+  try {
+    const res = await fetch("/api/fixacao/compile-pdfs", { method: "POST", body: fd });
+    const data = await res.json();
+    if (!res.ok) throw new Error(data.detail || "Erro ao compilar PDFs.");
+
+    setStatus("statusPdf", "ok", `✅ PDFs prontos! (${data.num_paginas} folha(s) no PDF da lista). Baixe individualmente abaixo:`);
+    const dlArea = document.getElementById("downloadsArea");
+    (data.files || []).forEach(f => {
+      const blob = b64ToBlob(f.b64, f.mime || "application/pdf");
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = f.filename;
+      a.className = "btn " + (f.filename.endsWith(".pdf") ? "btn-primary" : "btn-outline");
+      a.textContent = "⬇️ Baixar " + f.filename;
+      dlArea.appendChild(a);
+    });
+  } catch (e) {
+    setStatus("statusPdf", "err", e.message);
+  } finally {
+    btn.disabled = false;
+  }
+}
+
+init();
+</script>
+</body>
+</html>

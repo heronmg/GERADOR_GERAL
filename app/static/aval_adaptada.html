@@ -90,15 +90,25 @@
   .perfil-card .p-title { font-weight: 700; font-size: 0.92rem; margin-bottom: 4px; }
   .perfil-card .p-desc { font-size: 0.78rem; color: var(--muted); }
   .chips-box {
-    max-height: 170px;
+    max-height: 220px;
     overflow-y: auto;
     border: 1px solid var(--border);
     border-radius: 8px;
-    padding: 8px;
+    padding: 8px 10px;
     background: #f8fafc;
     display: flex;
     flex-wrap: wrap;
     gap: 6px;
+    align-items: flex-start;
+  }
+  .bncc-theme {
+    width: 100%;
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: var(--primary);
+    margin-top: 6px;
+    padding-bottom: 2px;
+    border-bottom: 1px solid #e2e8f0;
   }
   .chip {
     border: 1px solid #cbd5e1;
@@ -471,30 +481,51 @@ function renderDisciplinas() {
   document.getElementById("anoSerie").onchange = () => { SELECTED_HABS.clear(); renderBnccChips(); };
 }
 
+function syncHabsTextarea() {
+  const disc = document.getElementById("disciplina").value;
+  const ano = document.getElementById("anoSerie").value;
+  const temas = (CATALOGO.bncc[disc] && CATALOGO.bncc[disc][ano]) || {};
+  const descMap = {};
+  Object.values(temas).flat().forEach(it => {
+    const code = Array.isArray(it) ? it[0] : it.codigo;
+    const desc = Array.isArray(it) ? it[1] : it.descricao;
+    descMap[code] = desc;
+  });
+  const lines = Array.from(SELECTED_HABS).map(c => descMap[c] ? `${c} — ${descMap[c]}` : c);
+  document.getElementById("habilidades").value = lines.join("\n");
+}
+
 function renderBnccChips() {
   const box = document.getElementById("bnccChips");
   const disc = document.getElementById("disciplina").value;
   const ano = document.getElementById("anoSerie").value;
-  const list = (CATALOGO.bncc[disc] && CATALOGO.bncc[disc][ano]) ? CATALOGO.bncc[disc][ano] : [];
+  const temas = (CATALOGO.bncc[disc] && CATALOGO.bncc[disc][ano]) || {};
+  const entries = Object.entries(temas);
   box.innerHTML = "";
-  if (!list.length) {
+  if (!entries.length) {
     box.textContent = "Nenhuma habilidade cadastrada para este filtro. Digite livremente abaixo.";
     return;
   }
-  list.forEach(h => {
-    const label = typeof h === "string" ? h : `${h.codigo} — ${h.descricao}`;
-    const code = typeof h === "string" ? h.split(" ")[0] : h.codigo;
-    const chip = document.createElement("span");
-    chip.className = "chip" + (SELECTED_HABS.has(label) ? " selected" : "");
-    chip.textContent = label.length > 85 ? label.slice(0, 82) + "..." : label;
-    chip.title = label;
-    chip.onclick = () => {
-      if (SELECTED_HABS.has(label)) SELECTED_HABS.delete(label);
-      else SELECTED_HABS.add(label);
-      chip.classList.toggle("selected");
-      document.getElementById("habilidades").value = Array.from(SELECTED_HABS).join("\n");
-    };
-    box.appendChild(chip);
+  entries.forEach(([tema, lista]) => {
+    const tDiv = document.createElement("div");
+    tDiv.className = "bncc-theme";
+    tDiv.textContent = tema;
+    box.appendChild(tDiv);
+    (lista || []).forEach(item => {
+      const code = Array.isArray(item) ? item[0] : item.codigo;
+      const desc = Array.isArray(item) ? item[1] : item.descricao;
+      const chip = document.createElement("span");
+      chip.className = "chip" + (SELECTED_HABS.has(code) ? " selected" : "");
+      chip.title = desc;
+      chip.textContent = `${code}: ${desc.slice(0, 72)}${desc.length > 72 ? "…" : ""}`;
+      chip.onclick = () => {
+        if (SELECTED_HABS.has(code)) SELECTED_HABS.delete(code);
+        else SELECTED_HABS.add(code);
+        chip.classList.toggle("selected");
+        syncHabsTextarea();
+      };
+      box.appendChild(chip);
+    });
   });
 }
 

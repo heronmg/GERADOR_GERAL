@@ -33,6 +33,10 @@ from .saeb_latex import (
 )
 
 from .adaptado_gemini import generate_adapted_activity
+from .fixacao_catalogo import FIXACAO_CATALOGO
+from .fixacao_gemini import generate_fixacao_list
+from .fixacao_latex import render_fixacao_tex, render_gabarito_fixacao_tex
+
 from .adaptado_latex import (
     build_config_cabecalho as adapt_build_cabecalho,
     build_config_cabecalho_avaliacao_1folha,
@@ -90,6 +94,11 @@ def tab_adaptado():
 @app.get("/tab/aval-adaptada", response_class=HTMLResponse)
 def tab_aval_adaptada():
     return _serve_html("aval_adaptada.html")
+
+
+@app.get("/tab/fixacao", response_class=HTMLResponse)
+def tab_fixacao():
+    return _serve_html("fixacao.html")
 
 
 @app.get("/api/health")
@@ -706,3 +715,119 @@ async def aval_adaptada_api_compile_pdfs(
                         "b64": base64.b64encode(tf.read()).decode("ascii"),
                     })
         return JSONResponse({"files": output_files, "num_paginas": num_paginas_aval})
+
+
+# ==============================================================================
+# ABA 5: LISTAS DE FIXAÇÃO (ATÉ 50 EXERCÍCIOS — 2 POR FOLHA A4 PAISAGEM)
+# ==============================================================================
+
+@app.get("/api/fixacao/catalogo")
+def fixacao_get_catalogo():
+    return FIXACAO_CATALOGO
+
+
+@app.post("/api/fixacao/generate")
+async def fixacao_api_generate(
+    disciplina: str = Form("Matemática"),
+    topicos: str = Form(...),
+    qtd_exercicios: int = Form(30),
+    nivel: str = Form("Progressivo (do mais simples ao intermediário)"),
+    observacoes: str = Form(""),
+    api_key: Optional[str] = Form(None),
+):
+    key = _resolve_api_key(api_key)
+    if not (5 <= qtd_exercicios <= 50):
+        raise HTTPException(status_code=400, detail="A quantidade deve ficar entre 5 e 50 exercícios.")
+    try:
+        return generate_fixacao_list(
+            api_key=key,
+            disciplina=disciplina,
+            topicos=topicos,
+            qtd_exercicios=qtd_exercicios,
+            nivel=nivel,
+            observacoes=observacoes,
+        )
+    except Exception as e:
+        raise HTTPException(status_code=500, detail=f"Erro ao gerar lista de fixação: {str(e)}")
+
+
+@app.post("/api/fixacao/compile-pdfs")
+async def fixacao_api_compile_pdfs(
+    escola_preset: str = Form("HELO"),
+    escola_nome: str = Form("EMEF Profª Heloisa de Castro Encarnação Pinto Barboza"),
+    professor_nome: str = Form("Prof. Heron Gonzalez"),
+    disciplina: str = Form("Matemática"),
+    turma: str = Form(""),
+    titulo: str = Form("Atividade de Fixação"),
+    instrucoes: str = Form("Resolva os exercícios abaixo deixando os cálculos registrados."),
+    duas_por_folha: bool = Form(True),
+    colunas: int = Form(3),
+    espacamento: str = Form("medio"),
+    tamanho_fonte: str = Form("11pt"),
+    incluir_latex: bool = Form(False),
+    exercicios_json: str = Form(...),
+    logo_file: Optional[UploadFile] = File(None),
+):
+    try:
+        exercicios = json.loads(exercicios_json)
+    except Exception:
+        raise HTTPException(status_code=400, detail="JSON de exercícios inválido.")
+    if not exercicios:
+        raise HTTPException(status_code=400, detail="Gere ou adicione pelo menos um exercício.")
+
+    with tempfile.TemporaryDirectory(prefix="fixacao_pdf_") as tmpdir:
+        logo_filename = await prepare_logo(tmpdir, ASSETS_DIR, escola_preset, logo_file)
+        lista_tex = render_fixacao_tex(
+            escola_nome=escola_nome,
+            logo_filename=logo_filename,
+            professor_nome=professor_nome,
+            disciplina=disciplina,
+            turma=turma,
+            titulo=titulo,
+            instrucoes=instrucoes,
+            exercicios=exercicios,
+            duas_por_folha=duas_por_folha,
+            colunas=colunas,
+            espacamento=espacamento,
+            tamanho_fonte=tamanho_fonte,
+        )
+        gab_tex = render_gabarito_fixacao_tex(
+            titulo=titulo,
+            disciplina=disciplina,
+            exercicios=exercicios,
+        )
+
+        files_to_write = {
+            "Lista_Fixacao.tex": lista_tex,
+            "Gabarito_Fixacao.tex": gab_tex,
+        }
+        pdfs_to_build = ["Lista_Fixacao.tex", "Gabarito_Fixacao.tex"]
+        for fname, content in files_to_write.items():
+            with open(os.path.join(tmpdir, fname), "w", encoding="utf-8") as f:
+                f.write(content)
+
+        num_paginas = 1
+        try:
+            num_paginas = run_pdflatex(tmpdir, "Lista_Fixacao.tex")
+            run_pdflatex(tmpdir, "Gabarito_Fixacao.tex")
+        except Exception as e:
+            raise HTTPException(status_code=500, detail=str(e))
+
+        output_files = []
+        for tex_name in pdfs_to_build:
+            pdf_name = tex_name.replace(".tex", ".pdf")
+            with open(os.path.join(tmpdir, pdf_name), "rb") as pf:
+                output_files.append({
+                    "filename": pdf_name,
+                    "mime": "application/pdf",
+                    "b64": base64.b64encode(pf.read()).decode("ascii"),
+                })
+        if incluir_latex:
+            for tex_name in files_to_write:
+                with open(os.path.join(tmpdir, tex_name), "rb") as tf:
+                    output_files.append({
+                        "filename": tex_name,
+                        "mime": "text/plain;charset=utf-8",
+                        "b64": base64.b64encode(tf.read()).decode("ascii"),
+                    })
+        return JSONResponse({"files": output_files, "num_paginas": num_paginas})
