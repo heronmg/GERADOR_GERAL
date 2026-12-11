@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Trabalho de Compensação de Ausência (TCA)</title>
+<link rel="stylesheet" href="/static/unified.css?v=4">
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; line-height: 1.45; }
+  main { max-width: 1120px; margin: 18px auto 48px; padding: 0 14px; }
+  .card { padding: 18px; margin-bottom: 16px; }
+  .card h2 { margin: 0 0 12px; font-size: 1.06rem; color: var(--u-primary-dark); display: flex; align-items: center; gap: 8px; }
+  .step-num { width: 24px; height: 24px; display: inline-flex; align-items: center; justify-content: center; font-size: 0.82rem; font-weight: 700; }
+  .grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  .grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+  .grid-4 { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+  @media (max-width: 780px) { .grid-2, .grid-3, .grid-4 { grid-template-columns: 1fr; } }
+  label { display: block; font-size: 0.83rem; font-weight: 600; color: var(--u-muted); margin-bottom: 4px; }
+  input[type="text"], input[type="password"], input[type="number"], select, textarea {
+    width: 100%; padding: 9px 10px; border: 1px solid var(--u-border); border-radius: 8px;
+    font-size: 0.92rem; background: #fff; color: var(--u-text);
+  }
+  textarea { resize: vertical; min-height: 66px; }
+  .chips-box {
+    max-height: 220px; overflow-y: auto; border: 1px solid var(--u-border); border-radius: 8px;
+    padding: 8px 10px; background: #f8fafc; display: flex; flex-wrap: wrap; gap: 6px; align-items: flex-start;
+  }
+  .bncc-theme { width: 100%; font-size: 0.78rem; font-weight: 700; color: var(--u-primary); margin-top: 6px; padding-bottom: 2px; border-bottom: 1px solid #e2e8f0; }
+  .chip { border: 1px solid #cbd5e1; background: #fff; border-radius: 999px; padding: 5px 10px; font-size: 0.78rem; cursor: pointer; }
+  .chip.selected { background: var(--u-primary); color: #fff; border-color: var(--u-primary); }
+  .btn {
+    border: none; border-radius: 9px; padding: 11px 18px; font-size: 0.94rem; font-weight: 700;
+    cursor: pointer; display: inline-flex; align-items: center; gap: 8px;
+  }
+  .btn-primary { background: var(--u-primary); color: #fff; }
+  .btn-teal { background: var(--u-accent); color: #fff; }
+  .btn-outline { background: #fff; color: var(--u-primary-dark); border: 1.5px solid var(--u-primary); }
+  .btn:disabled { opacity: 0.55; cursor: not-allowed; }
+  .status-bar { margin-top: 10px; padding: 10px 12px; border-radius: 8px; font-size: 0.88rem; display: none; }
+  .status-bar.info { display: block; background: #eff6ff; color: #1e3a8a; border: 1px solid #bfdbfe; }
+  .status-bar.ok { display: block; background: #ecfdf5; color: #065f46; border: 1px solid #a7f3d0; }
+  .status-bar.err { display: block; background: #fef2f2; color: #991b1b; border: 1px solid #fecaca; }
+  .check-inline { display: inline-flex; align-items: center; gap: 6px; font-size: 0.86rem; font-weight: 600; cursor: pointer; margin-right: 14px; }
+  .edit-box { border: 1px solid var(--u-border); border-radius: 10px; padding: 12px; margin-bottom: 10px; background: #f8fafc; }
+  .edit-box h4 { margin: 0 0 8px; font-size: 0.92rem; color: var(--u-primary-dark); }
+  .dl-grid { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Trabalho de Compensação de Ausência (TCA)</h1>
+  <p>Gere o roteiro completo (trabalho escrito manuscrito estruturado por página + comprovante destacável de recebimento) e a lista de exercícios práticos com gabarito.</p>
+</header>
+
+<main>
+  <!-- PASSO 1: DISCIPLINA, ANO E HABILIDADES BNCC -->
+  <section class="card">
+    <h2><span class="step-num">1</span> Disciplina, Ano e Habilidades BNCC</h2>
+    <div class="grid-3">
+      <div>
+        <label for="disciplina">Disciplina</label>
+        <select id="disciplina"></select>
+      </div>
+      <div>
+        <label for="anoSerie">Ano / Série</label>
+        <select id="anoSerie">
+          <option value="6º Ano">6º Ano</option>
+          <option value="7º Ano" selected>7º Ano</option>
+          <option value="8º Ano">8º Ano</option>
+          <option value="9º Ano">9º Ano</option>
+        </select>
+      </div>
+      <div>
+        <label for="apiKey">Chave Gemini API (opcional se no servidor)</label>
+        <input type="password" id="apiKey" placeholder="Usando chave do servidor, se configurada">
+      </div>
+    </div>
+    <div style="margin-top:10px;">
+      <label>Clique nas habilidades BNCC do bimestre para selecionar:</label>
+      <div id="bnccChips" class="chips-box">Carregando catálogo BNCC...</div>
+    </div>
+    <div style="margin-top:10px;">
+      <label for="habilidades">Habilidades BNCC / Conteúdos do TCA</label>
+      <textarea id="habilidades" placeholder="Selecione habilidades acima ou descreva o tema do TCA (ex.: Equações do 1º Grau, Princípios da Igualdade e Problemas)..."></textarea>
+    </div>
+  </section>
+
+  <!-- PASSO 2: ESTRUTURA DO TRABALHO ESCRITO + EXERCÍCIOS -->
+  <section class="card">
+    <h2><span class="step-num">2</span> Trabalho Escrito (Páginas) e Lista de Exercícios</h2>
+    <div class="grid-3">
+      <div>
+        <label for="qtdPaginas">Quantidade de Páginas do Trabalho Escrito</label>
+        <select id="qtdPaginas">
+          <option value="1">1 página manuscrita</option>
+          <option value="2" selected>2 páginas manuscritas (padrão)</option>
+          <option value="3">3 páginas manuscritas</option>
+          <option value="4">4 páginas manuscritas</option>
+          <option value="5">5 páginas manuscritas</option>
+          <option value="6">6 páginas manuscritas</option>
+        </select>
+      </div>
+      <div>
+        <label for="qtdQuestoes">Quantidade de Exercícios Práticos (4 a 20)</label>
+        <input type="number" id="qtdQuestoes" min="4" max="20" value="10">
+      </div>
+      <div>
+        <label for="periodoTipo">Tipo / Período do TCA</label>
+        <select id="periodoTipo">
+          <option value="Compensação Bimestral" selected>Compensação Bimestral</option>
+          <option value="Compensação Anual">Compensação Anual</option>
+          <option value="Compensação Mensal">Compensação Mensal</option>
+          <option value="Recuperação Paralela">Recuperação Paralela</option>
+        </select>
+      </div>
+    </div>
+    <div style="margin-top:10px;">
+      <label class="check-inline"><input type="checkbox" id="incluirVisuais" checked> Incluir esquemas TikZ / tabelas simples quando ajudar</label>
+    </div>
+    <div style="margin-top:10px;">
+      <label for="observacoes">Observações Extras (opcional)</label>
+      <textarea id="observacoes" placeholder="Ex.: Incluir analogia da balança na Página 1, problemas com idades e perímetro na lista..."></textarea>
+    </div>
+    <div style="margin-top:14px;">
+      <button class="btn btn-primary" id="btnGerar" onclick="gerarTca()">✨ Gerar Roteiro TCA + Exercícios com IA</button>
+    </div>
+    <div id="statusGen" class="status-bar"></div>
+  </section>
+
+  <!-- PASSO 3: CABEÇALHO E COMPROVANTE -->
+  <section class="card">
+    <h2><span class="step-num">3</span> Cabeçalho Escolar, Turmas e Comprovante</h2>
+    <div class="grid-3">
+      <div>
+        <label for="escolaPreset">Escola (Logo Embutido)</label>
+        <select id="escolaPreset">
+          <option value="FPS">EMEF Prof. Francisco de Paula Santos (FPS)</option>
+          <option value="HELO">EMEF Profª Heloisa de Castro (HELO)</option>
+          <option value="JOAQUIM">EMEF Prof. Joaquim de Campos (JOAQUIM)</option>
+          <option value="ANA">EMEIEF Profª Ana de Barros Sernigói (ANA)</option>
+          <option value="CUSTOM">Outra Escola / Logo Próprio</option>
+        </select>
+      </div>
+      <div>
+        <label for="escolaNome">Nome da Escola</label>
+        <input type="text" id="escolaNome" value="EMEF Prof. Francisco de Paula Santos">
+      </div>
+      <div>
+        <label for="logoFile">Logo Personalizado (opcional)</label>
+        <input type="file" id="logoFile" accept="image/*">
+      </div>
+      <div>
+        <label for="professorNome">Professor(a)</label>
+        <input type="text" id="professorNome" value="Prof. Heron Gonzalez">
+      </div>
+      <div>
+        <label for="bimestre">Bimestre (vazio = linha em branco)</label>
+        <input type="text" id="bimestre" placeholder="Ex.: 4º Bimestre">
+      </div>
+      <div>
+        <label for="turmasStr">Opções de Turma (ex.: ( ) A  ( ) B)</label>
+        <input type="text" id="turmasStr" value="( ) A   ( ) B">
+      </div>
+      <div style="grid-column: span 3;">
+        <label for="instrucoesAtiv">Instruções da Parte 2 (Lista de Exercícios)</label>
+        <input type="text" id="instrucoesAtiv" value="Leia cada questão com atenção. Deixe todos os cálculos, raciocínios e etapas de resolução devidamente registrados na atividade.">
+      </div>
+    </div>
+    <div style="margin-top:10px;">
+      <label class="check-inline"><input type="checkbox" id="incluirLatex"> Incluir arquivos .tex no download</label>
+    </div>
+  </section>
+
+  <!-- PASSO 4: COMPILAR, BAIXAR E EDITOR RECOLHÍVEL -->
+  <section class="card" id="reviewSection" style="display:none;">
+    <div class="review-head-bar">
+      <h2><span class="step-num">4</span> TCA Pronto — Compilar e Baixar PDFs</h2>
+      <button type="button" id="btnToggleEditor" class="btn-edit-toggle" onclick="toggleTcaEditor()">
+        ✏️ Revisar / Editar Roteiro e Exercícios
+      </button>
+    </div>
+    <p style="margin:0 0 10px; font-size:0.86rem; color:var(--u-muted);">Compile e baixe o Roteiro + Comprovante + Lista de Exercícios e o Gabarito abaixo, ou abra o editor para ajustar qualquer detalhe.</p>
+
+    <div>
+      <button class="btn btn-teal" id="btnCompilar" onclick="compilarTca()">📄 Compilar PDFs (TCA Completo + Gabarito)</button>
+    </div>
+    <div id="statusPdf" class="status-bar"></div>
+    <div id="downloadsArea" class="dl-grid"></div>
+
+    <div id="editorCollapse" class="editor-collapse hidden">
+      <div class="edit-box">
+        <label for="temaResumido">Título / Tema Resumido do TCA</label>
+        <input type="text" id="temaResumido" onchange="CURRENT_TCA.tema_resumido = this.value">
+      </div>
+      <div id="paginasEditor"></div>
+      <div id="questoesEditor"></div>
+    </div>
+  </section>
+</main>
+
+<script>
+let CATALOGO = null;
+let SELECTED_HABS = new Set();
+let CURRENT_TCA = { tema_resumido: "", paginas_trabalho: [], questoes: [] };
+
+const SCHOOL_NAMES = {
+  FPS: "EMEF Prof. Francisco de Paula Santos",
+  HELO: "EMEF Profª Heloisa de Castro Encarnação Pinto Barboza",
+  JOAQUIM: "EMEF Prof. Joaquim de Campos",
+  ANA: "EMEIEF Profª Ana de Barros Sernigói",
+};
+
+function setStatus(id, type, msg) {
+  const el = document.getElementById(id);
+  el.className = "status-bar " + type;
+  el.textContent = msg;
+}
+
+function toggleTcaEditor() {
+  const wrap = document.getElementById("editorCollapse");
+  const btn = document.getElementById("btnToggleEditor");
+  const isHidden = wrap.classList.toggle("hidden");
+  btn.textContent = isHidden ? "✏️ Revisar / Editar Roteiro e Exercícios" : "🔼 Ocultar Editor";
+}
+
+async function init() {
+  try {
+    const [hRes, cRes] = await Promise.all([fetch("/api/health"), fetch("/api/bncc/catalogo")]);
+    const health = await hRes.json();
+    CATALOGO = await cRes.json();
+    if (health.has_server_key) {
+      document.getElementById("apiKey").placeholder = "Chave Gemini configurada no servidor (opcional preencher)";
+    }
+    const sel = document.getElementById("disciplina");
+    sel.innerHTML = "";
+    Object.keys(CATALOGO.profiles).forEach(d => {
+      const opt = document.createElement("option");
+      opt.value = d;
+      opt.textContent = d;
+      sel.appendChild(opt);
+    });
+    sel.onchange = () => { SELECTED_HABS.clear(); renderBnccChips(); syncHabs(); };
+    document.getElementById("anoSerie").onchange = () => { SELECTED_HABS.clear(); renderBnccChips(); syncHabs(); };
+    renderBnccChips();
+  } catch (e) {
+    setStatus("statusGen", "err", "Erro ao carregar catálogo BNCC: " + e.message);
+  }
+}
+
+function syncHabs() {
+  const disc = document.getElementById("disciplina").value;
+  const ano = document.getElementById("anoSerie").value;
+  const temas = (CATALOGO.bncc[disc] && CATALOGO.bncc[disc][ano]) || {};
+  const descMap = {};
+  Object.values(temas).flat().forEach(it => {
+    const code = Array.isArray(it) ? it[0] : it.codigo;
+    const desc = Array.isArray(it) ? it[1] : it.descricao;
+    descMap[code] = desc;
+  });
+  const lines = Array.from(SELECTED_HABS).map(c => descMap[c] ? `${c} — ${descMap[c]}` : c);
+  document.getElementById("habilidades").value = lines.join("\n");
+}
+
+function renderBnccChips() {
+  const box = document.getElementById("bnccChips");
+  const disc = document.getElementById("disciplina").value;
+  const ano = document.getElementById("anoSerie").value;
+  const temas = (CATALOGO.bncc[disc] && CATALOGO.bncc[disc][ano]) || {};
+  const entries = Object.entries(temas);
+  box.innerHTML = "";
+  if (!entries.length) {
+    box.textContent = "Nenhuma habilidade cadastrada para este filtro. Digite livremente abaixo.";
+    return;
+  }
+  entries.forEach(([tema, lista]) => {
+    const tDiv = document.createElement("div");
+    tDiv.className = "bncc-theme";
+    tDiv.textContent = tema;
+    box.appendChild(tDiv);
+    (lista || []).forEach(item => {
+      const code = Array.isArray(item) ? item[0] : item.codigo;
+      const desc = Array.isArray(item) ? item[1] : item.descricao;
+      const chip = document.createElement("span");
+      chip.className = "chip" + (SELECTED_HABS.has(code) ? " selected" : "");
+      chip.title = desc;
+      chip.textContent = `${code}: ${desc.slice(0, 72)}${desc.length > 72 ? "…" : ""}`;
+      chip.onclick = () => {
+        if (SELECTED_HABS.has(code)) SELECTED_HABS.delete(code);
+        else SELECTED_HABS.add(code);
+        chip.classList.toggle("selected");
+        syncHabs();
+      };
+      box.appendChild(chip);
+    });
+  });
+}
+
+document.getElementById("escolaPreset").onchange = (e) => {
+  if (SCHOOL_NAMES[e.target.value]) {
+    document.getElementById("escolaNome").value = SCHOOL_NAMES[e.target.value];
+  }
+};
+
+function renderEditor() {
+  document.getElementById("reviewSection").style.display = "block";
+  document.getElementById("temaResumido").value = CURRENT_TCA.tema_resumido || "";
+
+  const pBox = document.getElementById("paginasEditor");
+  pBox.innerHTML = "<h3 style='margin:8px 0; font-size:0.98rem; color:#1e3a8a;'>Diretrizes do Trabalho Escrito</h3>";
+  (CURRENT_TCA.paginas_trabalho || []).forEach((p, idx) => {
+    const div = document.createElement("div");
+    div.className = "edit-box";
+    div.innerHTML = `
+      <h4>Página ${idx + 1}</h4>
+      <label>Título da Página</label>
+      <input type="text" value="${(p.titulo_pagina || "").replace(/"/g, "&quot;")}" onchange="CURRENT_TCA.paginas_trabalho[${idx}].titulo_pagina = this.value">
+      <label style="margin-top:6px;">Subtópicos (1 por linha)</label>
+      <textarea onchange="CURRENT_TCA.paginas_trabalho[${idx}].subtopicos = this.value.split('\\n').map(s=>s.trim()).filter(Boolean)">${(p.subtopicos || []).join("\n")}</textarea>
+    `;
+    pBox.appendChild(div);
+  });
+
+  const qBox = document.getElementById("questoesEditor");
+  qBox.innerHTML = "<h3 style='margin:12px 0 8px; font-size:0.98rem; color:#0f766e;'>Exercícios Práticos</h3>";
+  (CURRENT_TCA.questoes || []).forEach((q, idx) => {
+    const div = document.createElement("div");
+    div.className = "edit-box";
+    div.innerHTML = `
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:6px;">
+        <strong>Questão ${idx + 1} (${q.tipo})</strong>
+        <button type="button" class="btn btn-outline" style="padding:3px 8px; font-size:0.75rem;" onclick="removerQuestao(${idx})">Remover</button>
+      </div>
+      <label>Enunciado</label>
+      <textarea onchange="CURRENT_TCA.questoes[${idx}].enunciado = this.value">${q.enunciado || ""}</textarea>
+      ${(q.subitens && q.subitens.length) ? `<label style="margin-top:6px;">Subitens (1 por linha)</label><textarea onchange="CURRENT_TCA.questoes[${idx}].subitens = this.value.split('\\n').map(s=>s.trim()).filter(Boolean)">${q.subitens.join("\n")}</textarea>` : ""}
+      <label style="margin-top:6px;">Gabarito</label>
+      <input type="text" value="${(q.gabarito || "").replace(/"/g, "&quot;")}" onchange="CURRENT_TCA.questoes[${idx}].gabarito = this.value">
+    `;
+    qBox.appendChild(div);
+  });
+}
+
+function removerQuestao(idx) {
+  CURRENT_TCA.questoes.splice(idx, 1);
+  renderEditor();
+}
+
+async function gerarTca() {
+  const habs = document.getElementById("habilidades").value.trim();
+  if (!habs) {
+    setStatus("statusGen", "err", "Selecione ou digite pelo menos uma habilidade ou conteúdo.");
+    return;
+  }
+  const btn = document.getElementById("btnGerar");
+  btn.disabled = true;
+  setStatus("statusGen", "info", "Gerando Roteiro TCA (trabalho escrito + exercícios) com Gemini...");
+
+  const fd = new FormData();
+  fd.append("disciplina", document.getElementById("disciplina").value);
+  fd.append("ano_serie", document.getElementById("anoSerie").value);
+  fd.append("habilidades", habs);
+  fd.append("qtd_paginas", document.getElementById("qtdPaginas").value);
+  fd.append("qtd_questoes", document.getElementById("qtdQuestoes").value);
+  fd.append("periodo_tipo", document.getElementById("periodoTipo").value);
+  fd.append("incluir_visuais", document.getElementById("incluirVisuais").checked);
+  fd.append("observacoes", document.getElementById("observacoes").value);
+  fd.append("api_key", document.getElementById("apiKey").value);
+
+  try {
+    const res = await fetch("/api/tca/generate", { method: "POST", body: fd });
+    const data = await res.json();
+    if (!res.ok) throw new Error(data.detail || "Erro ao gerar TCA.");
+    CURRENT_TCA = data;
+    renderEditor();
+    setStatus("statusGen", "ok", `Pronto! Roteiro de ${CURRENT_TCA.paginas_trabalho.length} página(s) + ${CURRENT_TCA.questoes.length} exercícios gerados. Clique em Compilar PDFs abaixo.`);
+  } catch (e) {
+    setStatus("statusGen", "err", e.message);
+  } finally {
+    btn.disabled = false;
+  }
+}
+
+function b64ToBlob(b64, mime) {
+  const bin = atob(b64);
+  const bytes = new Uint8Array(bin.length);
+  for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+  return new Blob([bytes], { type: mime });
+}
+
+async function compilarTca() {
+  if (!CURRENT_TCA.questoes || !CURRENT_TCA.questoes.length) {
+    setStatus("statusPdf", "err", "Gere o TCA no Passo 2 antes de compilar.");
+    return;
+  }
+  const btn = document.getElementById("btnCompilar");
+  btn.disabled = true;
+  document.getElementById("downloadsArea").innerHTML = "";
+  setStatus("statusPdf", "info", "Compilando PDFs do TCA (Roteiro + Comprovante + Exercícios + Gabarito)...");
+
+  const fd = new FormData();
+  fd.append("escola_preset", document.getElementById("escolaPreset").value);
+  fd.append("escola_nome", document.getElementById("escolaNome").value);
+  fd.append("professor_nome", document.getElementById("professorNome").value);
+  fd.append("disciplina", document.getElementById("disciplina").value);
+  fd.append("ano_serie", document.getElementById("anoSerie").value);
+  fd.append("turmas_str", document.getElementById("turmasStr").value);
+  fd.append("bimestre", document.getElementById("bimestre").value);
+  fd.append("periodo_tipo", document.getElementById("periodoTipo").value);
+  fd.append("tema_resumido", CURRENT_TCA.tema_resumido || "");
+  fd.append("instrucoes_atividade", document.getElementById("instrucoesAtiv").value);
+  fd.append("incluir_latex", document.getElementById("incluirLatex").checked);
+  fd.append("paginas_json", JSON.stringify(CURRENT_TCA.paginas_trabalho || []));
+  fd.append("questoes_json", JSON.stringify(CURRENT_TCA.questoes || []));
+
+  const logoInput = document.getElementById("logoFile");
+  if (logoInput.files && logoInput.files[0]) {
+    fd.append("logo_file", logoInput.files[0]);
+  }
+
+  try {
+    const res = await fetch("/api/tca/compile-pdfs", { method: "POST", body: fd });
+    const data = await res.json();
+    if (!res.ok) throw new Error(data.detail || "Erro ao compilar PDFs do TCA.");
+
+    setStatus("statusPdf", "ok", "✅ PDFs do TCA prontos! Baixe os arquivos individualmente abaixo:");
+    const dlArea = document.getElementById("downloadsArea");
+    (data.files || []).forEach(f => {
+      const blob = b64ToBlob(f.b64, f.mime || "application/pdf");
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = f.filename;
+      a.className = "btn " + (f.filename.endsWith(".pdf") ? "btn-primary" : "btn-outline");
+      a.textContent = "⬇️ Baixar " + f.filename;
+      dlArea.appendChild(a);
+    });
+  } catch (e) {
+    setStatus("statusPdf", "err", e.message);
+  } finally {
+    btn.disabled = false;
+  }
+}
+
+init();
+</script>
+</body>
+</html>

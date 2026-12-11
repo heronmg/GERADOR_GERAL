@@ -33,6 +33,9 @@ from .saeb_latex import (
 )
 
 from .adaptado_gemini import generate_adapted_activity
+from .tca_gemini import generate_tca
+from .tca_latex import render_gabarito_tca_tex, render_tca_tex
+
 from .fixacao_catalogo import FIXACAO_CATALOGO
 from .fixacao_gemini import generate_fixacao_list
 from .fixacao_latex import render_fixacao_tex, render_gabarito_fixacao_tex
@@ -99,6 +102,11 @@ def tab_aval_adaptada():
 @app.get("/tab/fixacao", response_class=HTMLResponse)
 def tab_fixacao():
     return _serve_html("fixacao.html")
+
+
+@app.get("/tab/tca", response_class=HTMLResponse)
+def tab_tca():
+    return _serve_html("tca.html")
 
 
 @app.get("/api/health")
@@ -842,3 +850,123 @@ async def fixacao_api_compile_pdfs(
                         "b64": base64.b64encode(tf.read()).decode("ascii"),
                     })
         return JSONResponse({"files": output_files, "num_paginas": num_paginas})
+
+
+# ==============================================================================
+# ABA 6: TRABALHO DE COMPENSAÇÃO DE AUSÊNCIA (TCA)
+# ==============================================================================
+
+@app.post("/api/tca/generate")
+async def tca_api_generate(
+    disciplina: str = Form("Matemática"),
+    ano_serie: str = Form("7º Ano"),
+    habilidades: str = Form(...),
+    qtd_paginas: int = Form(2),
+    qtd_questoes: int = Form(10),
+    periodo_tipo: str = Form("Compensação Bimestral"),
+    incluir_visuais: bool = Form(True),
+    observacoes: str = Form(""),
+    api_key: Optional[str] = Form(None),
+):
+    key = _resolve_api_key(api_key)
+    if not (1 <= qtd_paginas <= 6):
+        raise HTTPException(status_code=400, detail="A quantidade de páginas do trabalho deve ficar entre 1 e 6.")
+    if not (4 <= qtd_questoes <= 20):
+        raise HTTPException(status_code=400, detail="A quantidade de exercícios deve ficar entre 4 e 20.")
+    try:
+        return generate_tca(
+            api_key=key,
+            disciplina=disciplina,
+            ano_serie=ano_serie,
+            habilidades=habilidades,
+            qtd_paginas=qtd_paginas,
+            qtd_questoes=qtd_questoes,
+            periodo_tipo=periodo_tipo,
+            incluir_visuais=incluir_visuais,
+            observacoes=observacoes,
+        )
+    except Exception as e:
+        raise HTTPException(status_code=500, detail=f"Erro ao gerar TCA com Gemini: {str(e)}")
+
+
+@app.post("/api/tca/compile-pdfs")
+async def tca_api_compile_pdfs(
+    escola_preset: str = Form("FPS"),
+    escola_nome: str = Form("EMEF Prof. Francisco de Paula Santos"),
+    professor_nome: str = Form("Prof. Heron Gonzalez"),
+    disciplina: str = Form("Matemática"),
+    ano_serie: str = Form("7º Ano"),
+    turmas_str: str = Form("( ) A   ( ) B"),
+    bimestre: str = Form(""),
+    periodo_tipo: str = Form("Compensação Bimestral"),
+    tema_resumido: str = Form(""),
+    instrucoes_atividade: str = Form("Leia cada questão com atenção. Deixe todos os cálculos e etapas registrados."),
+    incluir_latex: bool = Form(False),
+    paginas_json: str = Form(...),
+    questoes_json: str = Form(...),
+    logo_file: Optional[UploadFile] = File(None),
+):
+    try:
+        paginas = json.loads(paginas_json)
+        questoes = json.loads(questoes_json)
+    except Exception:
+        raise HTTPException(status_code=400, detail="JSON de páginas ou questões inválido.")
+    if not questoes:
+        raise HTTPException(status_code=400, detail="Adicione pelo menos uma questão.")
+
+    with tempfile.TemporaryDirectory(prefix="tca_pdf_") as tmpdir:
+        logo_filename = await prepare_logo(tmpdir, ASSETS_DIR, escola_preset, logo_file)
+        tca_tex = render_tca_tex(
+            escola_nome=escola_nome,
+            logo_filename=logo_filename,
+            professor_nome=professor_nome,
+            disciplina=disciplina,
+            ano_serie=ano_serie,
+            turmas_str=turmas_str,
+            bimestre=bimestre,
+            periodo_tipo=periodo_tipo,
+            tema_resumido=tema_resumido or disciplina,
+            instrucoes_atividade=instrucoes_atividade,
+            paginas_trabalho=paginas,
+            questoes=questoes,
+        )
+        gab_tex = render_gabarito_tca_tex(
+            disciplina=disciplina,
+            ano_serie=ano_serie,
+            tema_resumido=tema_resumido or disciplina,
+            questoes=questoes,
+        )
+
+        files_to_write = {
+            "TCA_Roteiro_e_Exercicios.tex": tca_tex,
+            "Gabarito_TCA.tex": gab_tex,
+        }
+        pdfs_to_build = ["TCA_Roteiro_e_Exercicios.tex", "Gabarito_TCA.tex"]
+        for fname, content in files_to_write.items():
+            with open(os.path.join(tmpdir, fname), "w", encoding="utf-8") as f:
+                f.write(content)
+
+        try:
+            for tex_name in pdfs_to_build:
+                run_pdflatex(tmpdir, tex_name)
+        except Exception as e:
+            raise HTTPException(status_code=500, detail=str(e))
+
+        output_files = []
+        for tex_name in pdfs_to_build:
+            pdf_name = tex_name.replace(".tex", ".pdf")
+            with open(os.path.join(tmpdir, pdf_name), "rb") as pf:
+                output_files.append({
+                    "filename": pdf_name,
+                    "mime": "application/pdf",
+                    "b64": base64.b64encode(pf.read()).decode("ascii"),
+                })
+        if incluir_latex:
+            for tex_name in files_to_write:
+                with open(os.path.join(tmpdir, tex_name), "rb") as tf:
+                    output_files.append({
+                        "filename": tex_name,
+                        "mime": "text/plain;charset=utf-8",
+                        "b64": base64.b64encode(tf.read()).decode("ascii"),
+                    })
+        return JSONResponse({"files": output_files})
